@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800" role="img" aria-label="Crash Team Racing Nitro-Fueled kapak görseli">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1" gradientTransform="rotate(97 0.5 0.5)">
+<stop offset="0" stop-color="#0e7490"/><stop offset="1" stop-color="#7c3aed"/>
+</linearGradient>
+<radialGradient id="v" cx="50%" cy="38%" r="78%">
+<stop offset="0.45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.88"/>
+</radialGradient>
+<linearGradient id="f" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0.52" stop-color="#04030c" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.92"/>
+</linearGradient>
+<filter id="n"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+</defs>
+<rect width="600" height="800" fill="#0b0a18"/>
+<rect width="600" height="800" fill="url(#g)"/>
+<g stroke="#22d3ee" stroke-opacity="0.30" stroke-width="1.8" fill="none" stroke-linecap="round"><path d="M60 460 L60 517 L60 587 L13 587"/><circle cx="13" cy="587" r="4" fill="#22d3ee" fill-opacity="0.55" stroke="none"/><path d="M340 760 L340 832 L298 832 L187 832 L137 832 L137 761 L137 825"/><circle cx="137" cy="825" r="4" fill="#22d3ee" fill-opacity="0.55" stroke="none"/><path d="M500 780 L451 780 L513 780 L513 737 L431 737 L482 737"/><circle cx="482" cy="737" r="4" fill="#22d3ee" fill-opacity="0.55" stroke="none"/><path d="M140 440 L140 373 L140 458 L29 458 L29 503"/><circle cx="29" cy="503" r="4" fill="#22d3ee" fill-opacity="0.55" stroke="none"/><path d="M180 680 L268 680 L268 633 L268 591"/><circle cx="268" cy="591" r="4" fill="#22d3ee" fill-opacity="0.55" stroke="none"/><path d="M400 120 L513 120 L469 120 L530 120"/><circle cx="530" cy="120" r="4" fill="#22d3ee" fill-opacity="0.55" stroke="none"/><path d="M320 660 L417 660 L504 660 L431 660 L362 660"/><circle cx="362" cy="660" r="4" fill="#22d3ee" fill-opacity="0.55" stroke="none"/><path d="M60 160 L122 160 L122 68 L183 68 L138 68"/><circle cx="138" cy="68" r="4" fill="#22d3ee" fill-opacity="0.55" stroke="none"/><path d="M440 440 L553 440 L553 349 L553 461"/><circle cx="553" cy="461" r="4" fill="#22d3ee" fill-opacity="0.55" stroke="none"/><path d="M440 520 L440 448 L440 514 L384 514 L384 408 L438 408"/><circle cx="438" cy="408" r="4" fill="#22d3ee" fill-opacity="0.55" stroke="none"/></g>
+<rect width="600" height="800" fill="url(#v)"/>
+<rect width="600" height="800" fill="url(#f)"/>
+<rect width="600" height="800" filter="url(#n)" opacity="0.055"/>
+<rect x="44" y="562" width="56" height="4" rx="2" fill="#22d3ee"/>
+<text x="44" y="626" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="42" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">CRASH TEAM</text><text x="44" y="674" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="42" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">RACING</text><text x="44" y="722" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="42" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">NITRO-FUELED</text>
+</svg>

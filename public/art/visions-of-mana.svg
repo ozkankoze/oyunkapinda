@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800" role="img" aria-label="Visions of Mana kapak görseli">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1" gradientTransform="rotate(79 0.5 0.5)">
+<stop offset="0" stop-color="#1e3a8a"/><stop offset="1" stop-color="#4338ca"/>
+</linearGradient>
+<radialGradient id="v" cx="50%" cy="38%" r="78%">
+<stop offset="0.45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.88"/>
+</radialGradient>
+<linearGradient id="f" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0.52" stop-color="#04030c" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.92"/>
+</linearGradient>
+<filter id="n"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+</defs>
+<rect width="600" height="800" fill="#0b0a18"/>
+<rect width="600" height="800" fill="url(#g)"/>
+<rect x="218" y="267" width="140" height="9" rx="4.6" fill="#60a5fa" fill-opacity="0.089" transform="rotate(11.0 287 271)"/><rect x="366" y="729" width="139" height="25" rx="12.3" fill="#ffffff" fill-opacity="0.108" transform="rotate(10.4 435 741)"/><rect x="341" y="121" width="153" height="16" rx="8.0" fill="#ffffff" fill-opacity="0.099" transform="rotate(26.2 418 129)"/><rect x="91" y="390" width="93" height="30" rx="14.9" fill="#60a5fa" fill-opacity="0.157" transform="rotate(14.0 138 405)"/><rect x="528" y="495" width="205" height="19" rx="9.5" fill="#ffffff" fill-opacity="0.108" transform="rotate(13.8 631 504)"/><rect x="454" y="238" width="163" height="25" rx="12.6" fill="#ffffff" fill-opacity="0.104" transform="rotate(-26.6 535 250)"/><rect x="586" y="598" width="198" height="15" rx="7.7" fill="#60a5fa" fill-opacity="0.114" transform="rotate(-29.7 685 606)"/><rect x="560" y="509" width="163" height="14" rx="6.9" fill="#ffffff" fill-opacity="0.159" transform="rotate(-22.0 641 516)"/><rect x="242" y="633" width="205" height="23" rx="11.4" fill="#ffffff" fill-opacity="0.138" transform="rotate(-2.0 344 644)"/>
+<rect width="600" height="800" fill="url(#v)"/>
+<rect width="600" height="800" fill="url(#f)"/>
+<rect width="600" height="800" filter="url(#n)" opacity="0.055"/>
+<rect x="44" y="644" width="56" height="4" rx="2" fill="#60a5fa"/>
+<text x="44" y="722" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="56" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">VISIONS OF MANA</text>
+</svg>

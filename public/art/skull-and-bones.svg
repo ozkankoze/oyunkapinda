@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800" role="img" aria-label="Skull and Bones kapak görseli">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1" gradientTransform="rotate(105 0.5 0.5)">
+<stop offset="0" stop-color="#0e7490"/><stop offset="1" stop-color="#7c3aed"/>
+</linearGradient>
+<radialGradient id="v" cx="50%" cy="38%" r="78%">
+<stop offset="0.45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.88"/>
+</radialGradient>
+<linearGradient id="f" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0.52" stop-color="#04030c" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.92"/>
+</linearGradient>
+<filter id="n"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+</defs>
+<rect width="600" height="800" fill="#0b0a18"/>
+<rect width="600" height="800" fill="url(#g)"/>
+<g stroke="#22d3ee" stroke-opacity="0.30" stroke-width="1.8" fill="none" stroke-linecap="round"><path d="M240 480 L240 425 L139 425 L208 425 L208 340 L259 340 L369 340"/><circle cx="369" cy="340" r="4" fill="#22d3ee" fill-opacity="0.55" stroke="none"/><path d="M600 740 L600 674 L666 674 L666 619 L718 619 L648 619"/><circle cx="648" cy="619" r="4" fill="#22d3ee" fill-opacity="0.55" stroke="none"/><path d="M80 740 L80 828 L181 828 L89 828 L11 828 L-91 828 L-139 828"/><circle cx="-139" cy="828" r="4" fill="#22d3ee" fill-opacity="0.55" stroke="none"/><path d="M300 640 L300 586 L251 586 L251 481"/><circle cx="251" cy="481" r="4" fill="#22d3ee" fill-opacity="0.55" stroke="none"/><path d="M260 760 L187 760 L187 835 L296 835 L346 835 L346 769 L256 769"/><circle cx="256" cy="769" r="4" fill="#22d3ee" fill-opacity="0.55" stroke="none"/><path d="M180 400 L138 400 L20 400 L-80 400"/><circle cx="-80" cy="400" r="4" fill="#22d3ee" fill-opacity="0.55" stroke="none"/><path d="M300 380 L393 380 L393 333 L314 333 L314 412 L231 412 L324 412"/><circle cx="324" cy="412" r="4" fill="#22d3ee" fill-opacity="0.55" stroke="none"/><path d="M340 140 L340 243 L340 191 L393 191 L393 77 L393 159 L475 159"/><circle cx="475" cy="159" r="4" fill="#22d3ee" fill-opacity="0.55" stroke="none"/><path d="M140 540 L25 540 L-76 540 L-76 613"/><circle cx="-76" cy="613" r="4" fill="#22d3ee" fill-opacity="0.55" stroke="none"/><path d="M300 740 L217 740 L103 740 L171 740"/><circle cx="171" cy="740" r="4" fill="#22d3ee" fill-opacity="0.55" stroke="none"/></g>
+<rect width="600" height="800" fill="url(#v)"/>
+<rect width="600" height="800" fill="url(#f)"/>
+<rect width="600" height="800" filter="url(#n)" opacity="0.055"/>
+<rect x="44" y="644" width="56" height="4" rx="2" fill="#22d3ee"/>
+<text x="44" y="722" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="56" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">SKULL AND BONES</text>
+</svg>

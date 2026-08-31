@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800" role="img" aria-label="LEGO Horizon Adventures kapak görseli">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1" gradientTransform="rotate(43 0.5 0.5)">
+<stop offset="0" stop-color="#0e7490"/><stop offset="1" stop-color="#7c3aed"/>
+</linearGradient>
+<radialGradient id="v" cx="50%" cy="38%" r="78%">
+<stop offset="0.45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.88"/>
+</radialGradient>
+<linearGradient id="f" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0.52" stop-color="#04030c" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.92"/>
+</linearGradient>
+<filter id="n"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+</defs>
+<rect width="600" height="800" fill="#0b0a18"/>
+<rect width="600" height="800" fill="url(#g)"/>
+<g stroke="#22d3ee" stroke-opacity="0.16" stroke-width="1"><line x1="60" y1="0" x2="60" y2="800"/><line x1="120" y1="0" x2="120" y2="800"/><line x1="180" y1="0" x2="180" y2="800"/><line x1="240" y1="0" x2="240" y2="800"/><line x1="300" y1="0" x2="300" y2="800"/><line x1="360" y1="0" x2="360" y2="800"/><line x1="420" y1="0" x2="420" y2="800"/><line x1="480" y1="0" x2="480" y2="800"/><line x1="540" y1="0" x2="540" y2="800"/><line x1="0" y1="60" x2="600" y2="60"/><line x1="0" y1="120" x2="600" y2="120"/><line x1="0" y1="180" x2="600" y2="180"/><line x1="0" y1="240" x2="600" y2="240"/><line x1="0" y1="300" x2="600" y2="300"/><line x1="0" y1="360" x2="600" y2="360"/><line x1="0" y1="420" x2="600" y2="420"/><line x1="0" y1="480" x2="600" y2="480"/><line x1="0" y1="540" x2="600" y2="540"/><line x1="0" y1="600" x2="600" y2="600"/><line x1="0" y1="660" x2="600" y2="660"/><line x1="0" y1="720" x2="600" y2="720"/><line x1="0" y1="780" x2="600" y2="780"/></g><rect x="240" y="120" width="60" height="60" fill="#22d3ee" fill-opacity="0.186"/><rect x="540" y="60" width="60" height="60" fill="#22d3ee" fill-opacity="0.094"/><rect x="0" y="660" width="60" height="60" fill="#22d3ee" fill-opacity="0.180"/><rect x="360" y="0" width="60" height="60" fill="#22d3ee" fill-opacity="0.120"/><rect x="420" y="420" width="60" height="60" fill="#22d3ee" fill-opacity="0.110"/><rect x="300" y="240" width="60" height="60" fill="#22d3ee" fill-opacity="0.120"/><rect x="240" y="0" width="60" height="60" fill="#22d3ee" fill-opacity="0.104"/><rect x="300" y="360" width="60" height="60" fill="#22d3ee" fill-opacity="0.088"/><rect x="60" y="180" width="60" height="60" fill="#22d3ee" fill-opacity="0.120"/><rect x="360" y="180" width="60" height="60" fill="#22d3ee" fill-opacity="0.122"/><rect x="60" y="780" width="60" height="60" fill="#22d3ee" fill-opacity="0.074"/><rect x="300" y="600" width="60" height="60" fill="#22d3ee" fill-opacity="0.186"/>
+<rect width="600" height="800" fill="url(#v)"/>
+<rect width="600" height="800" fill="url(#f)"/>
+<rect width="600" height="800" filter="url(#n)" opacity="0.055"/>
+<rect x="44" y="594" width="56" height="4" rx="2" fill="#22d3ee"/>
+<text x="44" y="666" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="50" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">LEGO HORIZON</text><text x="44" y="722" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="50" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">ADVENTURES</text>
+</svg>

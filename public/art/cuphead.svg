@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800" role="img" aria-label="Cuphead kapak görseli">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1" gradientTransform="rotate(92 0.5 0.5)">
+<stop offset="0" stop-color="#831843"/><stop offset="1" stop-color="#4c1d95"/>
+</linearGradient>
+<radialGradient id="v" cx="50%" cy="38%" r="78%">
+<stop offset="0.45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.88"/>
+</radialGradient>
+<linearGradient id="f" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0.52" stop-color="#04030c" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.92"/>
+</linearGradient>
+<filter id="n"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+</defs>
+<rect width="600" height="800" fill="#0b0a18"/>
+<rect width="600" height="800" fill="url(#g)"/>
+<g stroke="#f0abfc" stroke-opacity="0.30" stroke-width="1.8" fill="none" stroke-linecap="round"><path d="M40 140 L156 140 L264 140 L264 249 L335 249 L403 249"/><circle cx="403" cy="249" r="4" fill="#f0abfc" fill-opacity="0.55" stroke="none"/><path d="M260 800 L369 800 L369 907 L308 907 L213 907"/><circle cx="213" cy="907" r="4" fill="#f0abfc" fill-opacity="0.55" stroke="none"/><path d="M280 80 L396 80 L475 80 L475 172 L475 80 L475 174 L412 174"/><circle cx="412" cy="174" r="4" fill="#f0abfc" fill-opacity="0.55" stroke="none"/><path d="M500 280 L500 164 L500 227 L452 227"/><circle cx="452" cy="227" r="4" fill="#f0abfc" fill-opacity="0.55" stroke="none"/><path d="M600 800 L664 800 L664 681 L732 681 L835 681"/><circle cx="835" cy="681" r="4" fill="#f0abfc" fill-opacity="0.55" stroke="none"/><path d="M280 660 L280 705 L280 790 L169 790 L169 856 L75 856"/><circle cx="75" cy="856" r="4" fill="#f0abfc" fill-opacity="0.55" stroke="none"/><path d="M140 100 L140 6 L140 97 L140 141 L186 141"/><circle cx="186" cy="141" r="4" fill="#f0abfc" fill-opacity="0.55" stroke="none"/><path d="M80 720 L80 803 L80 723 L80 611"/><circle cx="80" cy="611" r="4" fill="#f0abfc" fill-opacity="0.55" stroke="none"/><path d="M40 620 L40 680 L40 612 L-19 612"/><circle cx="-19" cy="612" r="4" fill="#f0abfc" fill-opacity="0.55" stroke="none"/><path d="M520 420 L622 420 L622 536 L697 536"/><circle cx="697" cy="536" r="4" fill="#f0abfc" fill-opacity="0.55" stroke="none"/></g>
+<rect width="600" height="800" fill="url(#v)"/>
+<rect width="600" height="800" fill="url(#f)"/>
+<rect width="600" height="800" filter="url(#n)" opacity="0.055"/>
+<rect x="44" y="644" width="56" height="4" rx="2" fill="#f0abfc"/>
+<text x="44" y="722" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="56" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">CUPHEAD</text>
+</svg>

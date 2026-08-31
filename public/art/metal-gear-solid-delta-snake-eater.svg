@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800" role="img" aria-label="Metal Gear Solid Delta: Snake Eater kapak görseli">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1" gradientTransform="rotate(113 0.5 0.5)">
+<stop offset="0" stop-color="#0e7490"/><stop offset="1" stop-color="#7c3aed"/>
+</linearGradient>
+<radialGradient id="v" cx="50%" cy="38%" r="78%">
+<stop offset="0.45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.88"/>
+</radialGradient>
+<linearGradient id="f" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0.52" stop-color="#04030c" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.92"/>
+</linearGradient>
+<filter id="n"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+</defs>
+<rect width="600" height="800" fill="#0b0a18"/>
+<rect width="600" height="800" fill="url(#g)"/>
+<path d="M0 800 L0 523 L86 489 L171 413 L257 475 L343 492 L429 497 L514 460 L600 504 L600 800 Z" fill="#22d3ee" fill-opacity="0.140"/><path d="M0 800 L0 585 L120 552 L240 535 L360 579 L480 501 L600 576 L600 800 Z" fill="#ffffff" fill-opacity="0.100"/><path d="M0 800 L0 647 L100 634 L200 631 L300 628 L400 588 L500 625 L600 646 L600 800 Z" fill="#ffffff" fill-opacity="0.060"/>
+<rect width="600" height="800" fill="url(#v)"/>
+<rect width="600" height="800" fill="url(#f)"/>
+<rect width="600" height="800" filter="url(#n)" opacity="0.055"/>
+<rect x="44" y="562" width="56" height="4" rx="2" fill="#22d3ee"/>
+<text x="44" y="626" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="42" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">METAL GEAR</text><text x="44" y="674" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="42" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">SOLID DELTA:</text><text x="44" y="722" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="42" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">SNAKE EATER</text>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800" role="img" aria-label="SoulCalibur VI kapak görseli">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1" gradientTransform="rotate(105 0.5 0.5)">
+<stop offset="0" stop-color="#0e7490"/><stop offset="1" stop-color="#7c3aed"/>
+</linearGradient>
+<radialGradient id="v" cx="50%" cy="38%" r="78%">
+<stop offset="0.45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.88"/>
+</radialGradient>
+<linearGradient id="f" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0.52" stop-color="#04030c" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.92"/>
+</linearGradient>
+<filter id="n"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+</defs>
+<rect width="600" height="800" fill="#0b0a18"/>
+<rect width="600" height="800" fill="url(#g)"/>
+<g stroke="#22d3ee" stroke-opacity="0.30" stroke-width="1.8" fill="none" stroke-linecap="round"><path d="M0 620 L0 699 L0 811 L-87 811 L-17 811 L-17 870"/><circle cx="-17" cy="870" r="4" fill="#22d3ee" fill-opacity="0.55" stroke="none"/><path d="M240 380 L240 271 L133 271 L249 271"/><circle cx="249" cy="271" r="4" fill="#22d3ee" fill-opacity="0.55" stroke="none"/><path d="M260 340 L260 444 L325 444 L325 489"/><circle cx="325" cy="489" r="4" fill="#22d3ee" fill-opacity="0.55" stroke="none"/><path d="M340 740 L340 640 L340 527 L340 458"/><circle cx="340" cy="458" r="4" fill="#22d3ee" fill-opacity="0.55" stroke="none"/><path d="M220 540 L292 540 L292 434 L176 434 L176 382 L176 303"/><circle cx="176" cy="303" r="4" fill="#22d3ee" fill-opacity="0.55" stroke="none"/><path d="M240 220 L240 322 L342 322 L251 322 L251 423"/><circle cx="251" cy="423" r="4" fill="#22d3ee" fill-opacity="0.55" stroke="none"/><path d="M540 400 L540 511 L540 418 L540 477 L540 531 L540 617"/><circle cx="540" cy="617" r="4" fill="#22d3ee" fill-opacity="0.55" stroke="none"/><path d="M300 160 L300 241 L300 341 L300 444 L354 444 L248 444 L291 444"/><circle cx="291" cy="444" r="4" fill="#22d3ee" fill-opacity="0.55" stroke="none"/><path d="M380 240 L380 144 L380 259 L442 259 L483 259 L483 152 L483 254"/><circle cx="483" cy="254" r="4" fill="#22d3ee" fill-opacity="0.55" stroke="none"/><path d="M340 500 L228 500 L228 403 L286 403 L286 513 L286 605 L286 694"/><circle cx="286" cy="694" r="4" fill="#22d3ee" fill-opacity="0.55" stroke="none"/></g>
+<rect width="600" height="800" fill="url(#v)"/>
+<rect width="600" height="800" fill="url(#f)"/>
+<rect width="600" height="800" filter="url(#n)" opacity="0.055"/>
+<rect x="44" y="644" width="56" height="4" rx="2" fill="#22d3ee"/>
+<text x="44" y="722" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="56" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">SOULCALIBUR VI</text>
+</svg>

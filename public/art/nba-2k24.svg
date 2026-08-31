@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800" role="img" aria-label="NBA 2K24 kapak görseli">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1" gradientTransform="rotate(63 0.5 0.5)">
+<stop offset="0" stop-color="#065f46"/><stop offset="1" stop-color="#0e7490"/>
+</linearGradient>
+<radialGradient id="v" cx="50%" cy="38%" r="78%">
+<stop offset="0.45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.88"/>
+</radialGradient>
+<linearGradient id="f" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0.52" stop-color="#04030c" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.92"/>
+</linearGradient>
+<filter id="n"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+</defs>
+<rect width="600" height="800" fill="#0b0a18"/>
+<rect width="600" height="800" fill="url(#g)"/>
+<g stroke="#34d399" stroke-opacity="0.30" stroke-width="1.8" fill="none" stroke-linecap="round"><path d="M480 740 L480 835 L480 939 L480 846 L370 846 L465 846"/><circle cx="465" cy="846" r="4" fill="#34d399" fill-opacity="0.55" stroke="none"/><path d="M120 60 L120 -53 L219 -53 L219 -130 L219 -21 L261 -21"/><circle cx="261" cy="-21" r="4" fill="#34d399" fill-opacity="0.55" stroke="none"/><path d="M480 160 L369 160 L470 160 L587 160"/><circle cx="587" cy="160" r="4" fill="#34d399" fill-opacity="0.55" stroke="none"/><path d="M80 240 L39 240 L-67 240 L-108 240 L-108 134"/><circle cx="-108" cy="134" r="4" fill="#34d399" fill-opacity="0.55" stroke="none"/><path d="M20 420 L63 420 L63 535 L131 535 L216 535"/><circle cx="216" cy="535" r="4" fill="#34d399" fill-opacity="0.55" stroke="none"/><path d="M200 560 L200 634 L84 634 L84 720"/><circle cx="84" cy="720" r="4" fill="#34d399" fill-opacity="0.55" stroke="none"/><path d="M360 180 L360 220 L455 220 L522 220 L522 124 L479 124"/><circle cx="479" cy="124" r="4" fill="#34d399" fill-opacity="0.55" stroke="none"/><path d="M360 740 L360 621 L360 544 L280 544 L204 544 L204 463 L147 463"/><circle cx="147" cy="463" r="4" fill="#34d399" fill-opacity="0.55" stroke="none"/><path d="M500 480 L566 480 L459 480 L406 480 L296 480 L296 396 L296 332"/><circle cx="296" cy="332" r="4" fill="#34d399" fill-opacity="0.55" stroke="none"/><path d="M280 0 L213 0 L213 -57 L308 -57 L267 -57"/><circle cx="267" cy="-57" r="4" fill="#34d399" fill-opacity="0.55" stroke="none"/></g>
+<rect width="600" height="800" fill="url(#v)"/>
+<rect width="600" height="800" fill="url(#f)"/>
+<rect width="600" height="800" filter="url(#n)" opacity="0.055"/>
+<rect x="44" y="644" width="56" height="4" rx="2" fill="#34d399"/>
+<text x="44" y="722" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="56" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">NBA 2K24</text>
+</svg>

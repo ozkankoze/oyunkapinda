@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800" role="img" aria-label="Dragon Ball Z: Kakarot kapak görseli">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1" gradientTransform="rotate(30 0.5 0.5)">
+<stop offset="0" stop-color="#581c87"/><stop offset="1" stop-color="#0369a1"/>
+</linearGradient>
+<radialGradient id="v" cx="50%" cy="38%" r="78%">
+<stop offset="0.45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.88"/>
+</radialGradient>
+<linearGradient id="f" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0.52" stop-color="#04030c" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.92"/>
+</linearGradient>
+<filter id="n"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+</defs>
+<rect width="600" height="800" fill="#0b0a18"/>
+<rect width="600" height="800" fill="url(#g)"/>
+<path d="M0 800 L0 513 L86 471 L171 466 L257 485 L343 421 L429 474 L514 480 L600 463 L600 800 Z" fill="#a78bfa" fill-opacity="0.140"/><path d="M0 800 L0 575 L100 552 L200 561 L300 570 L400 565 L500 545 L600 494 L600 800 Z" fill="#ffffff" fill-opacity="0.100"/><path d="M0 800 L0 637 L100 634 L200 620 L300 628 L400 589 L500 624 L600 631 L600 800 Z" fill="#ffffff" fill-opacity="0.060"/>
+<rect width="600" height="800" fill="url(#v)"/>
+<rect width="600" height="800" fill="url(#f)"/>
+<rect width="600" height="800" filter="url(#n)" opacity="0.055"/>
+<rect x="44" y="594" width="56" height="4" rx="2" fill="#a78bfa"/>
+<text x="44" y="666" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="50" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">DRAGON BALL Z:</text><text x="44" y="722" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="50" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">KAKAROT</text>
+</svg>

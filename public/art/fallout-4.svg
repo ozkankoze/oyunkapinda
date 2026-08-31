@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800" role="img" aria-label="Fallout 4 kapak görseli">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1" gradientTransform="rotate(112 0.5 0.5)">
+<stop offset="0" stop-color="#831843"/><stop offset="1" stop-color="#4c1d95"/>
+</linearGradient>
+<radialGradient id="v" cx="50%" cy="38%" r="78%">
+<stop offset="0.45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.88"/>
+</radialGradient>
+<linearGradient id="f" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0.52" stop-color="#04030c" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.92"/>
+</linearGradient>
+<filter id="n"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+</defs>
+<rect width="600" height="800" fill="#0b0a18"/>
+<rect width="600" height="800" fill="url(#g)"/>
+<rect x="130" y="723" width="145" height="21" rx="10.7" fill="#f0abfc" fill-opacity="0.170" transform="rotate(-15.6 202 733)"/><rect x="478" y="509" width="59" height="24" rx="12.2" fill="#ffffff" fill-opacity="0.149" transform="rotate(17.7 508 521)"/><rect x="98" y="14" width="214" height="31" rx="15.5" fill="#ffffff" fill-opacity="0.079" transform="rotate(-1.9 205 29)"/><rect x="234" y="33" width="54" height="17" rx="8.7" fill="#f0abfc" fill-opacity="0.105" transform="rotate(-24.0 260 42)"/><rect x="153" y="321" width="121" height="22" rx="11.1" fill="#ffffff" fill-opacity="0.174" transform="rotate(-2.5 213 333)"/><rect x="329" y="285" width="148" height="13" rx="6.4" fill="#ffffff" fill-opacity="0.155" transform="rotate(27.6 403 292)"/><rect x="432" y="197" width="137" height="18" rx="8.8" fill="#f0abfc" fill-opacity="0.176" transform="rotate(30.2 501 205)"/><rect x="539" y="85" width="69" height="28" rx="13.9" fill="#ffffff" fill-opacity="0.168" transform="rotate(-9.1 574 99)"/><rect x="158" y="796" width="118" height="14" rx="6.9" fill="#ffffff" fill-opacity="0.147" transform="rotate(5.3 218 803)"/>
+<rect width="600" height="800" fill="url(#v)"/>
+<rect width="600" height="800" fill="url(#f)"/>
+<rect width="600" height="800" filter="url(#n)" opacity="0.055"/>
+<rect x="44" y="644" width="56" height="4" rx="2" fill="#f0abfc"/>
+<text x="44" y="722" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="56" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">FALLOUT 4</text>
+</svg>

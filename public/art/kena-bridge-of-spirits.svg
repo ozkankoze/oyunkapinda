@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800" role="img" aria-label="Kena: Bridge of Spirits kapak görseli">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1" gradientTransform="rotate(106 0.5 0.5)">
+<stop offset="0" stop-color="#581c87"/><stop offset="1" stop-color="#0369a1"/>
+</linearGradient>
+<radialGradient id="v" cx="50%" cy="38%" r="78%">
+<stop offset="0.45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.88"/>
+</radialGradient>
+<linearGradient id="f" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0.52" stop-color="#04030c" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.92"/>
+</linearGradient>
+<filter id="n"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+</defs>
+<rect width="600" height="800" fill="#0b0a18"/>
+<rect width="600" height="800" fill="url(#g)"/>
+<g stroke="#a78bfa" stroke-opacity="0.30" stroke-width="1.8" fill="none" stroke-linecap="round"><path d="M160 480 L269 480 L377 480 L377 533 L460 533"/><circle cx="460" cy="533" r="4" fill="#a78bfa" fill-opacity="0.55" stroke="none"/><path d="M140 360 L40 360 L40 288 L40 382 L40 459"/><circle cx="40" cy="459" r="4" fill="#a78bfa" fill-opacity="0.55" stroke="none"/><path d="M120 220 L39 220 L39 137 L110 137"/><circle cx="110" cy="137" r="4" fill="#a78bfa" fill-opacity="0.55" stroke="none"/><path d="M280 640 L280 685 L280 579 L180 579 L180 650 L112 650 L21 650"/><circle cx="21" cy="650" r="4" fill="#a78bfa" fill-opacity="0.55" stroke="none"/><path d="M20 40 L20 -31 L-84 -31 L-84 -124"/><circle cx="-84" cy="-124" r="4" fill="#a78bfa" fill-opacity="0.55" stroke="none"/><path d="M280 680 L280 733 L280 638 L280 539"/><circle cx="280" cy="539" r="4" fill="#a78bfa" fill-opacity="0.55" stroke="none"/><path d="M420 640 L497 640 L497 540 L446 540 L446 489 L446 380"/><circle cx="446" cy="380" r="4" fill="#a78bfa" fill-opacity="0.55" stroke="none"/><path d="M440 300 L440 410 L440 364 L552 364 L502 364 L598 364 L598 475"/><circle cx="598" cy="475" r="4" fill="#a78bfa" fill-opacity="0.55" stroke="none"/><path d="M220 400 L101 400 L-7 400 L66 400 L168 400"/><circle cx="168" cy="400" r="4" fill="#a78bfa" fill-opacity="0.55" stroke="none"/><path d="M360 660 L360 755 L445 755 L445 802 L358 802"/><circle cx="358" cy="802" r="4" fill="#a78bfa" fill-opacity="0.55" stroke="none"/></g>
+<rect width="600" height="800" fill="url(#v)"/>
+<rect width="600" height="800" fill="url(#f)"/>
+<rect width="600" height="800" filter="url(#n)" opacity="0.055"/>
+<rect x="44" y="594" width="56" height="4" rx="2" fill="#a78bfa"/>
+<text x="44" y="666" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="50" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">KENA: BRIDGE OF</text><text x="44" y="722" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="50" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">SPIRITS</text>
+</svg>

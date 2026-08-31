@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800" role="img" aria-label="Persona 3 Reload kapak görseli">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1" gradientTransform="rotate(88 0.5 0.5)">
+<stop offset="0" stop-color="#581c87"/><stop offset="1" stop-color="#0369a1"/>
+</linearGradient>
+<radialGradient id="v" cx="50%" cy="38%" r="78%">
+<stop offset="0.45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.88"/>
+</radialGradient>
+<linearGradient id="f" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0.52" stop-color="#04030c" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.92"/>
+</linearGradient>
+<filter id="n"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+</defs>
+<rect width="600" height="800" fill="#0b0a18"/>
+<rect width="600" height="800" fill="url(#g)"/>
+<g stroke="#a78bfa" stroke-opacity="0.16" stroke-width="1"><line x1="64" y1="0" x2="64" y2="800"/><line x1="128" y1="0" x2="128" y2="800"/><line x1="192" y1="0" x2="192" y2="800"/><line x1="256" y1="0" x2="256" y2="800"/><line x1="320" y1="0" x2="320" y2="800"/><line x1="384" y1="0" x2="384" y2="800"/><line x1="448" y1="0" x2="448" y2="800"/><line x1="512" y1="0" x2="512" y2="800"/><line x1="576" y1="0" x2="576" y2="800"/><line x1="0" y1="64" x2="600" y2="64"/><line x1="0" y1="128" x2="600" y2="128"/><line x1="0" y1="192" x2="600" y2="192"/><line x1="0" y1="256" x2="600" y2="256"/><line x1="0" y1="320" x2="600" y2="320"/><line x1="0" y1="384" x2="600" y2="384"/><line x1="0" y1="448" x2="600" y2="448"/><line x1="0" y1="512" x2="600" y2="512"/><line x1="0" y1="576" x2="600" y2="576"/><line x1="0" y1="640" x2="600" y2="640"/><line x1="0" y1="704" x2="600" y2="704"/><line x1="0" y1="768" x2="600" y2="768"/></g><rect x="192" y="64" width="64" height="64" fill="#a78bfa" fill-opacity="0.210"/><rect x="128" y="192" width="64" height="64" fill="#a78bfa" fill-opacity="0.175"/><rect x="64" y="576" width="64" height="64" fill="#a78bfa" fill-opacity="0.165"/><rect x="0" y="704" width="64" height="64" fill="#a78bfa" fill-opacity="0.081"/><rect x="512" y="192" width="64" height="64" fill="#a78bfa" fill-opacity="0.165"/><rect x="256" y="512" width="64" height="64" fill="#a78bfa" fill-opacity="0.180"/><rect x="320" y="768" width="64" height="64" fill="#a78bfa" fill-opacity="0.093"/><rect x="0" y="704" width="64" height="64" fill="#a78bfa" fill-opacity="0.123"/><rect x="384" y="64" width="64" height="64" fill="#a78bfa" fill-opacity="0.155"/><rect x="384" y="192" width="64" height="64" fill="#a78bfa" fill-opacity="0.202"/><rect x="128" y="0" width="64" height="64" fill="#a78bfa" fill-opacity="0.090"/><rect x="320" y="128" width="64" height="64" fill="#a78bfa" fill-opacity="0.122"/>
+<rect width="600" height="800" fill="url(#v)"/>
+<rect width="600" height="800" fill="url(#f)"/>
+<rect width="600" height="800" filter="url(#n)" opacity="0.055"/>
+<rect x="44" y="594" width="56" height="4" rx="2" fill="#a78bfa"/>
+<text x="44" y="666" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="50" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">PERSONA 3</text><text x="44" y="722" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="50" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">RELOAD</text>
+</svg>

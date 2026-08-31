@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800" role="img" aria-label="Shadow of the Tomb Raider kapak görseli">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1" gradientTransform="rotate(83 0.5 0.5)">
+<stop offset="0" stop-color="#0e7490"/><stop offset="1" stop-color="#7c3aed"/>
+</linearGradient>
+<radialGradient id="v" cx="50%" cy="38%" r="78%">
+<stop offset="0.45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.88"/>
+</radialGradient>
+<linearGradient id="f" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0.52" stop-color="#04030c" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.92"/>
+</linearGradient>
+<filter id="n"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+</defs>
+<rect width="600" height="800" fill="#0b0a18"/>
+<rect width="600" height="800" fill="url(#g)"/>
+<g stroke="#22d3ee" stroke-opacity="0.16" stroke-width="1"><line x1="69" y1="0" x2="69" y2="800"/><line x1="138" y1="0" x2="138" y2="800"/><line x1="207" y1="0" x2="207" y2="800"/><line x1="276" y1="0" x2="276" y2="800"/><line x1="345" y1="0" x2="345" y2="800"/><line x1="414" y1="0" x2="414" y2="800"/><line x1="483" y1="0" x2="483" y2="800"/><line x1="552" y1="0" x2="552" y2="800"/><line x1="0" y1="69" x2="600" y2="69"/><line x1="0" y1="138" x2="600" y2="138"/><line x1="0" y1="207" x2="600" y2="207"/><line x1="0" y1="276" x2="600" y2="276"/><line x1="0" y1="345" x2="600" y2="345"/><line x1="0" y1="414" x2="600" y2="414"/><line x1="0" y1="483" x2="600" y2="483"/><line x1="0" y1="552" x2="600" y2="552"/><line x1="0" y1="621" x2="600" y2="621"/><line x1="0" y1="690" x2="600" y2="690"/><line x1="0" y1="759" x2="600" y2="759"/></g><rect x="207" y="276" width="69" height="69" fill="#22d3ee" fill-opacity="0.115"/><rect x="69" y="552" width="69" height="69" fill="#22d3ee" fill-opacity="0.164"/><rect x="414" y="552" width="69" height="69" fill="#22d3ee" fill-opacity="0.113"/><rect x="0" y="69" width="69" height="69" fill="#22d3ee" fill-opacity="0.088"/><rect x="414" y="690" width="69" height="69" fill="#22d3ee" fill-opacity="0.084"/><rect x="276" y="690" width="69" height="69" fill="#22d3ee" fill-opacity="0.083"/><rect x="207" y="345" width="69" height="69" fill="#22d3ee" fill-opacity="0.146"/><rect x="0" y="207" width="69" height="69" fill="#22d3ee" fill-opacity="0.152"/><rect x="345" y="690" width="69" height="69" fill="#22d3ee" fill-opacity="0.088"/><rect x="483" y="552" width="69" height="69" fill="#22d3ee" fill-opacity="0.206"/><rect x="69" y="621" width="69" height="69" fill="#22d3ee" fill-opacity="0.104"/><rect x="276" y="0" width="69" height="69" fill="#22d3ee" fill-opacity="0.063"/>
+<rect width="600" height="800" fill="url(#v)"/>
+<rect width="600" height="800" fill="url(#f)"/>
+<rect width="600" height="800" filter="url(#n)" opacity="0.055"/>
+<rect x="44" y="594" width="56" height="4" rx="2" fill="#22d3ee"/>
+<text x="44" y="666" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="50" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">SHADOW OF THE</text><text x="44" y="722" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="50" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">TOMB RAIDER</text>
+</svg>

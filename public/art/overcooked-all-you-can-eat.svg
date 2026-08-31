@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800" role="img" aria-label="Overcooked! All You Can Eat kapak görseli">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1" gradientTransform="rotate(85 0.5 0.5)">
+<stop offset="0" stop-color="#065f46"/><stop offset="1" stop-color="#0e7490"/>
+</linearGradient>
+<radialGradient id="v" cx="50%" cy="38%" r="78%">
+<stop offset="0.45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.88"/>
+</radialGradient>
+<linearGradient id="f" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0.52" stop-color="#04030c" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.92"/>
+</linearGradient>
+<filter id="n"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+</defs>
+<rect width="600" height="800" fill="#0b0a18"/>
+<rect width="600" height="800" fill="url(#g)"/>
+<g stroke="#34d399" stroke-opacity="0.30" stroke-width="1.8" fill="none" stroke-linecap="round"><path d="M580 380 L537 380 L537 284 L452 284 L368 284 L368 393 L305 393"/><circle cx="305" cy="393" r="4" fill="#34d399" fill-opacity="0.55" stroke="none"/><path d="M120 140 L120 89 L120 148 L120 210"/><circle cx="120" cy="210" r="4" fill="#34d399" fill-opacity="0.55" stroke="none"/><path d="M260 640 L260 702 L362 702 L466 702 L534 702 L452 702 L511 702"/><circle cx="511" cy="702" r="4" fill="#34d399" fill-opacity="0.55" stroke="none"/><path d="M120 320 L50 320 L50 211 L50 128"/><circle cx="50" cy="128" r="4" fill="#34d399" fill-opacity="0.55" stroke="none"/><path d="M580 540 L661 540 L754 540 L754 652"/><circle cx="754" cy="652" r="4" fill="#34d399" fill-opacity="0.55" stroke="none"/><path d="M320 620 L376 620 L418 620 L494 620 L539 620"/><circle cx="539" cy="620" r="4" fill="#34d399" fill-opacity="0.55" stroke="none"/><path d="M0 40 L0 95 L74 95 L74 35 L74 -67 L74 -180"/><circle cx="74" cy="-180" r="4" fill="#34d399" fill-opacity="0.55" stroke="none"/><path d="M560 720 L560 817 L560 900 L560 857 L560 805 L560 917"/><circle cx="560" cy="917" r="4" fill="#34d399" fill-opacity="0.55" stroke="none"/><path d="M220 280 L262 280 L150 280 L256 280 L256 378"/><circle cx="256" cy="378" r="4" fill="#34d399" fill-opacity="0.55" stroke="none"/><path d="M220 160 L220 205 L220 123 L150 123 L61 123 L61 189 L61 96"/><circle cx="61" cy="96" r="4" fill="#34d399" fill-opacity="0.55" stroke="none"/></g>
+<rect width="600" height="800" fill="url(#v)"/>
+<rect width="600" height="800" fill="url(#f)"/>
+<rect width="600" height="800" filter="url(#n)" opacity="0.055"/>
+<rect x="44" y="594" width="56" height="4" rx="2" fill="#34d399"/>
+<text x="44" y="666" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="50" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">OVERCOOKED! ALL</text><text x="44" y="722" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="50" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">YOU CAN EAT</text>
+</svg>

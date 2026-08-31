@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800" role="img" aria-label="Helldivers 2 kapak görseli">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1" gradientTransform="rotate(65 0.5 0.5)">
+<stop offset="0" stop-color="#0e7490"/><stop offset="1" stop-color="#7c3aed"/>
+</linearGradient>
+<radialGradient id="v" cx="50%" cy="38%" r="78%">
+<stop offset="0.45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.88"/>
+</radialGradient>
+<linearGradient id="f" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0.52" stop-color="#04030c" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.92"/>
+</linearGradient>
+<filter id="n"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+</defs>
+<rect width="600" height="800" fill="#0b0a18"/>
+<rect width="600" height="800" fill="url(#g)"/>
+<g stroke="#22d3ee" stroke-opacity="0.16" stroke-width="1"><line x1="63" y1="0" x2="63" y2="800"/><line x1="126" y1="0" x2="126" y2="800"/><line x1="189" y1="0" x2="189" y2="800"/><line x1="252" y1="0" x2="252" y2="800"/><line x1="315" y1="0" x2="315" y2="800"/><line x1="378" y1="0" x2="378" y2="800"/><line x1="441" y1="0" x2="441" y2="800"/><line x1="504" y1="0" x2="504" y2="800"/><line x1="567" y1="0" x2="567" y2="800"/><line x1="0" y1="63" x2="600" y2="63"/><line x1="0" y1="126" x2="600" y2="126"/><line x1="0" y1="189" x2="600" y2="189"/><line x1="0" y1="252" x2="600" y2="252"/><line x1="0" y1="315" x2="600" y2="315"/><line x1="0" y1="378" x2="600" y2="378"/><line x1="0" y1="441" x2="600" y2="441"/><line x1="0" y1="504" x2="600" y2="504"/><line x1="0" y1="567" x2="600" y2="567"/><line x1="0" y1="630" x2="600" y2="630"/><line x1="0" y1="693" x2="600" y2="693"/><line x1="0" y1="756" x2="600" y2="756"/></g><rect x="252" y="630" width="63" height="63" fill="#22d3ee" fill-opacity="0.198"/><rect x="441" y="567" width="63" height="63" fill="#22d3ee" fill-opacity="0.050"/><rect x="441" y="315" width="63" height="63" fill="#22d3ee" fill-opacity="0.075"/><rect x="252" y="378" width="63" height="63" fill="#22d3ee" fill-opacity="0.208"/><rect x="189" y="441" width="63" height="63" fill="#22d3ee" fill-opacity="0.112"/><rect x="504" y="189" width="63" height="63" fill="#22d3ee" fill-opacity="0.083"/><rect x="189" y="63" width="63" height="63" fill="#22d3ee" fill-opacity="0.166"/><rect x="441" y="693" width="63" height="63" fill="#22d3ee" fill-opacity="0.058"/><rect x="441" y="567" width="63" height="63" fill="#22d3ee" fill-opacity="0.124"/><rect x="378" y="504" width="63" height="63" fill="#22d3ee" fill-opacity="0.157"/><rect x="441" y="189" width="63" height="63" fill="#22d3ee" fill-opacity="0.173"/><rect x="63" y="252" width="63" height="63" fill="#22d3ee" fill-opacity="0.173"/>
+<rect width="600" height="800" fill="url(#v)"/>
+<rect width="600" height="800" fill="url(#f)"/>
+<rect width="600" height="800" filter="url(#n)" opacity="0.055"/>
+<rect x="44" y="644" width="56" height="4" rx="2" fill="#22d3ee"/>
+<text x="44" y="722" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="56" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">HELLDIVERS 2</text>
+</svg>

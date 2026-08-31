@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800" role="img" aria-label="LEGO Marvel Super Heroes 2 kapak görseli">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1" gradientTransform="rotate(81 0.5 0.5)">
+<stop offset="0" stop-color="#134e4a"/><stop offset="1" stop-color="#1e40af"/>
+</linearGradient>
+<radialGradient id="v" cx="50%" cy="38%" r="78%">
+<stop offset="0.45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.88"/>
+</radialGradient>
+<linearGradient id="f" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0.52" stop-color="#04030c" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.92"/>
+</linearGradient>
+<filter id="n"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+</defs>
+<rect width="600" height="800" fill="#0b0a18"/>
+<rect width="600" height="800" fill="url(#g)"/>
+<g stroke="#5eead4" stroke-opacity="0.30" stroke-width="1.8" fill="none" stroke-linecap="round"><path d="M260 80 L260 40 L188 40 L300 40 L373 40 L373 -48"/><circle cx="373" cy="-48" r="4" fill="#5eead4" fill-opacity="0.55" stroke="none"/><path d="M220 460 L178 460 L178 554 L178 482 L178 385 L266 385"/><circle cx="266" cy="385" r="4" fill="#5eead4" fill-opacity="0.55" stroke="none"/><path d="M340 220 L448 220 L346 220 L346 325 L346 425"/><circle cx="346" cy="425" r="4" fill="#5eead4" fill-opacity="0.55" stroke="none"/><path d="M480 600 L372 600 L476 600 L426 600 L426 687 L426 757"/><circle cx="426" cy="757" r="4" fill="#5eead4" fill-opacity="0.55" stroke="none"/><path d="M420 500 L420 591 L420 534 L420 460"/><circle cx="420" cy="460" r="4" fill="#5eead4" fill-opacity="0.55" stroke="none"/><path d="M580 540 L510 540 L579 540 L579 471"/><circle cx="579" cy="471" r="4" fill="#5eead4" fill-opacity="0.55" stroke="none"/><path d="M580 320 L483 320 L483 404 L483 444 L483 375"/><circle cx="483" cy="375" r="4" fill="#5eead4" fill-opacity="0.55" stroke="none"/><path d="M560 720 L560 678 L560 583 L442 583 L551 583"/><circle cx="551" cy="583" r="4" fill="#5eead4" fill-opacity="0.55" stroke="none"/><path d="M580 180 L530 180 L619 180 L619 135 L619 79 L619 -13"/><circle cx="619" cy="-13" r="4" fill="#5eead4" fill-opacity="0.55" stroke="none"/><path d="M360 540 L455 540 L455 433 L409 433 L498 433 L548 433 L548 551"/><circle cx="548" cy="551" r="4" fill="#5eead4" fill-opacity="0.55" stroke="none"/></g>
+<rect width="600" height="800" fill="url(#v)"/>
+<rect width="600" height="800" fill="url(#f)"/>
+<rect width="600" height="800" filter="url(#n)" opacity="0.055"/>
+<rect x="44" y="594" width="56" height="4" rx="2" fill="#5eead4"/>
+<text x="44" y="666" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="50" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">LEGO MARVEL</text><text x="44" y="722" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="50" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">SUPER HEROES 2</text>
+</svg>

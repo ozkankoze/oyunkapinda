@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800" role="img" aria-label="Sand Land kapak görseli">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1" gradientTransform="rotate(102 0.5 0.5)">
+<stop offset="0" stop-color="#7c2d12"/><stop offset="1" stop-color="#b45309"/>
+</linearGradient>
+<radialGradient id="v" cx="50%" cy="38%" r="78%">
+<stop offset="0.45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.88"/>
+</radialGradient>
+<linearGradient id="f" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0.52" stop-color="#04030c" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.92"/>
+</linearGradient>
+<filter id="n"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+</defs>
+<rect width="600" height="800" fill="#0b0a18"/>
+<rect width="600" height="800" fill="url(#g)"/>
+<g stroke="#fbbf24" stroke-opacity="0.16" stroke-width="1"><line x1="65" y1="0" x2="65" y2="800"/><line x1="130" y1="0" x2="130" y2="800"/><line x1="195" y1="0" x2="195" y2="800"/><line x1="260" y1="0" x2="260" y2="800"/><line x1="325" y1="0" x2="325" y2="800"/><line x1="390" y1="0" x2="390" y2="800"/><line x1="455" y1="0" x2="455" y2="800"/><line x1="520" y1="0" x2="520" y2="800"/><line x1="585" y1="0" x2="585" y2="800"/><line x1="0" y1="65" x2="600" y2="65"/><line x1="0" y1="130" x2="600" y2="130"/><line x1="0" y1="195" x2="600" y2="195"/><line x1="0" y1="260" x2="600" y2="260"/><line x1="0" y1="325" x2="600" y2="325"/><line x1="0" y1="390" x2="600" y2="390"/><line x1="0" y1="455" x2="600" y2="455"/><line x1="0" y1="520" x2="600" y2="520"/><line x1="0" y1="585" x2="600" y2="585"/><line x1="0" y1="650" x2="600" y2="650"/><line x1="0" y1="715" x2="600" y2="715"/><line x1="0" y1="780" x2="600" y2="780"/></g><rect x="65" y="130" width="65" height="65" fill="#fbbf24" fill-opacity="0.054"/><rect x="0" y="0" width="65" height="65" fill="#fbbf24" fill-opacity="0.138"/><rect x="455" y="195" width="65" height="65" fill="#fbbf24" fill-opacity="0.095"/><rect x="65" y="585" width="65" height="65" fill="#fbbf24" fill-opacity="0.079"/><rect x="260" y="325" width="65" height="65" fill="#fbbf24" fill-opacity="0.116"/><rect x="65" y="715" width="65" height="65" fill="#fbbf24" fill-opacity="0.084"/><rect x="65" y="715" width="65" height="65" fill="#fbbf24" fill-opacity="0.065"/><rect x="260" y="65" width="65" height="65" fill="#fbbf24" fill-opacity="0.131"/><rect x="65" y="520" width="65" height="65" fill="#fbbf24" fill-opacity="0.140"/><rect x="520" y="715" width="65" height="65" fill="#fbbf24" fill-opacity="0.198"/><rect x="390" y="65" width="65" height="65" fill="#fbbf24" fill-opacity="0.058"/><rect x="195" y="130" width="65" height="65" fill="#fbbf24" fill-opacity="0.182"/>
+<rect width="600" height="800" fill="url(#v)"/>
+<rect width="600" height="800" fill="url(#f)"/>
+<rect width="600" height="800" filter="url(#n)" opacity="0.055"/>
+<rect x="44" y="644" width="56" height="4" rx="2" fill="#fbbf24"/>
+<text x="44" y="722" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="56" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">SAND LAND</text>
+</svg>

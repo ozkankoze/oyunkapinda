@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800" role="img" aria-label="Prey kapak görseli">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1" gradientTransform="rotate(56 0.5 0.5)">
+<stop offset="0" stop-color="#831843"/><stop offset="1" stop-color="#4c1d95"/>
+</linearGradient>
+<radialGradient id="v" cx="50%" cy="38%" r="78%">
+<stop offset="0.45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.88"/>
+</radialGradient>
+<linearGradient id="f" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0.52" stop-color="#04030c" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.92"/>
+</linearGradient>
+<filter id="n"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+</defs>
+<rect width="600" height="800" fill="#0b0a18"/>
+<rect width="600" height="800" fill="url(#g)"/>
+<g stroke="#f0abfc" stroke-opacity="0.30" stroke-width="1.8" fill="none" stroke-linecap="round"><path d="M460 520 L460 401 L460 456 L460 547"/><circle cx="460" cy="547" r="4" fill="#f0abfc" fill-opacity="0.55" stroke="none"/><path d="M320 780 L320 679 L398 679 L476 679 L476 747 L386 747 L386 864"/><circle cx="386" cy="864" r="4" fill="#f0abfc" fill-opacity="0.55" stroke="none"/><path d="M480 220 L529 220 L529 101 L529 8 L529 98 L622 98"/><circle cx="622" cy="98" r="4" fill="#f0abfc" fill-opacity="0.55" stroke="none"/><path d="M560 360 L560 415 L448 415 L448 472"/><circle cx="448" cy="472" r="4" fill="#f0abfc" fill-opacity="0.55" stroke="none"/><path d="M240 240 L292 240 L292 200 L233 200 L233 282"/><circle cx="233" cy="282" r="4" fill="#f0abfc" fill-opacity="0.55" stroke="none"/><path d="M140 720 L256 720 L256 622 L256 697 L256 616 L150 616"/><circle cx="150" cy="616" r="4" fill="#f0abfc" fill-opacity="0.55" stroke="none"/><path d="M160 180 L269 180 L269 282 L222 282 L222 382 L222 462"/><circle cx="222" cy="462" r="4" fill="#f0abfc" fill-opacity="0.55" stroke="none"/><path d="M500 640 L500 596 L389 596 L506 596 L506 539 L623 539"/><circle cx="623" cy="539" r="4" fill="#f0abfc" fill-opacity="0.55" stroke="none"/><path d="M360 560 L411 560 L411 504 L411 584 L469 584"/><circle cx="469" cy="584" r="4" fill="#f0abfc" fill-opacity="0.55" stroke="none"/><path d="M40 740 L40 699 L-7 699 L69 699 L14 699 L-38 699 L-38 752"/><circle cx="-38" cy="752" r="4" fill="#f0abfc" fill-opacity="0.55" stroke="none"/></g>
+<rect width="600" height="800" fill="url(#v)"/>
+<rect width="600" height="800" fill="url(#f)"/>
+<rect width="600" height="800" filter="url(#n)" opacity="0.055"/>
+<rect x="44" y="644" width="56" height="4" rx="2" fill="#f0abfc"/>
+<text x="44" y="722" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="56" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">PREY</text>
+</svg>

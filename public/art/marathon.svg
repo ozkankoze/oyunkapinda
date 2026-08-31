@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800" role="img" aria-label="Marathon kapak görseli">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1" gradientTransform="rotate(46 0.5 0.5)">
+<stop offset="0" stop-color="#7c2d12"/><stop offset="1" stop-color="#b45309"/>
+</linearGradient>
+<radialGradient id="v" cx="50%" cy="38%" r="78%">
+<stop offset="0.45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.88"/>
+</radialGradient>
+<linearGradient id="f" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0.52" stop-color="#04030c" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.92"/>
+</linearGradient>
+<filter id="n"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+</defs>
+<rect width="600" height="800" fill="#0b0a18"/>
+<rect width="600" height="800" fill="url(#g)"/>
+<g stroke="#fbbf24" stroke-opacity="0.16" stroke-width="1"><line x1="69" y1="0" x2="69" y2="800"/><line x1="138" y1="0" x2="138" y2="800"/><line x1="207" y1="0" x2="207" y2="800"/><line x1="276" y1="0" x2="276" y2="800"/><line x1="345" y1="0" x2="345" y2="800"/><line x1="414" y1="0" x2="414" y2="800"/><line x1="483" y1="0" x2="483" y2="800"/><line x1="552" y1="0" x2="552" y2="800"/><line x1="0" y1="69" x2="600" y2="69"/><line x1="0" y1="138" x2="600" y2="138"/><line x1="0" y1="207" x2="600" y2="207"/><line x1="0" y1="276" x2="600" y2="276"/><line x1="0" y1="345" x2="600" y2="345"/><line x1="0" y1="414" x2="600" y2="414"/><line x1="0" y1="483" x2="600" y2="483"/><line x1="0" y1="552" x2="600" y2="552"/><line x1="0" y1="621" x2="600" y2="621"/><line x1="0" y1="690" x2="600" y2="690"/><line x1="0" y1="759" x2="600" y2="759"/></g><rect x="69" y="483" width="69" height="69" fill="#fbbf24" fill-opacity="0.093"/><rect x="345" y="621" width="69" height="69" fill="#fbbf24" fill-opacity="0.076"/><rect x="0" y="207" width="69" height="69" fill="#fbbf24" fill-opacity="0.186"/><rect x="276" y="276" width="69" height="69" fill="#fbbf24" fill-opacity="0.055"/><rect x="0" y="0" width="69" height="69" fill="#fbbf24" fill-opacity="0.162"/><rect x="138" y="69" width="69" height="69" fill="#fbbf24" fill-opacity="0.121"/><rect x="138" y="690" width="69" height="69" fill="#fbbf24" fill-opacity="0.129"/><rect x="552" y="621" width="69" height="69" fill="#fbbf24" fill-opacity="0.098"/><rect x="552" y="0" width="69" height="69" fill="#fbbf24" fill-opacity="0.160"/><rect x="276" y="414" width="69" height="69" fill="#fbbf24" fill-opacity="0.198"/><rect x="276" y="345" width="69" height="69" fill="#fbbf24" fill-opacity="0.090"/><rect x="207" y="207" width="69" height="69" fill="#fbbf24" fill-opacity="0.065"/>
+<rect width="600" height="800" fill="url(#v)"/>
+<rect width="600" height="800" fill="url(#f)"/>
+<rect width="600" height="800" filter="url(#n)" opacity="0.055"/>
+<rect x="44" y="644" width="56" height="4" rx="2" fill="#fbbf24"/>
+<text x="44" y="722" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="56" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">MARATHON</text>
+</svg>

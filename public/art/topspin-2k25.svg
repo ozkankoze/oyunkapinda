@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800" role="img" aria-label="TopSpin 2K25 kapak görseli">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1" gradientTransform="rotate(30 0.5 0.5)">
+<stop offset="0" stop-color="#4c1d95"/><stop offset="1" stop-color="#be185d"/>
+</linearGradient>
+<radialGradient id="v" cx="50%" cy="38%" r="78%">
+<stop offset="0.45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.88"/>
+</radialGradient>
+<linearGradient id="f" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0.52" stop-color="#04030c" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.92"/>
+</linearGradient>
+<filter id="n"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+</defs>
+<rect width="600" height="800" fill="#0b0a18"/>
+<rect width="600" height="800" fill="url(#g)"/>
+<rect x="237" y="371" width="160" height="27" rx="13.7" fill="#f472b6" fill-opacity="0.101" transform="rotate(31.6 318 385)"/><rect x="112" y="563" width="180" height="25" rx="12.6" fill="#ffffff" fill-opacity="0.140" transform="rotate(-4.3 202 576)"/><rect x="356" y="363" width="136" height="34" rx="16.9" fill="#ffffff" fill-opacity="0.169" transform="rotate(2.9 424 380)"/><rect x="293" y="785" width="183" height="15" rx="7.7" fill="#f472b6" fill-opacity="0.135" transform="rotate(-10.4 385 793)"/><rect x="5" y="502" width="194" height="30" rx="15.2" fill="#ffffff" fill-opacity="0.054" transform="rotate(-22.1 102 517)"/><rect x="244" y="65" width="95" height="16" rx="8.1" fill="#ffffff" fill-opacity="0.074" transform="rotate(-17.8 292 73)"/><rect x="115" y="685" width="201" height="26" rx="12.9" fill="#f472b6" fill-opacity="0.143" transform="rotate(4.7 215 698)"/><rect x="559" y="26" width="75" height="33" rx="16.5" fill="#ffffff" fill-opacity="0.113" transform="rotate(-27.3 596 42)"/><rect x="537" y="161" width="131" height="24" rx="12.0" fill="#ffffff" fill-opacity="0.090" transform="rotate(15.7 602 173)"/>
+<rect width="600" height="800" fill="url(#v)"/>
+<rect width="600" height="800" fill="url(#f)"/>
+<rect width="600" height="800" filter="url(#n)" opacity="0.055"/>
+<rect x="44" y="644" width="56" height="4" rx="2" fill="#f472b6"/>
+<text x="44" y="722" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="56" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">TOPSPIN 2K25</text>
+</svg>

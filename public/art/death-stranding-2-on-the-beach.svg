@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800" role="img" aria-label="Death Stranding 2: On the Beach kapak görseli">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1" gradientTransform="rotate(84 0.5 0.5)">
+<stop offset="0" stop-color="#7c2d12"/><stop offset="1" stop-color="#b45309"/>
+</linearGradient>
+<radialGradient id="v" cx="50%" cy="38%" r="78%">
+<stop offset="0.45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.88"/>
+</radialGradient>
+<linearGradient id="f" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0.52" stop-color="#04030c" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.92"/>
+</linearGradient>
+<filter id="n"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+</defs>
+<rect width="600" height="800" fill="#0b0a18"/>
+<rect width="600" height="800" fill="url(#g)"/>
+<g stroke="#fbbf24" stroke-opacity="0.30" stroke-width="1.8" fill="none" stroke-linecap="round"><path d="M100 540 L178 540 L246 540 L246 615"/><circle cx="246" cy="615" r="4" fill="#fbbf24" fill-opacity="0.55" stroke="none"/><path d="M540 200 L540 258 L540 140 L622 140 L622 90"/><circle cx="622" cy="90" r="4" fill="#fbbf24" fill-opacity="0.55" stroke="none"/><path d="M80 700 L80 798 L19 798 L-76 798"/><circle cx="-76" cy="798" r="4" fill="#fbbf24" fill-opacity="0.55" stroke="none"/><path d="M300 60 L208 60 L322 60 L322 109 L216 109 L157 109 L199 109"/><circle cx="199" cy="109" r="4" fill="#fbbf24" fill-opacity="0.55" stroke="none"/><path d="M100 60 L49 60 L160 60 L106 60 L106 153"/><circle cx="106" cy="153" r="4" fill="#fbbf24" fill-opacity="0.55" stroke="none"/><path d="M380 600 L380 691 L380 598 L380 552"/><circle cx="380" cy="552" r="4" fill="#fbbf24" fill-opacity="0.55" stroke="none"/><path d="M300 440 L345 440 L406 440 L406 340"/><circle cx="406" cy="340" r="4" fill="#fbbf24" fill-opacity="0.55" stroke="none"/><path d="M20 420 L-98 420 L-185 420 L-274 420 L-274 521"/><circle cx="-274" cy="521" r="4" fill="#fbbf24" fill-opacity="0.55" stroke="none"/><path d="M60 240 L-6 240 L-122 240 L-49 240"/><circle cx="-49" cy="240" r="4" fill="#fbbf24" fill-opacity="0.55" stroke="none"/><path d="M600 640 L600 744 L600 849 L521 849 L469 849 L469 788 L469 836"/><circle cx="469" cy="836" r="4" fill="#fbbf24" fill-opacity="0.55" stroke="none"/></g>
+<rect width="600" height="800" fill="url(#v)"/>
+<rect width="600" height="800" fill="url(#f)"/>
+<rect width="600" height="800" filter="url(#n)" opacity="0.055"/>
+<rect x="44" y="594" width="56" height="4" rx="2" fill="#fbbf24"/>
+<text x="44" y="666" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="50" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">DEATH STRANDING</text><text x="44" y="722" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="50" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">2: ON THE BEACH</text>
+</svg>

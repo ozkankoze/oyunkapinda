@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800" role="img" aria-label="Slay the Spire kapak görseli">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1" gradientTransform="rotate(27 0.5 0.5)">
+<stop offset="0" stop-color="#0e7490"/><stop offset="1" stop-color="#7c3aed"/>
+</linearGradient>
+<radialGradient id="v" cx="50%" cy="38%" r="78%">
+<stop offset="0.45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.88"/>
+</radialGradient>
+<linearGradient id="f" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0.52" stop-color="#04030c" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.92"/>
+</linearGradient>
+<filter id="n"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+</defs>
+<rect width="600" height="800" fill="#0b0a18"/>
+<rect width="600" height="800" fill="url(#g)"/>
+<g stroke="#22d3ee" stroke-opacity="0.30" stroke-width="1.8" fill="none" stroke-linecap="round"><path d="M100 740 L-14 740 L105 740 L105 676"/><circle cx="105" cy="676" r="4" fill="#22d3ee" fill-opacity="0.55" stroke="none"/><path d="M540 320 L629 320 L521 320 L521 263"/><circle cx="521" cy="263" r="4" fill="#22d3ee" fill-opacity="0.55" stroke="none"/><path d="M580 700 L636 700 L636 796 L564 796 L518 796 L518 746 L518 629"/><circle cx="518" cy="629" r="4" fill="#22d3ee" fill-opacity="0.55" stroke="none"/><path d="M320 400 L320 511 L320 425 L433 425"/><circle cx="433" cy="425" r="4" fill="#22d3ee" fill-opacity="0.55" stroke="none"/><path d="M440 780 L490 780 L490 726 L490 668 L420 668 L489 668"/><circle cx="489" cy="668" r="4" fill="#22d3ee" fill-opacity="0.55" stroke="none"/><path d="M120 740 L120 695 L120 807 L120 881 L120 944"/><circle cx="120" cy="944" r="4" fill="#22d3ee" fill-opacity="0.55" stroke="none"/><path d="M560 40 L460 40 L382 40 L382 91 L316 91 L247 91"/><circle cx="247" cy="91" r="4" fill="#22d3ee" fill-opacity="0.55" stroke="none"/><path d="M560 660 L486 660 L552 660 L552 590 L552 516 L552 399"/><circle cx="552" cy="399" r="4" fill="#22d3ee" fill-opacity="0.55" stroke="none"/><path d="M580 680 L580 762 L580 648 L667 648 L667 714 L747 714"/><circle cx="747" cy="714" r="4" fill="#22d3ee" fill-opacity="0.55" stroke="none"/><path d="M0 360 L0 277 L0 387 L0 495 L0 612 L-77 612"/><circle cx="-77" cy="612" r="4" fill="#22d3ee" fill-opacity="0.55" stroke="none"/></g>
+<rect width="600" height="800" fill="url(#v)"/>
+<rect width="600" height="800" fill="url(#f)"/>
+<rect width="600" height="800" filter="url(#n)" opacity="0.055"/>
+<rect x="44" y="644" width="56" height="4" rx="2" fill="#22d3ee"/>
+<text x="44" y="722" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="56" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">SLAY THE SPIRE</text>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800" role="img" aria-label="MediEvil kapak görseli">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1" gradientTransform="rotate(73 0.5 0.5)">
+<stop offset="0" stop-color="#134e4a"/><stop offset="1" stop-color="#1e40af"/>
+</linearGradient>
+<radialGradient id="v" cx="50%" cy="38%" r="78%">
+<stop offset="0.45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.88"/>
+</radialGradient>
+<linearGradient id="f" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0.52" stop-color="#04030c" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.92"/>
+</linearGradient>
+<filter id="n"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+</defs>
+<rect width="600" height="800" fill="#0b0a18"/>
+<rect width="600" height="800" fill="url(#g)"/>
+<g stroke="#5eead4" stroke-opacity="0.30" stroke-width="1.8" fill="none" stroke-linecap="round"><path d="M380 120 L443 120 L443 237 L443 278"/><circle cx="443" cy="278" r="4" fill="#5eead4" fill-opacity="0.55" stroke="none"/><path d="M180 480 L229 480 L274 480 L274 533 L224 533 L276 533"/><circle cx="276" cy="533" r="4" fill="#5eead4" fill-opacity="0.55" stroke="none"/><path d="M140 760 L246 760 L193 760 L294 760"/><circle cx="294" cy="760" r="4" fill="#5eead4" fill-opacity="0.55" stroke="none"/><path d="M360 720 L303 720 L214 720 L214 620 L214 543 L214 617 L310 617"/><circle cx="310" cy="617" r="4" fill="#5eead4" fill-opacity="0.55" stroke="none"/><path d="M60 800 L60 700 L139 700 L139 774"/><circle cx="139" cy="774" r="4" fill="#5eead4" fill-opacity="0.55" stroke="none"/><path d="M180 140 L180 98 L116 98 L116 36 L116 86"/><circle cx="116" cy="86" r="4" fill="#5eead4" fill-opacity="0.55" stroke="none"/><path d="M140 740 L140 797 L140 904 L87 904 L-11 904"/><circle cx="-11" cy="904" r="4" fill="#5eead4" fill-opacity="0.55" stroke="none"/><path d="M140 80 L91 80 L91 19 L91 109"/><circle cx="91" cy="109" r="4" fill="#5eead4" fill-opacity="0.55" stroke="none"/><path d="M260 60 L351 60 L351 169 L292 169 L390 169 L277 169"/><circle cx="277" cy="169" r="4" fill="#5eead4" fill-opacity="0.55" stroke="none"/><path d="M520 360 L631 360 L631 456 L631 369"/><circle cx="631" cy="369" r="4" fill="#5eead4" fill-opacity="0.55" stroke="none"/></g>
+<rect width="600" height="800" fill="url(#v)"/>
+<rect width="600" height="800" fill="url(#f)"/>
+<rect width="600" height="800" filter="url(#n)" opacity="0.055"/>
+<rect x="44" y="644" width="56" height="4" rx="2" fill="#5eead4"/>
+<text x="44" y="722" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="56" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">MEDIEVIL</text>
+</svg>

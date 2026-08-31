@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800" role="img" aria-label="Wolfenstein II: The New Colossus kapak görseli">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1" gradientTransform="rotate(112 0.5 0.5)">
+<stop offset="0" stop-color="#831843"/><stop offset="1" stop-color="#4c1d95"/>
+</linearGradient>
+<radialGradient id="v" cx="50%" cy="38%" r="78%">
+<stop offset="0.45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.88"/>
+</radialGradient>
+<linearGradient id="f" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0.52" stop-color="#04030c" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.92"/>
+</linearGradient>
+<filter id="n"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+</defs>
+<rect width="600" height="800" fill="#0b0a18"/>
+<rect width="600" height="800" fill="url(#g)"/>
+<g stroke="#f0abfc" stroke-opacity="0.16" stroke-width="1"><line x1="61" y1="0" x2="61" y2="800"/><line x1="122" y1="0" x2="122" y2="800"/><line x1="183" y1="0" x2="183" y2="800"/><line x1="244" y1="0" x2="244" y2="800"/><line x1="305" y1="0" x2="305" y2="800"/><line x1="366" y1="0" x2="366" y2="800"/><line x1="427" y1="0" x2="427" y2="800"/><line x1="488" y1="0" x2="488" y2="800"/><line x1="549" y1="0" x2="549" y2="800"/><line x1="0" y1="61" x2="600" y2="61"/><line x1="0" y1="122" x2="600" y2="122"/><line x1="0" y1="183" x2="600" y2="183"/><line x1="0" y1="244" x2="600" y2="244"/><line x1="0" y1="305" x2="600" y2="305"/><line x1="0" y1="366" x2="600" y2="366"/><line x1="0" y1="427" x2="600" y2="427"/><line x1="0" y1="488" x2="600" y2="488"/><line x1="0" y1="549" x2="600" y2="549"/><line x1="0" y1="610" x2="600" y2="610"/><line x1="0" y1="671" x2="600" y2="671"/><line x1="0" y1="732" x2="600" y2="732"/><line x1="0" y1="793" x2="600" y2="793"/></g><rect x="122" y="244" width="61" height="61" fill="#f0abfc" fill-opacity="0.203"/><rect x="183" y="0" width="61" height="61" fill="#f0abfc" fill-opacity="0.094"/><rect x="0" y="488" width="61" height="61" fill="#f0abfc" fill-opacity="0.164"/><rect x="61" y="488" width="61" height="61" fill="#f0abfc" fill-opacity="0.188"/><rect x="61" y="61" width="61" height="61" fill="#f0abfc" fill-opacity="0.072"/><rect x="183" y="427" width="61" height="61" fill="#f0abfc" fill-opacity="0.106"/><rect x="305" y="122" width="61" height="61" fill="#f0abfc" fill-opacity="0.167"/><rect x="244" y="427" width="61" height="61" fill="#f0abfc" fill-opacity="0.185"/><rect x="0" y="122" width="61" height="61" fill="#f0abfc" fill-opacity="0.190"/><rect x="244" y="732" width="61" height="61" fill="#f0abfc" fill-opacity="0.112"/><rect x="366" y="244" width="61" height="61" fill="#f0abfc" fill-opacity="0.092"/><rect x="183" y="427" width="61" height="61" fill="#f0abfc" fill-opacity="0.114"/>
+<rect width="600" height="800" fill="url(#v)"/>
+<rect width="600" height="800" fill="url(#f)"/>
+<rect width="600" height="800" filter="url(#n)" opacity="0.055"/>
+<rect x="44" y="562" width="56" height="4" rx="2" fill="#f0abfc"/>
+<text x="44" y="626" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="42" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">WOLFENSTEIN II:</text><text x="44" y="674" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="42" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">THE NEW</text><text x="44" y="722" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="42" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">COLOSSUS</text>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800" role="img" aria-label="Celeste kapak görseli">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1" gradientTransform="rotate(99 0.5 0.5)">
+<stop offset="0" stop-color="#0e7490"/><stop offset="1" stop-color="#7c3aed"/>
+</linearGradient>
+<radialGradient id="v" cx="50%" cy="38%" r="78%">
+<stop offset="0.45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.88"/>
+</radialGradient>
+<linearGradient id="f" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0.52" stop-color="#04030c" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.92"/>
+</linearGradient>
+<filter id="n"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+</defs>
+<rect width="600" height="800" fill="#0b0a18"/>
+<rect width="600" height="800" fill="url(#g)"/>
+<g stroke="#22d3ee" stroke-opacity="0.30" stroke-width="1.8" fill="none" stroke-linecap="round"><path d="M120 660 L120 546 L120 602 L120 538 L120 481 L120 427 L166 427"/><circle cx="166" cy="427" r="4" fill="#22d3ee" fill-opacity="0.55" stroke="none"/><path d="M480 60 L480 137 L480 249 L397 249 L487 249"/><circle cx="487" cy="249" r="4" fill="#22d3ee" fill-opacity="0.55" stroke="none"/><path d="M0 740 L-76 740 L11 740 L-86 740 L3 740 L88 740"/><circle cx="88" cy="740" r="4" fill="#22d3ee" fill-opacity="0.55" stroke="none"/><path d="M540 140 L432 140 L432 37 L539 37 L644 37"/><circle cx="644" cy="37" r="4" fill="#22d3ee" fill-opacity="0.55" stroke="none"/><path d="M320 500 L320 611 L405 611 L405 682 L405 628 L405 588"/><circle cx="405" cy="588" r="4" fill="#22d3ee" fill-opacity="0.55" stroke="none"/><path d="M580 640 L580 590 L580 673 L580 614"/><circle cx="580" cy="614" r="4" fill="#22d3ee" fill-opacity="0.55" stroke="none"/><path d="M400 260 L400 338 L400 456 L400 350"/><circle cx="400" cy="350" r="4" fill="#22d3ee" fill-opacity="0.55" stroke="none"/><path d="M200 460 L277 460 L381 460 L381 559"/><circle cx="381" cy="559" r="4" fill="#22d3ee" fill-opacity="0.55" stroke="none"/><path d="M420 40 L420 135 L350 135 L350 208 L438 208 L438 289 L438 378"/><circle cx="438" cy="378" r="4" fill="#22d3ee" fill-opacity="0.55" stroke="none"/><path d="M160 80 L160 150 L71 150 L13 150 L13 242"/><circle cx="13" cy="242" r="4" fill="#22d3ee" fill-opacity="0.55" stroke="none"/></g>
+<rect width="600" height="800" fill="url(#v)"/>
+<rect width="600" height="800" fill="url(#f)"/>
+<rect width="600" height="800" filter="url(#n)" opacity="0.055"/>
+<rect x="44" y="644" width="56" height="4" rx="2" fill="#22d3ee"/>
+<text x="44" y="722" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="56" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">CELESTE</text>
+</svg>

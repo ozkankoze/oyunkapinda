@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800" role="img" aria-label="Romancing SaGa 2: Revenge of the Seven kapak görseli">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1" gradientTransform="rotate(97 0.5 0.5)">
+<stop offset="0" stop-color="#0e7490"/><stop offset="1" stop-color="#7c3aed"/>
+</linearGradient>
+<radialGradient id="v" cx="50%" cy="38%" r="78%">
+<stop offset="0.45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.88"/>
+</radialGradient>
+<linearGradient id="f" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0.52" stop-color="#04030c" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.92"/>
+</linearGradient>
+<filter id="n"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+</defs>
+<rect width="600" height="800" fill="#0b0a18"/>
+<rect width="600" height="800" fill="url(#g)"/>
+<g stroke="#22d3ee" stroke-opacity="0.30" stroke-width="1.8" fill="none" stroke-linecap="round"><path d="M100 60 L150 60 L150 -56 L249 -56 L353 -56 L353 -118 L275 -118"/><circle cx="275" cy="-118" r="4" fill="#22d3ee" fill-opacity="0.55" stroke="none"/><path d="M100 140 L100 35 L154 35 L106 35"/><circle cx="106" cy="35" r="4" fill="#22d3ee" fill-opacity="0.55" stroke="none"/><path d="M520 660 L404 660 L340 660 L229 660 L229 552 L229 446"/><circle cx="229" cy="446" r="4" fill="#22d3ee" fill-opacity="0.55" stroke="none"/><path d="M560 660 L560 593 L560 684 L460 684 L460 611 L460 570 L460 491"/><circle cx="460" cy="491" r="4" fill="#22d3ee" fill-opacity="0.55" stroke="none"/><path d="M300 520 L300 588 L365 588 L280 588"/><circle cx="280" cy="588" r="4" fill="#22d3ee" fill-opacity="0.55" stroke="none"/><path d="M300 20 L300 83 L226 83 L125 83"/><circle cx="125" cy="83" r="4" fill="#22d3ee" fill-opacity="0.55" stroke="none"/><path d="M40 160 L-76 160 L-167 160 L-219 160"/><circle cx="-219" cy="160" r="4" fill="#22d3ee" fill-opacity="0.55" stroke="none"/><path d="M540 220 L540 260 L540 362 L491 362"/><circle cx="491" cy="362" r="4" fill="#22d3ee" fill-opacity="0.55" stroke="none"/><path d="M560 540 L467 540 L527 540 L610 540 L610 655"/><circle cx="610" cy="655" r="4" fill="#22d3ee" fill-opacity="0.55" stroke="none"/><path d="M320 260 L320 141 L320 217 L393 217 L393 264 L393 315 L493 315"/><circle cx="493" cy="315" r="4" fill="#22d3ee" fill-opacity="0.55" stroke="none"/></g>
+<rect width="600" height="800" fill="url(#v)"/>
+<rect width="600" height="800" fill="url(#f)"/>
+<rect width="600" height="800" filter="url(#n)" opacity="0.055"/>
+<rect x="44" y="562" width="56" height="4" rx="2" fill="#22d3ee"/>
+<text x="44" y="626" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="42" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">ROMANCING SAGA</text><text x="44" y="674" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="42" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">2: REVENGE OF</text><text x="44" y="722" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="42" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">THE SEVEN</text>
+</svg>

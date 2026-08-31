@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800" role="img" aria-label="Armored Core VI: Fires of Rubicon kapak görseli">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1" gradientTransform="rotate(25 0.5 0.5)">
+<stop offset="0" stop-color="#065f46"/><stop offset="1" stop-color="#0e7490"/>
+</linearGradient>
+<radialGradient id="v" cx="50%" cy="38%" r="78%">
+<stop offset="0.45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.88"/>
+</radialGradient>
+<linearGradient id="f" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0.52" stop-color="#04030c" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.92"/>
+</linearGradient>
+<filter id="n"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+</defs>
+<rect width="600" height="800" fill="#0b0a18"/>
+<rect width="600" height="800" fill="url(#g)"/>
+<g stroke="#34d399" stroke-opacity="0.30" stroke-width="1.8" fill="none" stroke-linecap="round"><path d="M540 520 L592 520 L512 520 L512 472 L512 426 L619 426"/><circle cx="619" cy="426" r="4" fill="#34d399" fill-opacity="0.55" stroke="none"/><path d="M580 80 L580 7 L532 7 L448 7 L448 114 L363 114 L460 114"/><circle cx="460" cy="114" r="4" fill="#34d399" fill-opacity="0.55" stroke="none"/><path d="M420 640 L359 640 L359 711 L439 711 L439 653 L439 540"/><circle cx="439" cy="540" r="4" fill="#34d399" fill-opacity="0.55" stroke="none"/><path d="M80 280 L164 280 L164 342 L276 342"/><circle cx="276" cy="342" r="4" fill="#34d399" fill-opacity="0.55" stroke="none"/><path d="M520 0 L431 0 L549 0 L636 0 L636 -45"/><circle cx="636" cy="-45" r="4" fill="#34d399" fill-opacity="0.55" stroke="none"/><path d="M580 440 L580 481 L525 481 L615 481"/><circle cx="615" cy="481" r="4" fill="#34d399" fill-opacity="0.55" stroke="none"/><path d="M460 560 L505 560 L563 560 L653 560"/><circle cx="653" cy="560" r="4" fill="#34d399" fill-opacity="0.55" stroke="none"/><path d="M240 680 L185 680 L185 599 L185 664 L185 601 L83 601"/><circle cx="83" cy="601" r="4" fill="#34d399" fill-opacity="0.55" stroke="none"/><path d="M140 260 L243 260 L243 163 L125 163 L125 230 L125 274"/><circle cx="125" cy="274" r="4" fill="#34d399" fill-opacity="0.55" stroke="none"/><path d="M160 80 L67 80 L67 184 L138 184 L138 261"/><circle cx="138" cy="261" r="4" fill="#34d399" fill-opacity="0.55" stroke="none"/></g>
+<rect width="600" height="800" fill="url(#v)"/>
+<rect width="600" height="800" fill="url(#f)"/>
+<rect width="600" height="800" filter="url(#n)" opacity="0.055"/>
+<rect x="44" y="562" width="56" height="4" rx="2" fill="#34d399"/>
+<text x="44" y="626" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="42" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">ARMORED CORE</text><text x="44" y="674" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="42" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">VI: FIRES OF</text><text x="44" y="722" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="42" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">RUBICON</text>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800" role="img" aria-label="Borderlands 4 kapak görseli">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1" gradientTransform="rotate(89 0.5 0.5)">
+<stop offset="0" stop-color="#065f46"/><stop offset="1" stop-color="#0e7490"/>
+</linearGradient>
+<radialGradient id="v" cx="50%" cy="38%" r="78%">
+<stop offset="0.45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.88"/>
+</radialGradient>
+<linearGradient id="f" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0.52" stop-color="#04030c" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.92"/>
+</linearGradient>
+<filter id="n"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+</defs>
+<rect width="600" height="800" fill="#0b0a18"/>
+<rect width="600" height="800" fill="url(#g)"/>
+<g stroke="#34d399" stroke-opacity="0.16" stroke-width="1"><line x1="54" y1="0" x2="54" y2="800"/><line x1="108" y1="0" x2="108" y2="800"/><line x1="162" y1="0" x2="162" y2="800"/><line x1="216" y1="0" x2="216" y2="800"/><line x1="270" y1="0" x2="270" y2="800"/><line x1="324" y1="0" x2="324" y2="800"/><line x1="378" y1="0" x2="378" y2="800"/><line x1="432" y1="0" x2="432" y2="800"/><line x1="486" y1="0" x2="486" y2="800"/><line x1="540" y1="0" x2="540" y2="800"/><line x1="594" y1="0" x2="594" y2="800"/><line x1="0" y1="54" x2="600" y2="54"/><line x1="0" y1="108" x2="600" y2="108"/><line x1="0" y1="162" x2="600" y2="162"/><line x1="0" y1="216" x2="600" y2="216"/><line x1="0" y1="270" x2="600" y2="270"/><line x1="0" y1="324" x2="600" y2="324"/><line x1="0" y1="378" x2="600" y2="378"/><line x1="0" y1="432" x2="600" y2="432"/><line x1="0" y1="486" x2="600" y2="486"/><line x1="0" y1="540" x2="600" y2="540"/><line x1="0" y1="594" x2="600" y2="594"/><line x1="0" y1="648" x2="600" y2="648"/><line x1="0" y1="702" x2="600" y2="702"/><line x1="0" y1="756" x2="600" y2="756"/></g><rect x="162" y="216" width="54" height="54" fill="#34d399" fill-opacity="0.206"/><rect x="378" y="594" width="54" height="54" fill="#34d399" fill-opacity="0.099"/><rect x="270" y="540" width="54" height="54" fill="#34d399" fill-opacity="0.070"/><rect x="270" y="108" width="54" height="54" fill="#34d399" fill-opacity="0.084"/><rect x="270" y="270" width="54" height="54" fill="#34d399" fill-opacity="0.093"/><rect x="108" y="108" width="54" height="54" fill="#34d399" fill-opacity="0.080"/><rect x="162" y="108" width="54" height="54" fill="#34d399" fill-opacity="0.205"/><rect x="0" y="216" width="54" height="54" fill="#34d399" fill-opacity="0.173"/><rect x="540" y="54" width="54" height="54" fill="#34d399" fill-opacity="0.064"/><rect x="270" y="594" width="54" height="54" fill="#34d399" fill-opacity="0.096"/><rect x="216" y="162" width="54" height="54" fill="#34d399" fill-opacity="0.151"/><rect x="108" y="756" width="54" height="54" fill="#34d399" fill-opacity="0.196"/>
+<rect width="600" height="800" fill="url(#v)"/>
+<rect width="600" height="800" fill="url(#f)"/>
+<rect width="600" height="800" filter="url(#n)" opacity="0.055"/>
+<rect x="44" y="644" width="56" height="4" rx="2" fill="#34d399"/>
+<text x="44" y="722" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="56" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">BORDERLANDS 4</text>
+</svg>

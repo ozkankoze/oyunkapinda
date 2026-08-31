@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800" role="img" aria-label="Star Wars Jedi: Survivor kapak görseli">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1" gradientTransform="rotate(86 0.5 0.5)">
+<stop offset="0" stop-color="#831843"/><stop offset="1" stop-color="#4c1d95"/>
+</linearGradient>
+<radialGradient id="v" cx="50%" cy="38%" r="78%">
+<stop offset="0.45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.88"/>
+</radialGradient>
+<linearGradient id="f" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0.52" stop-color="#04030c" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.92"/>
+</linearGradient>
+<filter id="n"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+</defs>
+<rect width="600" height="800" fill="#0b0a18"/>
+<rect width="600" height="800" fill="url(#g)"/>
+<g stroke="#f0abfc" stroke-opacity="0.16" stroke-width="1"><line x1="52" y1="0" x2="52" y2="800"/><line x1="104" y1="0" x2="104" y2="800"/><line x1="156" y1="0" x2="156" y2="800"/><line x1="208" y1="0" x2="208" y2="800"/><line x1="260" y1="0" x2="260" y2="800"/><line x1="312" y1="0" x2="312" y2="800"/><line x1="364" y1="0" x2="364" y2="800"/><line x1="416" y1="0" x2="416" y2="800"/><line x1="468" y1="0" x2="468" y2="800"/><line x1="520" y1="0" x2="520" y2="800"/><line x1="572" y1="0" x2="572" y2="800"/><line x1="0" y1="52" x2="600" y2="52"/><line x1="0" y1="104" x2="600" y2="104"/><line x1="0" y1="156" x2="600" y2="156"/><line x1="0" y1="208" x2="600" y2="208"/><line x1="0" y1="260" x2="600" y2="260"/><line x1="0" y1="312" x2="600" y2="312"/><line x1="0" y1="364" x2="600" y2="364"/><line x1="0" y1="416" x2="600" y2="416"/><line x1="0" y1="468" x2="600" y2="468"/><line x1="0" y1="520" x2="600" y2="520"/><line x1="0" y1="572" x2="600" y2="572"/><line x1="0" y1="624" x2="600" y2="624"/><line x1="0" y1="676" x2="600" y2="676"/><line x1="0" y1="728" x2="600" y2="728"/><line x1="0" y1="780" x2="600" y2="780"/></g><rect x="260" y="208" width="52" height="52" fill="#f0abfc" fill-opacity="0.155"/><rect x="0" y="104" width="52" height="52" fill="#f0abfc" fill-opacity="0.054"/><rect x="0" y="0" width="52" height="52" fill="#f0abfc" fill-opacity="0.102"/><rect x="0" y="520" width="52" height="52" fill="#f0abfc" fill-opacity="0.169"/><rect x="572" y="572" width="52" height="52" fill="#f0abfc" fill-opacity="0.086"/><rect x="520" y="104" width="52" height="52" fill="#f0abfc" fill-opacity="0.101"/><rect x="364" y="676" width="52" height="52" fill="#f0abfc" fill-opacity="0.110"/><rect x="0" y="208" width="52" height="52" fill="#f0abfc" fill-opacity="0.104"/><rect x="0" y="676" width="52" height="52" fill="#f0abfc" fill-opacity="0.082"/><rect x="260" y="416" width="52" height="52" fill="#f0abfc" fill-opacity="0.182"/><rect x="468" y="104" width="52" height="52" fill="#f0abfc" fill-opacity="0.163"/><rect x="364" y="52" width="52" height="52" fill="#f0abfc" fill-opacity="0.142"/>
+<rect width="600" height="800" fill="url(#v)"/>
+<rect width="600" height="800" fill="url(#f)"/>
+<rect width="600" height="800" filter="url(#n)" opacity="0.055"/>
+<rect x="44" y="594" width="56" height="4" rx="2" fill="#f0abfc"/>
+<text x="44" y="666" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="50" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">STAR WARS JEDI:</text><text x="44" y="722" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="50" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">SURVIVOR</text>
+</svg>

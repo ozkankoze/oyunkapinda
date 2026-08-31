@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800" role="img" aria-label="WRC Generations kapak görseli">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1" gradientTransform="rotate(84 0.5 0.5)">
+<stop offset="0" stop-color="#581c87"/><stop offset="1" stop-color="#0369a1"/>
+</linearGradient>
+<radialGradient id="v" cx="50%" cy="38%" r="78%">
+<stop offset="0.45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.88"/>
+</radialGradient>
+<linearGradient id="f" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0.52" stop-color="#04030c" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.92"/>
+</linearGradient>
+<filter id="n"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+</defs>
+<rect width="600" height="800" fill="#0b0a18"/>
+<rect width="600" height="800" fill="url(#g)"/>
+<g stroke="#a78bfa" stroke-opacity="0.30" stroke-width="1.8" fill="none" stroke-linecap="round"><path d="M540 80 L429 80 L429 197 L429 239"/><circle cx="429" cy="239" r="4" fill="#a78bfa" fill-opacity="0.55" stroke="none"/><path d="M440 320 L371 320 L371 277 L259 277 L259 393 L259 495"/><circle cx="259" cy="495" r="4" fill="#a78bfa" fill-opacity="0.55" stroke="none"/><path d="M40 760 L40 835 L-12 835 L-12 754"/><circle cx="-12" cy="754" r="4" fill="#a78bfa" fill-opacity="0.55" stroke="none"/><path d="M140 20 L219 20 L178 20 L247 20 L247 -86 L311 -86"/><circle cx="311" cy="-86" r="4" fill="#a78bfa" fill-opacity="0.55" stroke="none"/><path d="M140 280 L140 188 L140 251 L140 201 L140 294 L140 345"/><circle cx="140" cy="345" r="4" fill="#a78bfa" fill-opacity="0.55" stroke="none"/><path d="M360 420 L426 420 L426 371 L426 308 L426 418"/><circle cx="426" cy="418" r="4" fill="#a78bfa" fill-opacity="0.55" stroke="none"/><path d="M120 620 L120 565 L206 565 L206 666 L206 738"/><circle cx="206" cy="738" r="4" fill="#a78bfa" fill-opacity="0.55" stroke="none"/><path d="M420 740 L513 740 L400 740 L359 740 L464 740 L464 641 L510 641"/><circle cx="510" cy="641" r="4" fill="#a78bfa" fill-opacity="0.55" stroke="none"/><path d="M500 320 L500 434 L500 529 L500 451 L500 546 L500 473 L586 473"/><circle cx="586" cy="473" r="4" fill="#a78bfa" fill-opacity="0.55" stroke="none"/><path d="M380 680 L295 680 L397 680 L397 797 L491 797 L587 797 L587 880"/><circle cx="587" cy="880" r="4" fill="#a78bfa" fill-opacity="0.55" stroke="none"/></g>
+<rect width="600" height="800" fill="url(#v)"/>
+<rect width="600" height="800" fill="url(#f)"/>
+<rect width="600" height="800" filter="url(#n)" opacity="0.055"/>
+<rect x="44" y="644" width="56" height="4" rx="2" fill="#a78bfa"/>
+<text x="44" y="722" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="56" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">WRC GENERATIONS</text>
+</svg>

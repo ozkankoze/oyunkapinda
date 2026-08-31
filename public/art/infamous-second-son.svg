@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800" role="img" aria-label="inFAMOUS Second Son kapak görseli">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1" gradientTransform="rotate(80 0.5 0.5)">
+<stop offset="0" stop-color="#7c2d12"/><stop offset="1" stop-color="#b45309"/>
+</linearGradient>
+<radialGradient id="v" cx="50%" cy="38%" r="78%">
+<stop offset="0.45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.88"/>
+</radialGradient>
+<linearGradient id="f" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0.52" stop-color="#04030c" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.92"/>
+</linearGradient>
+<filter id="n"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+</defs>
+<rect width="600" height="800" fill="#0b0a18"/>
+<rect width="600" height="800" fill="url(#g)"/>
+<g stroke="#fbbf24" stroke-opacity="0.30" stroke-width="1.8" fill="none" stroke-linecap="round"><path d="M60 720 L4 720 L4 673 L4 583 L-56 583 L61 583"/><circle cx="61" cy="583" r="4" fill="#fbbf24" fill-opacity="0.55" stroke="none"/><path d="M320 160 L320 100 L208 100 L302 100 L374 100"/><circle cx="374" cy="100" r="4" fill="#fbbf24" fill-opacity="0.55" stroke="none"/><path d="M600 320 L600 433 L600 372 L600 432"/><circle cx="600" cy="432" r="4" fill="#fbbf24" fill-opacity="0.55" stroke="none"/><path d="M20 200 L101 200 L160 200 L160 112 L116 112"/><circle cx="116" cy="112" r="4" fill="#fbbf24" fill-opacity="0.55" stroke="none"/><path d="M320 460 L320 350 L320 252 L262 252 L262 194"/><circle cx="262" cy="194" r="4" fill="#fbbf24" fill-opacity="0.55" stroke="none"/><path d="M0 240 L0 289 L0 329 L0 255 L66 255"/><circle cx="66" cy="255" r="4" fill="#fbbf24" fill-opacity="0.55" stroke="none"/><path d="M320 420 L371 420 L283 420 L225 420 L225 481 L277 481"/><circle cx="277" cy="481" r="4" fill="#fbbf24" fill-opacity="0.55" stroke="none"/><path d="M100 400 L194 400 L245 400 L245 442 L245 401"/><circle cx="245" cy="401" r="4" fill="#fbbf24" fill-opacity="0.55" stroke="none"/><path d="M420 240 L531 240 L434 240 L348 240"/><circle cx="348" cy="240" r="4" fill="#fbbf24" fill-opacity="0.55" stroke="none"/><path d="M180 560 L81 560 L11 560 L56 560"/><circle cx="56" cy="560" r="4" fill="#fbbf24" fill-opacity="0.55" stroke="none"/></g>
+<rect width="600" height="800" fill="url(#v)"/>
+<rect width="600" height="800" fill="url(#f)"/>
+<rect width="600" height="800" filter="url(#n)" opacity="0.055"/>
+<rect x="44" y="594" width="56" height="4" rx="2" fill="#fbbf24"/>
+<text x="44" y="666" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="50" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">INFAMOUS SECOND</text><text x="44" y="722" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="50" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">SON</text>
+</svg>

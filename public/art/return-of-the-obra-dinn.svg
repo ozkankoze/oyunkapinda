@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800" role="img" aria-label="Return of the Obra Dinn kapak görseli">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1" gradientTransform="rotate(99 0.5 0.5)">
+<stop offset="0" stop-color="#0e7490"/><stop offset="1" stop-color="#7c3aed"/>
+</linearGradient>
+<radialGradient id="v" cx="50%" cy="38%" r="78%">
+<stop offset="0.45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.88"/>
+</radialGradient>
+<linearGradient id="f" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0.52" stop-color="#04030c" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.92"/>
+</linearGradient>
+<filter id="n"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+</defs>
+<rect width="600" height="800" fill="#0b0a18"/>
+<rect width="600" height="800" fill="url(#g)"/>
+<rect x="109" y="598" width="117" height="29" rx="14.4" fill="#22d3ee" fill-opacity="0.110" transform="rotate(-5.2 167 613)"/><rect x="425" y="415" width="57" height="11" rx="5.3" fill="#ffffff" fill-opacity="0.081" transform="rotate(31.0 453 421)"/><rect x="552" y="395" width="128" height="32" rx="16.0" fill="#ffffff" fill-opacity="0.149" transform="rotate(8.1 616 411)"/><rect x="209" y="25" width="191" height="30" rx="15.2" fill="#22d3ee" fill-opacity="0.170" transform="rotate(16.7 305 40)"/><rect x="400" y="562" width="226" height="20" rx="10.2" fill="#ffffff" fill-opacity="0.154" transform="rotate(27.9 513 572)"/><rect x="475" y="345" width="171" height="11" rx="5.7" fill="#ffffff" fill-opacity="0.161" transform="rotate(14.5 561 350)"/><rect x="178" y="125" width="43" height="17" rx="8.7" fill="#22d3ee" fill-opacity="0.124" transform="rotate(-3.4 200 133)"/><rect x="34" y="297" width="67" height="13" rx="6.6" fill="#ffffff" fill-opacity="0.078" transform="rotate(8.9 68 304)"/><rect x="437" y="41" width="147" height="9" rx="4.7" fill="#ffffff" fill-opacity="0.093" transform="rotate(20.0 510 46)"/>
+<rect width="600" height="800" fill="url(#v)"/>
+<rect width="600" height="800" fill="url(#f)"/>
+<rect width="600" height="800" filter="url(#n)" opacity="0.055"/>
+<rect x="44" y="594" width="56" height="4" rx="2" fill="#22d3ee"/>
+<text x="44" y="666" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="50" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">RETURN OF THE</text><text x="44" y="722" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="50" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">OBRA DINN</text>
+</svg>

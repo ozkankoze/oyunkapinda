@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800" role="img" aria-label="The Legend of Heroes: Trails of Cold Steel III kapak görseli">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1" gradientTransform="rotate(55 0.5 0.5)">
+<stop offset="0" stop-color="#134e4a"/><stop offset="1" stop-color="#1e40af"/>
+</linearGradient>
+<radialGradient id="v" cx="50%" cy="38%" r="78%">
+<stop offset="0.45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.88"/>
+</radialGradient>
+<linearGradient id="f" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0.52" stop-color="#04030c" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.92"/>
+</linearGradient>
+<filter id="n"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+</defs>
+<rect width="600" height="800" fill="#0b0a18"/>
+<rect width="600" height="800" fill="url(#g)"/>
+<g stroke="#5eead4" stroke-opacity="0.30" stroke-width="1.8" fill="none" stroke-linecap="round"><path d="M340 680 L340 600 L340 708 L340 783"/><circle cx="340" cy="783" r="4" fill="#5eead4" fill-opacity="0.55" stroke="none"/><path d="M100 80 L43 80 L162 80 L162 22"/><circle cx="162" cy="22" r="4" fill="#5eead4" fill-opacity="0.55" stroke="none"/><path d="M580 300 L580 241 L503 241 L396 241 L396 353 L445 353 L445 398"/><circle cx="445" cy="398" r="4" fill="#5eead4" fill-opacity="0.55" stroke="none"/><path d="M480 180 L398 180 L469 180 L469 285 L469 355 L569 355 L569 437"/><circle cx="569" cy="437" r="4" fill="#5eead4" fill-opacity="0.55" stroke="none"/><path d="M100 600 L155 600 L75 600 L75 670 L187 670 L187 620"/><circle cx="187" cy="620" r="4" fill="#5eead4" fill-opacity="0.55" stroke="none"/><path d="M420 140 L420 200 L529 200 L529 97 L615 97 L615 206"/><circle cx="615" cy="206" r="4" fill="#5eead4" fill-opacity="0.55" stroke="none"/><path d="M280 360 L280 460 L280 563 L280 668"/><circle cx="280" cy="668" r="4" fill="#5eead4" fill-opacity="0.55" stroke="none"/><path d="M400 420 L296 420 L296 474 L296 371"/><circle cx="296" cy="371" r="4" fill="#5eead4" fill-opacity="0.55" stroke="none"/><path d="M140 720 L57 720 L57 823 L57 901"/><circle cx="57" cy="901" r="4" fill="#5eead4" fill-opacity="0.55" stroke="none"/><path d="M220 80 L297 80 L297 120 L223 120 L174 120"/><circle cx="174" cy="120" r="4" fill="#5eead4" fill-opacity="0.55" stroke="none"/></g>
+<rect width="600" height="800" fill="url(#v)"/>
+<rect width="600" height="800" fill="url(#f)"/>
+<rect width="600" height="800" filter="url(#n)" opacity="0.055"/>
+<rect x="44" y="562" width="56" height="4" rx="2" fill="#5eead4"/>
+<text x="44" y="626" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="42" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">THE LEGEND OF</text><text x="44" y="674" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="42" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">HEROES: TRAILS</text><text x="44" y="722" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="42" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">OF COLD STEEL</text>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800" role="img" aria-label="COCOON kapak görseli">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1" gradientTransform="rotate(97 0.5 0.5)">
+<stop offset="0" stop-color="#1e3a8a"/><stop offset="1" stop-color="#4338ca"/>
+</linearGradient>
+<radialGradient id="v" cx="50%" cy="38%" r="78%">
+<stop offset="0.45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.88"/>
+</radialGradient>
+<linearGradient id="f" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0.52" stop-color="#04030c" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.92"/>
+</linearGradient>
+<filter id="n"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+</defs>
+<rect width="600" height="800" fill="#0b0a18"/>
+<rect width="600" height="800" fill="url(#g)"/>
+<g stroke="#60a5fa" stroke-opacity="0.30" stroke-width="1.8" fill="none" stroke-linecap="round"><path d="M40 380 L40 482 L157 482 L226 482 L226 394"/><circle cx="226" cy="394" r="4" fill="#60a5fa" fill-opacity="0.55" stroke="none"/><path d="M120 20 L120 86 L120 -21 L193 -21"/><circle cx="193" cy="-21" r="4" fill="#60a5fa" fill-opacity="0.55" stroke="none"/><path d="M500 220 L500 126 L500 80 L609 80 L609 -4 L609 -103 L566 -103"/><circle cx="566" cy="-103" r="4" fill="#60a5fa" fill-opacity="0.55" stroke="none"/><path d="M320 740 L320 637 L374 637 L374 553 L428 553 L428 484"/><circle cx="428" cy="484" r="4" fill="#60a5fa" fill-opacity="0.55" stroke="none"/><path d="M440 160 L391 160 L391 53 L439 53"/><circle cx="439" cy="53" r="4" fill="#60a5fa" fill-opacity="0.55" stroke="none"/><path d="M320 520 L320 580 L320 469 L320 413 L267 413 L267 331"/><circle cx="267" cy="331" r="4" fill="#60a5fa" fill-opacity="0.55" stroke="none"/><path d="M480 620 L410 620 L410 557 L451 557 L451 612"/><circle cx="451" cy="612" r="4" fill="#60a5fa" fill-opacity="0.55" stroke="none"/><path d="M580 180 L532 180 L532 123 L532 12"/><circle cx="532" cy="12" r="4" fill="#60a5fa" fill-opacity="0.55" stroke="none"/><path d="M0 680 L-53 680 L-53 784 L-53 713"/><circle cx="-53" cy="713" r="4" fill="#60a5fa" fill-opacity="0.55" stroke="none"/><path d="M400 140 L400 231 L400 142 L322 142"/><circle cx="322" cy="142" r="4" fill="#60a5fa" fill-opacity="0.55" stroke="none"/></g>
+<rect width="600" height="800" fill="url(#v)"/>
+<rect width="600" height="800" fill="url(#f)"/>
+<rect width="600" height="800" filter="url(#n)" opacity="0.055"/>
+<rect x="44" y="644" width="56" height="4" rx="2" fill="#60a5fa"/>
+<text x="44" y="722" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="56" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">COCOON</text>
+</svg>

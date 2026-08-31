@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800" role="img" aria-label="Bloodborne kapak görseli">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1" gradientTransform="rotate(26 0.5 0.5)">
+<stop offset="0" stop-color="#581c87"/><stop offset="1" stop-color="#0369a1"/>
+</linearGradient>
+<radialGradient id="v" cx="50%" cy="38%" r="78%">
+<stop offset="0.45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.88"/>
+</radialGradient>
+<linearGradient id="f" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0.52" stop-color="#04030c" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.92"/>
+</linearGradient>
+<filter id="n"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+</defs>
+<rect width="600" height="800" fill="#0b0a18"/>
+<rect width="600" height="800" fill="url(#g)"/>
+<g stroke="#a78bfa" stroke-opacity="0.16" stroke-width="1"><line x1="47" y1="0" x2="47" y2="800"/><line x1="94" y1="0" x2="94" y2="800"/><line x1="141" y1="0" x2="141" y2="800"/><line x1="188" y1="0" x2="188" y2="800"/><line x1="235" y1="0" x2="235" y2="800"/><line x1="282" y1="0" x2="282" y2="800"/><line x1="329" y1="0" x2="329" y2="800"/><line x1="376" y1="0" x2="376" y2="800"/><line x1="423" y1="0" x2="423" y2="800"/><line x1="470" y1="0" x2="470" y2="800"/><line x1="517" y1="0" x2="517" y2="800"/><line x1="564" y1="0" x2="564" y2="800"/><line x1="0" y1="47" x2="600" y2="47"/><line x1="0" y1="94" x2="600" y2="94"/><line x1="0" y1="141" x2="600" y2="141"/><line x1="0" y1="188" x2="600" y2="188"/><line x1="0" y1="235" x2="600" y2="235"/><line x1="0" y1="282" x2="600" y2="282"/><line x1="0" y1="329" x2="600" y2="329"/><line x1="0" y1="376" x2="600" y2="376"/><line x1="0" y1="423" x2="600" y2="423"/><line x1="0" y1="470" x2="600" y2="470"/><line x1="0" y1="517" x2="600" y2="517"/><line x1="0" y1="564" x2="600" y2="564"/><line x1="0" y1="611" x2="600" y2="611"/><line x1="0" y1="658" x2="600" y2="658"/><line x1="0" y1="705" x2="600" y2="705"/><line x1="0" y1="752" x2="600" y2="752"/><line x1="0" y1="799" x2="600" y2="799"/></g><rect x="235" y="752" width="47" height="47" fill="#a78bfa" fill-opacity="0.163"/><rect x="47" y="564" width="47" height="47" fill="#a78bfa" fill-opacity="0.137"/><rect x="141" y="188" width="47" height="47" fill="#a78bfa" fill-opacity="0.207"/><rect x="94" y="235" width="47" height="47" fill="#a78bfa" fill-opacity="0.111"/><rect x="517" y="188" width="47" height="47" fill="#a78bfa" fill-opacity="0.202"/><rect x="188" y="611" width="47" height="47" fill="#a78bfa" fill-opacity="0.163"/><rect x="517" y="235" width="47" height="47" fill="#a78bfa" fill-opacity="0.136"/><rect x="329" y="282" width="47" height="47" fill="#a78bfa" fill-opacity="0.101"/><rect x="564" y="564" width="47" height="47" fill="#a78bfa" fill-opacity="0.119"/><rect x="0" y="705" width="47" height="47" fill="#a78bfa" fill-opacity="0.060"/><rect x="282" y="47" width="47" height="47" fill="#a78bfa" fill-opacity="0.208"/><rect x="94" y="282" width="47" height="47" fill="#a78bfa" fill-opacity="0.135"/>
+<rect width="600" height="800" fill="url(#v)"/>
+<rect width="600" height="800" fill="url(#f)"/>
+<rect width="600" height="800" filter="url(#n)" opacity="0.055"/>
+<rect x="44" y="644" width="56" height="4" rx="2" fill="#a78bfa"/>
+<text x="44" y="722" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="56" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">BLOODBORNE</text>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800" role="img" aria-label="Rise of the Ronin kapak görseli">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1" gradientTransform="rotate(26 0.5 0.5)">
+<stop offset="0" stop-color="#4c1d95"/><stop offset="1" stop-color="#be185d"/>
+</linearGradient>
+<radialGradient id="v" cx="50%" cy="38%" r="78%">
+<stop offset="0.45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.88"/>
+</radialGradient>
+<linearGradient id="f" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0.52" stop-color="#04030c" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.92"/>
+</linearGradient>
+<filter id="n"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+</defs>
+<rect width="600" height="800" fill="#0b0a18"/>
+<rect width="600" height="800" fill="url(#g)"/>
+<rect x="262" y="477" width="77" height="29" rx="14.4" fill="#f472b6" fill-opacity="0.116" transform="rotate(9.8 301 491)"/><rect x="293" y="640" width="142" height="18" rx="8.8" fill="#ffffff" fill-opacity="0.074" transform="rotate(19.2 364 649)"/><rect x="256" y="671" width="149" height="23" rx="11.3" fill="#ffffff" fill-opacity="0.144" transform="rotate(-31.0 331 683)"/><rect x="332" y="542" width="117" height="20" rx="9.8" fill="#f472b6" fill-opacity="0.055" transform="rotate(-31.6 391 552)"/><rect x="243" y="142" width="128" height="28" rx="13.8" fill="#ffffff" fill-opacity="0.148" transform="rotate(31.4 307 156)"/><rect x="371" y="425" width="175" height="9" rx="4.6" fill="#ffffff" fill-opacity="0.107" transform="rotate(-7.7 458 430)"/><rect x="365" y="471" width="90" height="11" rx="5.6" fill="#f472b6" fill-opacity="0.078" transform="rotate(1.2 410 476)"/><rect x="106" y="137" width="82" height="23" rx="11.5" fill="#ffffff" fill-opacity="0.161" transform="rotate(-20.7 147 148)"/><rect x="227" y="793" width="120" height="32" rx="15.9" fill="#ffffff" fill-opacity="0.079" transform="rotate(27.0 287 809)"/>
+<rect width="600" height="800" fill="url(#v)"/>
+<rect width="600" height="800" fill="url(#f)"/>
+<rect width="600" height="800" filter="url(#n)" opacity="0.055"/>
+<rect x="44" y="594" width="56" height="4" rx="2" fill="#f472b6"/>
+<text x="44" y="666" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="50" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">RISE OF THE</text><text x="44" y="722" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="50" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">RONIN</text>
+</svg>

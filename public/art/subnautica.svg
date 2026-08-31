@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800" role="img" aria-label="Subnautica kapak görseli">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1" gradientTransform="rotate(81 0.5 0.5)">
+<stop offset="0" stop-color="#0e7490"/><stop offset="1" stop-color="#7c3aed"/>
+</linearGradient>
+<radialGradient id="v" cx="50%" cy="38%" r="78%">
+<stop offset="0.45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.88"/>
+</radialGradient>
+<linearGradient id="f" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0.52" stop-color="#04030c" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.92"/>
+</linearGradient>
+<filter id="n"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+</defs>
+<rect width="600" height="800" fill="#0b0a18"/>
+<rect width="600" height="800" fill="url(#g)"/>
+<g stroke="#22d3ee" stroke-opacity="0.30" stroke-width="1.8" fill="none" stroke-linecap="round"><path d="M80 120 L-8 120 L-8 228 L-8 289 L-8 211 L73 211 L73 146"/><circle cx="73" cy="146" r="4" fill="#22d3ee" fill-opacity="0.55" stroke="none"/><path d="M120 0 L11 0 L11 -89 L11 -2 L-35 -2 L-88 -2"/><circle cx="-88" cy="-2" r="4" fill="#22d3ee" fill-opacity="0.55" stroke="none"/><path d="M140 60 L38 60 L38 121 L112 121 L193 121 L293 121 L293 51"/><circle cx="293" cy="51" r="4" fill="#22d3ee" fill-opacity="0.55" stroke="none"/><path d="M400 720 L285 720 L204 720 L287 720"/><circle cx="287" cy="720" r="4" fill="#22d3ee" fill-opacity="0.55" stroke="none"/><path d="M560 600 L512 600 L438 600 L438 705"/><circle cx="438" cy="705" r="4" fill="#22d3ee" fill-opacity="0.55" stroke="none"/><path d="M220 400 L131 400 L131 475 L131 567 L209 567"/><circle cx="209" cy="567" r="4" fill="#22d3ee" fill-opacity="0.55" stroke="none"/><path d="M520 700 L473 700 L380 700 L435 700 L435 641 L509 641 L509 540"/><circle cx="509" cy="540" r="4" fill="#22d3ee" fill-opacity="0.55" stroke="none"/><path d="M340 640 L340 582 L261 582 L348 582 L302 582 L302 481"/><circle cx="302" cy="481" r="4" fill="#22d3ee" fill-opacity="0.55" stroke="none"/><path d="M420 180 L420 63 L420 164 L507 164 L396 164 L451 164"/><circle cx="451" cy="164" r="4" fill="#22d3ee" fill-opacity="0.55" stroke="none"/><path d="M80 240 L80 169 L80 234 L38 234 L147 234"/><circle cx="147" cy="234" r="4" fill="#22d3ee" fill-opacity="0.55" stroke="none"/></g>
+<rect width="600" height="800" fill="url(#v)"/>
+<rect width="600" height="800" fill="url(#f)"/>
+<rect width="600" height="800" filter="url(#n)" opacity="0.055"/>
+<rect x="44" y="644" width="56" height="4" rx="2" fill="#22d3ee"/>
+<text x="44" y="722" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="56" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">SUBNAUTICA</text>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800" role="img" aria-label="Fate/Samurai Remnant kapak görseli">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1" gradientTransform="rotate(95 0.5 0.5)">
+<stop offset="0" stop-color="#134e4a"/><stop offset="1" stop-color="#1e40af"/>
+</linearGradient>
+<radialGradient id="v" cx="50%" cy="38%" r="78%">
+<stop offset="0.45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.88"/>
+</radialGradient>
+<linearGradient id="f" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0.52" stop-color="#04030c" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.92"/>
+</linearGradient>
+<filter id="n"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+</defs>
+<rect width="600" height="800" fill="#0b0a18"/>
+<rect width="600" height="800" fill="url(#g)"/>
+<g stroke="#5eead4" stroke-opacity="0.30" stroke-width="1.8" fill="none" stroke-linecap="round"><path d="M140 380 L196 380 L196 422 L128 422 L128 358 L58 358"/><circle cx="58" cy="358" r="4" fill="#5eead4" fill-opacity="0.55" stroke="none"/><path d="M600 800 L600 843 L550 843 L550 951 L620 951"/><circle cx="620" cy="951" r="4" fill="#5eead4" fill-opacity="0.55" stroke="none"/><path d="M480 360 L480 442 L480 336 L480 432 L480 476 L480 396"/><circle cx="480" cy="396" r="4" fill="#5eead4" fill-opacity="0.55" stroke="none"/><path d="M380 180 L380 120 L380 45 L444 45"/><circle cx="444" cy="45" r="4" fill="#5eead4" fill-opacity="0.55" stroke="none"/><path d="M500 20 L390 20 L455 20 L512 20 L569 20 L488 20 L488 69"/><circle cx="488" cy="69" r="4" fill="#5eead4" fill-opacity="0.55" stroke="none"/><path d="M60 540 L-20 540 L-20 636 L-111 636 L-111 725 L-195 725 L-195 823"/><circle cx="-195" cy="823" r="4" fill="#5eead4" fill-opacity="0.55" stroke="none"/><path d="M380 460 L434 460 L480 460 L599 460 L498 460"/><circle cx="498" cy="460" r="4" fill="#5eead4" fill-opacity="0.55" stroke="none"/><path d="M400 440 L509 440 L469 440 L545 440 L545 517 L545 403 L450 403"/><circle cx="450" cy="403" r="4" fill="#5eead4" fill-opacity="0.55" stroke="none"/><path d="M160 460 L247 460 L339 460 L339 529 L339 423 L455 423 L455 356"/><circle cx="455" cy="356" r="4" fill="#5eead4" fill-opacity="0.55" stroke="none"/><path d="M180 80 L227 80 L227 157 L147 157"/><circle cx="147" cy="157" r="4" fill="#5eead4" fill-opacity="0.55" stroke="none"/></g>
+<rect width="600" height="800" fill="url(#v)"/>
+<rect width="600" height="800" fill="url(#f)"/>
+<rect width="600" height="800" filter="url(#n)" opacity="0.055"/>
+<rect x="44" y="594" width="56" height="4" rx="2" fill="#5eead4"/>
+<text x="44" y="666" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="50" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">FATE/SAMURAI</text><text x="44" y="722" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="50" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">REMNANT</text>
+</svg>

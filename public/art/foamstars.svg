@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800" role="img" aria-label="Foamstars kapak görseli">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1" gradientTransform="rotate(54 0.5 0.5)">
+<stop offset="0" stop-color="#831843"/><stop offset="1" stop-color="#4c1d95"/>
+</linearGradient>
+<radialGradient id="v" cx="50%" cy="38%" r="78%">
+<stop offset="0.45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.88"/>
+</radialGradient>
+<linearGradient id="f" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0.52" stop-color="#04030c" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.92"/>
+</linearGradient>
+<filter id="n"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+</defs>
+<rect width="600" height="800" fill="#0b0a18"/>
+<rect width="600" height="800" fill="url(#g)"/>
+<g stroke="#f0abfc" stroke-opacity="0.30" stroke-width="1.8" fill="none" stroke-linecap="round"><path d="M40 740 L85 740 L85 652 L32 652 L32 749 L-54 749"/><circle cx="-54" cy="749" r="4" fill="#f0abfc" fill-opacity="0.55" stroke="none"/><path d="M200 380 L200 444 L312 444 L220 444 L220 538 L220 431"/><circle cx="220" cy="431" r="4" fill="#f0abfc" fill-opacity="0.55" stroke="none"/><path d="M100 460 L100 386 L100 505 L100 465 L5 465 L5 346 L90 346"/><circle cx="90" cy="346" r="4" fill="#f0abfc" fill-opacity="0.55" stroke="none"/><path d="M300 580 L300 506 L300 460 L300 565"/><circle cx="300" cy="565" r="4" fill="#f0abfc" fill-opacity="0.55" stroke="none"/><path d="M180 560 L64 560 L112 560 L207 560 L259 560 L259 671 L303 671"/><circle cx="303" cy="671" r="4" fill="#f0abfc" fill-opacity="0.55" stroke="none"/><path d="M260 260 L320 260 L320 160 L320 115 L438 115"/><circle cx="438" cy="115" r="4" fill="#f0abfc" fill-opacity="0.55" stroke="none"/><path d="M80 700 L80 640 L134 640 L134 571 L134 468 L134 360"/><circle cx="134" cy="360" r="4" fill="#f0abfc" fill-opacity="0.55" stroke="none"/><path d="M80 500 L135 500 L135 553 L135 657 L135 554 L135 599"/><circle cx="135" cy="599" r="4" fill="#f0abfc" fill-opacity="0.55" stroke="none"/><path d="M200 120 L200 180 L113 180 L113 89"/><circle cx="113" cy="89" r="4" fill="#f0abfc" fill-opacity="0.55" stroke="none"/><path d="M240 200 L164 200 L164 319 L237 319 L237 259 L351 259 L296 259"/><circle cx="296" cy="259" r="4" fill="#f0abfc" fill-opacity="0.55" stroke="none"/></g>
+<rect width="600" height="800" fill="url(#v)"/>
+<rect width="600" height="800" fill="url(#f)"/>
+<rect width="600" height="800" filter="url(#n)" opacity="0.055"/>
+<rect x="44" y="644" width="56" height="4" rx="2" fill="#f0abfc"/>
+<text x="44" y="722" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="56" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">FOAMSTARS</text>
+</svg>

@@ -2,7 +2,7 @@
 
 import { useMemo, useState } from "react";
 import { useSearchParams } from "next/navigation";
-import { SlidersHorizontal, X } from "lucide-react";
+import { SlidersHorizontal, X, ChevronDown } from "lucide-react";
 
 import type { Product, PlatformId } from "@/lib/types";
 import { ProductGrid } from "@/components/product/ProductSection";
@@ -59,6 +59,8 @@ const DURUM_LABELS: Record<string, string> = {
 };
 
 type SortId = "onerilen" | "fiyat-artan" | "fiyat-azalan" | "indirim" | "puan";
+
+const PAGE_SIZE = 40;
 
 const SORTS: { id: SortId; label: string }[] = [
   { id: "onerilen", label: "Önerilen" },
@@ -135,6 +137,11 @@ export function ProductBrowser({ products }: { products: Product[] }) {
   const [durum, setDurum] = useState<string | null>(params.get("durum"));
   const [sort, setSort] = useState<SortId>("onerilen");
 
+  /* Katalog birkaç yüz ürüne çıkabildiği için hepsi tek seferde
+     basılmıyor: 40'ar 40'ar gösteriliyor. Filtre ya da sıralama
+     değişince baştan başlar. */
+  const [visible, setVisible] = useState(PAGE_SIZE);
+
   // Seçenekler ürün listesinden türetilir — boş filtre gösterilmez.
   const platformOptions = useMemo(() => {
     const ids = new Set<PlatformId>();
@@ -171,11 +178,21 @@ export function ProductBrowser({ products }: { products: Product[] }) {
 
   const activeCount = [platform, tag, durum].filter(Boolean).length;
 
+  /* Her filtre/sıralama değişiminde listenin başına dön. */
+  const pick = <T,>(setter: (v: T) => void) => (value: T) => {
+    setter(value);
+    setVisible(PAGE_SIZE);
+  };
+
   const clearAll = () => {
     setPlatform(null);
     setTag(null);
     setDurum(null);
+    setVisible(PAGE_SIZE);
   };
+
+  const shown = filtered.slice(0, visible);
+  const remaining = filtered.length - shown.length;
 
   return (
     <div>
@@ -190,7 +207,7 @@ export function ProductBrowser({ products }: { products: Product[] }) {
             Sırala
             <select
               value={sort}
-              onChange={(e) => setSort(e.target.value as SortId)}
+              onChange={(e) => pick(setSort)(e.target.value as SortId)}
               className="rounded-lg border border-line bg-surface-2 px-2.5 py-1.5 text-[12px] text-fg-secondary outline-none transition-colors focus-visible:border-primary"
             >
               {SORTS.map((s) => (
@@ -209,7 +226,7 @@ export function ProductBrowser({ products }: { products: Product[] }) {
                 <FilterChip
                   key={t}
                   active={tag === t}
-                  onClick={() => setTag(tag === t ? null : t)}
+                  onClick={() => pick(setTag)(tag === t ? null : t)}
                 >
                   {TAG_LABELS[t] ?? t}
                 </FilterChip>
@@ -223,7 +240,7 @@ export function ProductBrowser({ products }: { products: Product[] }) {
                 <FilterChip
                   key={id}
                   active={platform === id}
-                  onClick={() => setPlatform(platform === id ? null : id)}
+                  onClick={() => pick(setPlatform)(platform === id ? null : id)}
                 >
                   {PLATFORM_LABELS[id]}
                 </FilterChip>
@@ -237,7 +254,7 @@ export function ProductBrowser({ products }: { products: Product[] }) {
                 <FilterChip
                   key={d}
                   active={durum === d}
-                  onClick={() => setDurum(durum === d ? null : d)}
+                  onClick={() => pick(setDurum)(durum === d ? null : d)}
                 >
                   {DURUM_LABELS[d] ?? d}
                 </FilterChip>
@@ -251,6 +268,9 @@ export function ProductBrowser({ products }: { products: Product[] }) {
         <p className="text-[13px] text-muted">
           <span className="font-semibold tabular-nums text-fg">{filtered.length}</span> ürün
           {activeCount > 0 ? ` (${products.length} üründen filtrelendi)` : null}
+          {remaining > 0 ? (
+            <span className="tabular-nums"> · ilk {shown.length} gösteriliyor</span>
+          ) : null}
         </p>
         {activeCount > 0 ? (
           <button
@@ -265,7 +285,22 @@ export function ProductBrowser({ products }: { products: Product[] }) {
       </div>
 
       {filtered.length > 0 ? (
-        <ProductGrid products={filtered} priorityCount={5} />
+        <>
+          <ProductGrid products={shown} priorityCount={5} />
+          {remaining > 0 ? (
+            <div className="mt-8 flex justify-center">
+              <button
+                type="button"
+                onClick={() => setVisible((v) => v + PAGE_SIZE)}
+                className="inline-flex items-center gap-2 rounded-xl border border-line bg-surface px-5 py-2.5 text-[13px] font-semibold text-fg-secondary transition-colors hover:border-line-accent hover:text-primary"
+              >
+                <ChevronDown className="h-4 w-4" aria-hidden="true" />
+                Daha fazla göster
+                <span className="tabular-nums text-muted">({remaining})</span>
+              </button>
+            </div>
+          ) : null}
+        </>
       ) : (
         <div className="rounded-2xl border border-dashed border-line bg-surface/60 p-8 text-center">
           <p className="text-[14px] text-fg-secondary">Bu filtrelere uyan ürün bulunamadı.</p>

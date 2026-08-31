@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800" role="img" aria-label="Final Fantasy XII: The Zodiac Age kapak görseli">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1" gradientTransform="rotate(33 0.5 0.5)">
+<stop offset="0" stop-color="#065f46"/><stop offset="1" stop-color="#0e7490"/>
+</linearGradient>
+<radialGradient id="v" cx="50%" cy="38%" r="78%">
+<stop offset="0.45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.88"/>
+</radialGradient>
+<linearGradient id="f" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0.52" stop-color="#04030c" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.92"/>
+</linearGradient>
+<filter id="n"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+</defs>
+<rect width="600" height="800" fill="#0b0a18"/>
+<rect width="600" height="800" fill="url(#g)"/>
+<g stroke="#34d399" stroke-opacity="0.30" stroke-width="1.8" fill="none" stroke-linecap="round"><path d="M560 140 L560 50 L663 50 L663 -11"/><circle cx="663" cy="-11" r="4" fill="#34d399" fill-opacity="0.55" stroke="none"/><path d="M260 80 L215 80 L131 80 L131 -27 L16 -27 L-48 -27"/><circle cx="-48" cy="-27" r="4" fill="#34d399" fill-opacity="0.55" stroke="none"/><path d="M120 700 L54 700 L169 700 L169 637"/><circle cx="169" cy="637" r="4" fill="#34d399" fill-opacity="0.55" stroke="none"/><path d="M300 0 L248 0 L248 -49 L194 -49 L268 -49 L268 -100 L327 -100"/><circle cx="327" cy="-100" r="4" fill="#34d399" fill-opacity="0.55" stroke="none"/><path d="M140 460 L68 460 L68 579 L134 579 L246 579 L246 629"/><circle cx="246" cy="629" r="4" fill="#34d399" fill-opacity="0.55" stroke="none"/><path d="M180 160 L180 216 L180 162 L180 81 L100 81"/><circle cx="100" cy="81" r="4" fill="#34d399" fill-opacity="0.55" stroke="none"/><path d="M420 400 L342 400 L443 400 L443 514"/><circle cx="443" cy="514" r="4" fill="#34d399" fill-opacity="0.55" stroke="none"/><path d="M520 340 L520 230 L520 295 L520 356 L520 403"/><circle cx="520" cy="403" r="4" fill="#34d399" fill-opacity="0.55" stroke="none"/><path d="M120 380 L120 294 L44 294 L117 294 L62 294 L11 294"/><circle cx="11" cy="294" r="4" fill="#34d399" fill-opacity="0.55" stroke="none"/><path d="M140 420 L218 420 L112 420 L112 310 L10 310 L10 249"/><circle cx="10" cy="249" r="4" fill="#34d399" fill-opacity="0.55" stroke="none"/></g>
+<rect width="600" height="800" fill="url(#v)"/>
+<rect width="600" height="800" fill="url(#f)"/>
+<rect width="600" height="800" filter="url(#n)" opacity="0.055"/>
+<rect x="44" y="562" width="56" height="4" rx="2" fill="#34d399"/>
+<text x="44" y="626" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="42" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">FINAL FANTASY</text><text x="44" y="674" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="42" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">XII: THE ZODIAC</text><text x="44" y="722" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="42" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">AGE</text>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800" role="img" aria-label="Far Cry 5 kapak görseli">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1" gradientTransform="rotate(32 0.5 0.5)">
+<stop offset="0" stop-color="#4c1d95"/><stop offset="1" stop-color="#be185d"/>
+</linearGradient>
+<radialGradient id="v" cx="50%" cy="38%" r="78%">
+<stop offset="0.45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.88"/>
+</radialGradient>
+<linearGradient id="f" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0.52" stop-color="#04030c" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.92"/>
+</linearGradient>
+<filter id="n"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+</defs>
+<rect width="600" height="800" fill="#0b0a18"/>
+<rect width="600" height="800" fill="url(#g)"/>
+<rect x="552" y="651" width="215" height="29" rx="14.5" fill="#f472b6" fill-opacity="0.157" transform="rotate(-28.9 660 665)"/><rect x="423" y="701" width="97" height="10" rx="5.1" fill="#ffffff" fill-opacity="0.100" transform="rotate(-13.7 472 706)"/><rect x="521" y="746" width="223" height="12" rx="5.9" fill="#ffffff" fill-opacity="0.151" transform="rotate(-19.8 632 751)"/><rect x="388" y="666" width="155" height="31" rx="15.5" fill="#f472b6" fill-opacity="0.072" transform="rotate(0.3 465 681)"/><rect x="412" y="756" width="209" height="18" rx="8.9" fill="#ffffff" fill-opacity="0.127" transform="rotate(-24.4 517 765)"/><rect x="305" y="173" width="184" height="14" rx="7.0" fill="#ffffff" fill-opacity="0.178" transform="rotate(18.3 397 180)"/><rect x="306" y="438" width="129" height="18" rx="9.2" fill="#f472b6" fill-opacity="0.073" transform="rotate(-17.4 371 447)"/><rect x="114" y="281" width="85" height="31" rx="15.7" fill="#ffffff" fill-opacity="0.081" transform="rotate(19.6 157 297)"/><rect x="250" y="348" width="211" height="9" rx="4.3" fill="#ffffff" fill-opacity="0.148" transform="rotate(10.0 355 352)"/>
+<rect width="600" height="800" fill="url(#v)"/>
+<rect width="600" height="800" fill="url(#f)"/>
+<rect width="600" height="800" filter="url(#n)" opacity="0.055"/>
+<rect x="44" y="644" width="56" height="4" rx="2" fill="#f472b6"/>
+<text x="44" y="722" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="56" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">FAR CRY 5</text>
+</svg>

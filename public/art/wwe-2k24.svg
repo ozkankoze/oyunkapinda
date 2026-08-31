@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800" role="img" aria-label="WWE 2K24 kapak görseli">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1" gradientTransform="rotate(57 0.5 0.5)">
+<stop offset="0" stop-color="#1e3a8a"/><stop offset="1" stop-color="#4338ca"/>
+</linearGradient>
+<radialGradient id="v" cx="50%" cy="38%" r="78%">
+<stop offset="0.45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.88"/>
+</radialGradient>
+<linearGradient id="f" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0.52" stop-color="#04030c" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.92"/>
+</linearGradient>
+<filter id="n"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+</defs>
+<rect width="600" height="800" fill="#0b0a18"/>
+<rect width="600" height="800" fill="url(#g)"/>
+<rect x="492" y="129" width="180" height="10" rx="5.1" fill="#60a5fa" fill-opacity="0.145" transform="rotate(16.6 582 134)"/><rect x="340" y="82" width="227" height="27" rx="13.7" fill="#ffffff" fill-opacity="0.054" transform="rotate(-17.0 454 95)"/><rect x="562" y="1" width="221" height="19" rx="9.6" fill="#ffffff" fill-opacity="0.138" transform="rotate(12.8 673 11)"/><rect x="340" y="489" width="69" height="19" rx="9.5" fill="#60a5fa" fill-opacity="0.068" transform="rotate(-4.2 375 498)"/><rect x="577" y="171" width="198" height="17" rx="8.5" fill="#ffffff" fill-opacity="0.084" transform="rotate(-6.0 676 180)"/><rect x="191" y="719" width="167" height="31" rx="15.3" fill="#ffffff" fill-opacity="0.109" transform="rotate(-21.0 275 734)"/><rect x="589" y="483" width="45" height="19" rx="9.7" fill="#60a5fa" fill-opacity="0.124" transform="rotate(10.0 612 492)"/><rect x="484" y="720" width="208" height="34" rx="16.9" fill="#ffffff" fill-opacity="0.180" transform="rotate(24.2 588 737)"/><rect x="77" y="488" width="95" height="19" rx="9.4" fill="#ffffff" fill-opacity="0.175" transform="rotate(24.8 124 498)"/>
+<rect width="600" height="800" fill="url(#v)"/>
+<rect width="600" height="800" fill="url(#f)"/>
+<rect width="600" height="800" filter="url(#n)" opacity="0.055"/>
+<rect x="44" y="644" width="56" height="4" rx="2" fill="#60a5fa"/>
+<text x="44" y="722" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="56" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">WWE 2K24</text>
+</svg>

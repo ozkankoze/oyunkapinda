@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800" role="img" aria-label="Like a Dragon: Pirate Yakuza in Hawaii kapak görseli">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1" gradientTransform="rotate(57 0.5 0.5)">
+<stop offset="0" stop-color="#1e3a8a"/><stop offset="1" stop-color="#4338ca"/>
+</linearGradient>
+<radialGradient id="v" cx="50%" cy="38%" r="78%">
+<stop offset="0.45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.88"/>
+</radialGradient>
+<linearGradient id="f" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0.52" stop-color="#04030c" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.92"/>
+</linearGradient>
+<filter id="n"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+</defs>
+<rect width="600" height="800" fill="#0b0a18"/>
+<rect width="600" height="800" fill="url(#g)"/>
+<g stroke="#60a5fa" stroke-opacity="0.30" stroke-width="1.8" fill="none" stroke-linecap="round"><path d="M340 500 L340 577 L340 628 L386 628 L386 703 L386 749"/><circle cx="386" cy="749" r="4" fill="#60a5fa" fill-opacity="0.55" stroke="none"/><path d="M520 700 L426 700 L426 599 L426 684 L519 684"/><circle cx="519" cy="684" r="4" fill="#60a5fa" fill-opacity="0.55" stroke="none"/><path d="M80 580 L80 630 L80 549 L189 549 L189 458 L95 458"/><circle cx="95" cy="458" r="4" fill="#60a5fa" fill-opacity="0.55" stroke="none"/><path d="M320 780 L276 780 L169 780 L238 780 L163 780 L234 780"/><circle cx="234" cy="780" r="4" fill="#60a5fa" fill-opacity="0.55" stroke="none"/><path d="M260 460 L203 460 L161 460 L86 460 L86 420 L86 339"/><circle cx="86" cy="339" r="4" fill="#60a5fa" fill-opacity="0.55" stroke="none"/><path d="M540 240 L540 322 L454 322 L454 436 L454 482 L454 582 L501 582"/><circle cx="501" cy="582" r="4" fill="#60a5fa" fill-opacity="0.55" stroke="none"/><path d="M260 240 L260 194 L375 194 L312 194 L233 194"/><circle cx="233" cy="194" r="4" fill="#60a5fa" fill-opacity="0.55" stroke="none"/><path d="M440 800 L440 717 L331 717 L331 771 L331 859 L331 913 L387 913"/><circle cx="387" cy="913" r="4" fill="#60a5fa" fill-opacity="0.55" stroke="none"/><path d="M480 720 L480 680 L579 680 L579 741 L496 741 L496 639"/><circle cx="496" cy="639" r="4" fill="#60a5fa" fill-opacity="0.55" stroke="none"/><path d="M180 520 L85 520 L179 520 L229 520 L172 520 L289 520"/><circle cx="289" cy="520" r="4" fill="#60a5fa" fill-opacity="0.55" stroke="none"/></g>
+<rect width="600" height="800" fill="url(#v)"/>
+<rect width="600" height="800" fill="url(#f)"/>
+<rect width="600" height="800" filter="url(#n)" opacity="0.055"/>
+<rect x="44" y="562" width="56" height="4" rx="2" fill="#60a5fa"/>
+<text x="44" y="626" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="42" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">LIKE A DRAGON:</text><text x="44" y="674" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="42" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">PIRATE YAKUZA</text><text x="44" y="722" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="42" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">IN HAWAII</text>
+</svg>

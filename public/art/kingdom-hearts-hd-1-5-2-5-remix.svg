@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800" role="img" aria-label="Kingdom Hearts HD 1.5 + 2.5 ReMIX kapak görseli">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1" gradientTransform="rotate(51 0.5 0.5)">
+<stop offset="0" stop-color="#065f46"/><stop offset="1" stop-color="#0e7490"/>
+</linearGradient>
+<radialGradient id="v" cx="50%" cy="38%" r="78%">
+<stop offset="0.45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.88"/>
+</radialGradient>
+<linearGradient id="f" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0.52" stop-color="#04030c" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.92"/>
+</linearGradient>
+<filter id="n"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+</defs>
+<rect width="600" height="800" fill="#0b0a18"/>
+<rect width="600" height="800" fill="url(#g)"/>
+<g stroke="#34d399" stroke-opacity="0.30" stroke-width="1.8" fill="none" stroke-linecap="round"><path d="M500 360 L553 360 L624 360 L740 360"/><circle cx="740" cy="360" r="4" fill="#34d399" fill-opacity="0.55" stroke="none"/><path d="M580 60 L499 60 L499 -55 L499 38 L499 152 L499 252 L499 303"/><circle cx="499" cy="303" r="4" fill="#34d399" fill-opacity="0.55" stroke="none"/><path d="M60 580 L-31 580 L-95 580 L-182 580 L-182 517 L-182 632"/><circle cx="-182" cy="632" r="4" fill="#34d399" fill-opacity="0.55" stroke="none"/><path d="M240 320 L346 320 L346 254 L346 175 L449 175 L381 175 L467 175"/><circle cx="467" cy="175" r="4" fill="#34d399" fill-opacity="0.55" stroke="none"/><path d="M280 40 L386 40 L323 40 L263 40 L263 -68"/><circle cx="263" cy="-68" r="4" fill="#34d399" fill-opacity="0.55" stroke="none"/><path d="M240 320 L240 373 L240 429 L240 547"/><circle cx="240" cy="547" r="4" fill="#34d399" fill-opacity="0.55" stroke="none"/><path d="M480 500 L480 458 L539 458 L539 414 L583 414 L524 414 L632 414"/><circle cx="632" cy="414" r="4" fill="#34d399" fill-opacity="0.55" stroke="none"/><path d="M600 660 L600 585 L555 585 L555 690"/><circle cx="555" cy="690" r="4" fill="#34d399" fill-opacity="0.55" stroke="none"/><path d="M380 680 L380 756 L296 756 L296 698 L218 698"/><circle cx="218" cy="698" r="4" fill="#34d399" fill-opacity="0.55" stroke="none"/><path d="M320 300 L320 408 L409 408 L327 408 L327 485"/><circle cx="327" cy="485" r="4" fill="#34d399" fill-opacity="0.55" stroke="none"/></g>
+<rect width="600" height="800" fill="url(#v)"/>
+<rect width="600" height="800" fill="url(#f)"/>
+<rect width="600" height="800" filter="url(#n)" opacity="0.055"/>
+<rect x="44" y="562" width="56" height="4" rx="2" fill="#34d399"/>
+<text x="44" y="626" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="42" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">KINGDOM HEARTS</text><text x="44" y="674" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="42" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">HD 1.5 + 2.5</text><text x="44" y="722" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="42" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">REMIX</text>
+</svg>

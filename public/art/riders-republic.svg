@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800" role="img" aria-label="Riders Republic kapak görseli">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1" gradientTransform="rotate(58 0.5 0.5)">
+<stop offset="0" stop-color="#7c2d12"/><stop offset="1" stop-color="#b45309"/>
+</linearGradient>
+<radialGradient id="v" cx="50%" cy="38%" r="78%">
+<stop offset="0.45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.88"/>
+</radialGradient>
+<linearGradient id="f" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0.52" stop-color="#04030c" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.92"/>
+</linearGradient>
+<filter id="n"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+</defs>
+<rect width="600" height="800" fill="#0b0a18"/>
+<rect width="600" height="800" fill="url(#g)"/>
+<rect x="98" y="579" width="135" height="20" rx="9.8" fill="#fbbf24" fill-opacity="0.103" transform="rotate(-4.4 166 589)"/><rect x="77" y="504" width="138" height="18" rx="9.2" fill="#ffffff" fill-opacity="0.161" transform="rotate(-4.7 146 513)"/><rect x="57" y="346" width="91" height="17" rx="8.3" fill="#ffffff" fill-opacity="0.152" transform="rotate(-29.5 103 354)"/><rect x="184" y="591" width="150" height="15" rx="7.5" fill="#fbbf24" fill-opacity="0.133" transform="rotate(-19.5 259 599)"/><rect x="310" y="259" width="120" height="31" rx="15.4" fill="#ffffff" fill-opacity="0.091" transform="rotate(-12.2 370 274)"/><rect x="519" y="9" width="122" height="24" rx="12.2" fill="#ffffff" fill-opacity="0.060" transform="rotate(-27.6 580 21)"/><rect x="271" y="184" width="100" height="28" rx="13.8" fill="#fbbf24" fill-opacity="0.152" transform="rotate(30.6 321 198)"/><rect x="296" y="789" width="192" height="10" rx="4.9" fill="#ffffff" fill-opacity="0.127" transform="rotate(-4.8 392 794)"/><rect x="585" y="190" width="152" height="15" rx="7.6" fill="#ffffff" fill-opacity="0.165" transform="rotate(24.9 661 198)"/>
+<rect width="600" height="800" fill="url(#v)"/>
+<rect width="600" height="800" fill="url(#f)"/>
+<rect width="600" height="800" filter="url(#n)" opacity="0.055"/>
+<rect x="44" y="644" width="56" height="4" rx="2" fill="#fbbf24"/>
+<text x="44" y="722" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="56" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">RIDERS REPUBLIC</text>
+</svg>

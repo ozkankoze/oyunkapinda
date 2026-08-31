@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800" role="img" aria-label="One Piece: Pirate Warriors 4 kapak görseli">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1" gradientTransform="rotate(32 0.5 0.5)">
+<stop offset="0" stop-color="#7c2d12"/><stop offset="1" stop-color="#b45309"/>
+</linearGradient>
+<radialGradient id="v" cx="50%" cy="38%" r="78%">
+<stop offset="0.45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.88"/>
+</radialGradient>
+<linearGradient id="f" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0.52" stop-color="#04030c" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.92"/>
+</linearGradient>
+<filter id="n"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+</defs>
+<rect width="600" height="800" fill="#0b0a18"/>
+<rect width="600" height="800" fill="url(#g)"/>
+<g stroke="#fbbf24" stroke-opacity="0.30" stroke-width="1.8" fill="none" stroke-linecap="round"><path d="M140 620 L194 620 L123 620 L123 738 L166 738 L166 827 L166 872"/><circle cx="166" cy="872" r="4" fill="#fbbf24" fill-opacity="0.55" stroke="none"/><path d="M140 60 L30 60 L30 7 L141 7"/><circle cx="141" cy="7" r="4" fill="#fbbf24" fill-opacity="0.55" stroke="none"/><path d="M60 420 L60 319 L60 403 L17 403 L-61 403 L17 403"/><circle cx="17" cy="403" r="4" fill="#fbbf24" fill-opacity="0.55" stroke="none"/><path d="M560 400 L560 356 L560 423 L602 423 L602 316 L602 267"/><circle cx="602" cy="267" r="4" fill="#fbbf24" fill-opacity="0.55" stroke="none"/><path d="M540 780 L445 780 L515 780 L515 870 L474 870 L380 870 L466 870"/><circle cx="466" cy="870" r="4" fill="#fbbf24" fill-opacity="0.55" stroke="none"/><path d="M460 500 L460 416 L460 354 L555 354"/><circle cx="555" cy="354" r="4" fill="#fbbf24" fill-opacity="0.55" stroke="none"/><path d="M300 20 L372 20 L372 67 L372 184 L372 226 L372 133"/><circle cx="372" cy="133" r="4" fill="#fbbf24" fill-opacity="0.55" stroke="none"/><path d="M140 660 L188 660 L188 569 L93 569 L182 569 L104 569"/><circle cx="104" cy="569" r="4" fill="#fbbf24" fill-opacity="0.55" stroke="none"/><path d="M520 740 L595 740 L516 740 L579 740 L497 740 L497 808"/><circle cx="497" cy="808" r="4" fill="#fbbf24" fill-opacity="0.55" stroke="none"/><path d="M280 340 L352 340 L352 251 L352 154 L404 154"/><circle cx="404" cy="154" r="4" fill="#fbbf24" fill-opacity="0.55" stroke="none"/></g>
+<rect width="600" height="800" fill="url(#v)"/>
+<rect width="600" height="800" fill="url(#f)"/>
+<rect width="600" height="800" filter="url(#n)" opacity="0.055"/>
+<rect x="44" y="562" width="56" height="4" rx="2" fill="#fbbf24"/>
+<text x="44" y="626" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="42" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">ONE PIECE:</text><text x="44" y="674" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="42" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">PIRATE WARRIORS</text><text x="44" y="722" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="42" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">4</text>
+</svg>

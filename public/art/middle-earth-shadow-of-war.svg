@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800" role="img" aria-label="Middle-earth: Shadow of War kapak görseli">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1" gradientTransform="rotate(98 0.5 0.5)">
+<stop offset="0" stop-color="#831843"/><stop offset="1" stop-color="#4c1d95"/>
+</linearGradient>
+<radialGradient id="v" cx="50%" cy="38%" r="78%">
+<stop offset="0.45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.88"/>
+</radialGradient>
+<linearGradient id="f" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0.52" stop-color="#04030c" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.92"/>
+</linearGradient>
+<filter id="n"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+</defs>
+<rect width="600" height="800" fill="#0b0a18"/>
+<rect width="600" height="800" fill="url(#g)"/>
+<g stroke="#f0abfc" stroke-opacity="0.30" stroke-width="1.8" fill="none" stroke-linecap="round"><path d="M560 420 L560 506 L624 506 L624 564 L728 564 L728 623 L654 623"/><circle cx="654" cy="623" r="4" fill="#f0abfc" fill-opacity="0.55" stroke="none"/><path d="M280 740 L280 857 L280 756 L280 799 L170 799 L261 799 L261 736"/><circle cx="261" cy="736" r="4" fill="#f0abfc" fill-opacity="0.55" stroke="none"/><path d="M460 480 L460 584 L460 540 L460 650 L460 569 L460 649"/><circle cx="460" cy="649" r="4" fill="#f0abfc" fill-opacity="0.55" stroke="none"/><path d="M240 700 L240 775 L165 775 L268 775 L268 731"/><circle cx="268" cy="731" r="4" fill="#f0abfc" fill-opacity="0.55" stroke="none"/><path d="M40 700 L141 700 L141 653 L141 568 L141 486 L141 384 L67 384"/><circle cx="67" cy="384" r="4" fill="#f0abfc" fill-opacity="0.55" stroke="none"/><path d="M300 260 L300 370 L209 370 L92 370 L92 458 L92 362"/><circle cx="92" cy="362" r="4" fill="#f0abfc" fill-opacity="0.55" stroke="none"/><path d="M400 460 L400 342 L290 342 L290 255 L290 340 L402 340"/><circle cx="402" cy="340" r="4" fill="#f0abfc" fill-opacity="0.55" stroke="none"/><path d="M420 40 L420 126 L420 8 L306 8 L366 8 L269 8 L269 125"/><circle cx="269" cy="125" r="4" fill="#f0abfc" fill-opacity="0.55" stroke="none"/><path d="M500 440 L614 440 L614 507 L614 624 L614 553 L614 638"/><circle cx="614" cy="638" r="4" fill="#f0abfc" fill-opacity="0.55" stroke="none"/><path d="M540 560 L540 469 L540 586 L540 536"/><circle cx="540" cy="536" r="4" fill="#f0abfc" fill-opacity="0.55" stroke="none"/></g>
+<rect width="600" height="800" fill="url(#v)"/>
+<rect width="600" height="800" fill="url(#f)"/>
+<rect width="600" height="800" filter="url(#n)" opacity="0.055"/>
+<rect x="44" y="594" width="56" height="4" rx="2" fill="#f0abfc"/>
+<text x="44" y="666" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="50" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">MIDDLE-EARTH:</text><text x="44" y="722" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="50" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">SHADOW OF WAR</text>
+</svg>

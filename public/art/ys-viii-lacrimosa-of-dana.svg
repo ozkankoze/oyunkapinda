@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800" role="img" aria-label="Ys VIII: Lacrimosa of Dana kapak görseli">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1" gradientTransform="rotate(39 0.5 0.5)">
+<stop offset="0" stop-color="#1e3a8a"/><stop offset="1" stop-color="#4338ca"/>
+</linearGradient>
+<radialGradient id="v" cx="50%" cy="38%" r="78%">
+<stop offset="0.45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.88"/>
+</radialGradient>
+<linearGradient id="f" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0.52" stop-color="#04030c" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.92"/>
+</linearGradient>
+<filter id="n"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+</defs>
+<rect width="600" height="800" fill="#0b0a18"/>
+<rect width="600" height="800" fill="url(#g)"/>
+<g stroke="#60a5fa" stroke-opacity="0.30" stroke-width="1.8" fill="none" stroke-linecap="round"><path d="M80 740 L80 840 L80 913 L80 843 L158 843"/><circle cx="158" cy="843" r="4" fill="#60a5fa" fill-opacity="0.55" stroke="none"/><path d="M560 760 L616 760 L506 760 L506 810"/><circle cx="506" cy="810" r="4" fill="#60a5fa" fill-opacity="0.55" stroke="none"/><path d="M400 400 L400 354 L494 354 L494 242 L494 332 L494 434 L494 345"/><circle cx="494" cy="345" r="4" fill="#60a5fa" fill-opacity="0.55" stroke="none"/><path d="M240 620 L240 512 L240 405 L240 295 L144 295 L144 210 L241 210"/><circle cx="241" cy="210" r="4" fill="#60a5fa" fill-opacity="0.55" stroke="none"/><path d="M580 520 L580 446 L518 446 L518 396 L518 454"/><circle cx="518" cy="454" r="4" fill="#60a5fa" fill-opacity="0.55" stroke="none"/><path d="M360 680 L360 785 L243 785 L130 785 L70 785 L70 742 L184 742"/><circle cx="184" cy="742" r="4" fill="#60a5fa" fill-opacity="0.55" stroke="none"/><path d="M580 440 L534 440 L485 440 L485 555 L526 555"/><circle cx="526" cy="555" r="4" fill="#60a5fa" fill-opacity="0.55" stroke="none"/><path d="M20 140 L104 140 L209 140 L209 70 L209 158 L209 110 L262 110"/><circle cx="262" cy="110" r="4" fill="#60a5fa" fill-opacity="0.55" stroke="none"/><path d="M460 60 L513 60 L409 60 L326 60 L260 60 L260 102 L337 102"/><circle cx="337" cy="102" r="4" fill="#60a5fa" fill-opacity="0.55" stroke="none"/><path d="M420 60 L331 60 L263 60 L306 60 L306 165 L245 165 L245 125"/><circle cx="245" cy="125" r="4" fill="#60a5fa" fill-opacity="0.55" stroke="none"/></g>
+<rect width="600" height="800" fill="url(#v)"/>
+<rect width="600" height="800" fill="url(#f)"/>
+<rect width="600" height="800" filter="url(#n)" opacity="0.055"/>
+<rect x="44" y="562" width="56" height="4" rx="2" fill="#60a5fa"/>
+<text x="44" y="626" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="42" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">YS VIII:</text><text x="44" y="674" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="42" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">LACRIMOSA OF</text><text x="44" y="722" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="42" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">DANA</text>
+</svg>

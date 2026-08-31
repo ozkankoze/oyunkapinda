@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800" role="img" aria-label="Nioh 3 kapak görseli">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1" gradientTransform="rotate(76 0.5 0.5)">
+<stop offset="0" stop-color="#581c87"/><stop offset="1" stop-color="#0369a1"/>
+</linearGradient>
+<radialGradient id="v" cx="50%" cy="38%" r="78%">
+<stop offset="0.45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.88"/>
+</radialGradient>
+<linearGradient id="f" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0.52" stop-color="#04030c" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.92"/>
+</linearGradient>
+<filter id="n"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+</defs>
+<rect width="600" height="800" fill="#0b0a18"/>
+<rect width="600" height="800" fill="url(#g)"/>
+<g stroke="#a78bfa" stroke-opacity="0.30" stroke-width="1.8" fill="none" stroke-linecap="round"><path d="M100 620 L201 620 L201 673 L130 673 L130 606 L38 606 L38 652"/><circle cx="38" cy="652" r="4" fill="#a78bfa" fill-opacity="0.55" stroke="none"/><path d="M260 280 L260 209 L260 307 L260 213 L156 213 L156 268 L75 268"/><circle cx="75" cy="268" r="4" fill="#a78bfa" fill-opacity="0.55" stroke="none"/><path d="M420 800 L510 800 L510 753 L394 753"/><circle cx="394" cy="753" r="4" fill="#a78bfa" fill-opacity="0.55" stroke="none"/><path d="M360 140 L360 204 L360 277 L360 351"/><circle cx="360" cy="351" r="4" fill="#a78bfa" fill-opacity="0.55" stroke="none"/><path d="M40 300 L-16 300 L-84 300 L-84 398 L5 398 L5 466"/><circle cx="5" cy="466" r="4" fill="#a78bfa" fill-opacity="0.55" stroke="none"/><path d="M60 480 L60 402 L60 443 L-2 443 L-2 367 L38 367 L38 413"/><circle cx="38" cy="413" r="4" fill="#a78bfa" fill-opacity="0.55" stroke="none"/><path d="M380 380 L380 436 L380 348 L435 348 L435 269"/><circle cx="435" cy="269" r="4" fill="#a78bfa" fill-opacity="0.55" stroke="none"/><path d="M400 260 L477 260 L578 260 L657 260 L657 146 L712 146"/><circle cx="712" cy="146" r="4" fill="#a78bfa" fill-opacity="0.55" stroke="none"/><path d="M540 560 L540 459 L625 459 L699 459 L769 459"/><circle cx="769" cy="459" r="4" fill="#a78bfa" fill-opacity="0.55" stroke="none"/><path d="M300 220 L382 220 L382 298 L382 182"/><circle cx="382" cy="182" r="4" fill="#a78bfa" fill-opacity="0.55" stroke="none"/></g>
+<rect width="600" height="800" fill="url(#v)"/>
+<rect width="600" height="800" fill="url(#f)"/>
+<rect width="600" height="800" filter="url(#n)" opacity="0.055"/>
+<rect x="44" y="644" width="56" height="4" rx="2" fill="#a78bfa"/>
+<text x="44" y="722" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="56" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">NIOH 3</text>
+</svg>

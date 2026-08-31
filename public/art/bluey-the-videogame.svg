@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800" role="img" aria-label="Bluey: The Videogame kapak görseli">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1" gradientTransform="rotate(39 0.5 0.5)">
+<stop offset="0" stop-color="#065f46"/><stop offset="1" stop-color="#0e7490"/>
+</linearGradient>
+<radialGradient id="v" cx="50%" cy="38%" r="78%">
+<stop offset="0.45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.88"/>
+</radialGradient>
+<linearGradient id="f" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0.52" stop-color="#04030c" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.92"/>
+</linearGradient>
+<filter id="n"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+</defs>
+<rect width="600" height="800" fill="#0b0a18"/>
+<rect width="600" height="800" fill="url(#g)"/>
+<rect x="26" y="464" width="142" height="31" rx="15.6" fill="#34d399" fill-opacity="0.074" transform="rotate(6.2 97 479)"/><rect x="117" y="662" width="153" height="22" rx="11.1" fill="#ffffff" fill-opacity="0.162" transform="rotate(-31.4 193 673)"/><rect x="96" y="710" width="51" height="21" rx="10.3" fill="#ffffff" fill-opacity="0.072" transform="rotate(-22.0 122 720)"/><rect x="353" y="45" width="68" height="20" rx="10.1" fill="#34d399" fill-opacity="0.093" transform="rotate(-4.2 387 55)"/><rect x="168" y="247" width="163" height="33" rx="16.7" fill="#ffffff" fill-opacity="0.060" transform="rotate(11.1 250 263)"/><rect x="320" y="171" width="48" height="30" rx="15.2" fill="#ffffff" fill-opacity="0.178" transform="rotate(-3.7 344 187)"/><rect x="139" y="435" width="204" height="28" rx="14.0" fill="#34d399" fill-opacity="0.167" transform="rotate(-28.4 240 449)"/><rect x="200" y="105" width="175" height="21" rx="10.5" fill="#ffffff" fill-opacity="0.107" transform="rotate(-4.7 287 116)"/><rect x="68" y="362" width="168" height="9" rx="4.5" fill="#ffffff" fill-opacity="0.180" transform="rotate(7.1 152 366)"/>
+<rect width="600" height="800" fill="url(#v)"/>
+<rect width="600" height="800" fill="url(#f)"/>
+<rect width="600" height="800" filter="url(#n)" opacity="0.055"/>
+<rect x="44" y="594" width="56" height="4" rx="2" fill="#34d399"/>
+<text x="44" y="666" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="50" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">BLUEY: THE</text><text x="44" y="722" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="50" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">VIDEOGAME</text>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800" role="img" aria-label="Sea of Stars kapak görseli">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1" gradientTransform="rotate(113 0.5 0.5)">
+<stop offset="0" stop-color="#065f46"/><stop offset="1" stop-color="#0e7490"/>
+</linearGradient>
+<radialGradient id="v" cx="50%" cy="38%" r="78%">
+<stop offset="0.45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.88"/>
+</radialGradient>
+<linearGradient id="f" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0.52" stop-color="#04030c" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.92"/>
+</linearGradient>
+<filter id="n"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+</defs>
+<rect width="600" height="800" fill="#0b0a18"/>
+<rect width="600" height="800" fill="url(#g)"/>
+<rect x="96" y="699" width="184" height="29" rx="14.7" fill="#34d399" fill-opacity="0.168" transform="rotate(28.8 188 714)"/><rect x="317" y="537" width="151" height="10" rx="5.0" fill="#ffffff" fill-opacity="0.095" transform="rotate(-8.8 393 542)"/><rect x="304" y="106" width="101" height="29" rx="14.4" fill="#ffffff" fill-opacity="0.112" transform="rotate(21.3 354 121)"/><rect x="346" y="366" width="94" height="29" rx="14.4" fill="#34d399" fill-opacity="0.111" transform="rotate(26.9 393 381)"/><rect x="232" y="567" width="152" height="8" rx="4.2" fill="#ffffff" fill-opacity="0.062" transform="rotate(-31.9 308 571)"/><rect x="190" y="476" width="203" height="28" rx="14.0" fill="#ffffff" fill-opacity="0.173" transform="rotate(24.8 292 490)"/><rect x="358" y="394" width="82" height="23" rx="11.5" fill="#34d399" fill-opacity="0.117" transform="rotate(14.2 399 405)"/><rect x="414" y="513" width="161" height="15" rx="7.6" fill="#ffffff" fill-opacity="0.176" transform="rotate(-23.6 495 521)"/><rect x="530" y="209" width="166" height="24" rx="12.0" fill="#ffffff" fill-opacity="0.137" transform="rotate(-28.8 613 221)"/>
+<rect width="600" height="800" fill="url(#v)"/>
+<rect width="600" height="800" fill="url(#f)"/>
+<rect width="600" height="800" filter="url(#n)" opacity="0.055"/>
+<rect x="44" y="644" width="56" height="4" rx="2" fill="#34d399"/>
+<text x="44" y="722" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="56" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">SEA OF STARS</text>
+</svg>

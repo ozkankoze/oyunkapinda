@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800" role="img" aria-label="Resident Evil Requiem kapak görseli">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1" gradientTransform="rotate(74 0.5 0.5)">
+<stop offset="0" stop-color="#7c2d12"/><stop offset="1" stop-color="#b45309"/>
+</linearGradient>
+<radialGradient id="v" cx="50%" cy="38%" r="78%">
+<stop offset="0.45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.88"/>
+</radialGradient>
+<linearGradient id="f" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0.52" stop-color="#04030c" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.92"/>
+</linearGradient>
+<filter id="n"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+</defs>
+<rect width="600" height="800" fill="#0b0a18"/>
+<rect width="600" height="800" fill="url(#g)"/>
+<rect x="563" y="128" width="223" height="22" rx="10.8" fill="#fbbf24" fill-opacity="0.175" transform="rotate(-18.2 674 139)"/><rect x="548" y="158" width="208" height="26" rx="12.9" fill="#ffffff" fill-opacity="0.109" transform="rotate(23.8 652 171)"/><rect x="567" y="533" width="135" height="21" rx="10.5" fill="#ffffff" fill-opacity="0.126" transform="rotate(-24.6 635 543)"/><rect x="97" y="519" width="89" height="12" rx="5.8" fill="#fbbf24" fill-opacity="0.142" transform="rotate(-10.7 142 525)"/><rect x="309" y="257" width="74" height="34" rx="17.0" fill="#ffffff" fill-opacity="0.134" transform="rotate(12.4 346 274)"/><rect x="497" y="734" width="78" height="34" rx="16.8" fill="#ffffff" fill-opacity="0.073" transform="rotate(9.0 536 750)"/><rect x="577" y="463" width="53" height="24" rx="12.0" fill="#fbbf24" fill-opacity="0.121" transform="rotate(0.1 604 475)"/><rect x="391" y="69" width="112" height="19" rx="9.5" fill="#ffffff" fill-opacity="0.051" transform="rotate(-5.9 447 79)"/><rect x="198" y="190" width="190" height="28" rx="14.0" fill="#ffffff" fill-opacity="0.056" transform="rotate(28.3 293 204)"/>
+<rect width="600" height="800" fill="url(#v)"/>
+<rect width="600" height="800" fill="url(#f)"/>
+<rect width="600" height="800" filter="url(#n)" opacity="0.055"/>
+<rect x="44" y="594" width="56" height="4" rx="2" fill="#fbbf24"/>
+<text x="44" y="666" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="50" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">RESIDENT EVIL</text><text x="44" y="722" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="50" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">REQUIEM</text>
+</svg>

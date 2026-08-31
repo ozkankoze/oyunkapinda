@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800" role="img" aria-label="Monster Hunter Wilds kapak görseli">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1" gradientTransform="rotate(67 0.5 0.5)">
+<stop offset="0" stop-color="#065f46"/><stop offset="1" stop-color="#0e7490"/>
+</linearGradient>
+<radialGradient id="v" cx="50%" cy="38%" r="78%">
+<stop offset="0.45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.88"/>
+</radialGradient>
+<linearGradient id="f" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0.52" stop-color="#04030c" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.92"/>
+</linearGradient>
+<filter id="n"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+</defs>
+<rect width="600" height="800" fill="#0b0a18"/>
+<rect width="600" height="800" fill="url(#g)"/>
+<rect x="389" y="76" width="142" height="10" rx="5.0" fill="#34d399" fill-opacity="0.129" transform="rotate(5.4 460 81)"/><rect x="412" y="122" width="52" height="29" rx="14.5" fill="#ffffff" fill-opacity="0.135" transform="rotate(15.6 437 137)"/><rect x="438" y="452" width="175" height="21" rx="10.6" fill="#ffffff" fill-opacity="0.061" transform="rotate(-17.7 525 462)"/><rect x="14" y="227" width="63" height="15" rx="7.5" fill="#34d399" fill-opacity="0.132" transform="rotate(25.7 45 235)"/><rect x="39" y="306" width="226" height="20" rx="9.9" fill="#ffffff" fill-opacity="0.163" transform="rotate(16.6 152 316)"/><rect x="502" y="120" width="48" height="17" rx="8.3" fill="#ffffff" fill-opacity="0.053" transform="rotate(-31.3 526 128)"/><rect x="149" y="726" width="161" height="12" rx="6.0" fill="#34d399" fill-opacity="0.134" transform="rotate(30.4 230 732)"/><rect x="454" y="89" width="151" height="26" rx="13.0" fill="#ffffff" fill-opacity="0.168" transform="rotate(-18.4 529 102)"/><rect x="308" y="470" width="88" height="26" rx="13.0" fill="#ffffff" fill-opacity="0.072" transform="rotate(24.6 352 483)"/>
+<rect width="600" height="800" fill="url(#v)"/>
+<rect width="600" height="800" fill="url(#f)"/>
+<rect width="600" height="800" filter="url(#n)" opacity="0.055"/>
+<rect x="44" y="594" width="56" height="4" rx="2" fill="#34d399"/>
+<text x="44" y="666" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="50" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">MONSTER HUNTER</text><text x="44" y="722" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="50" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">WILDS</text>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800" role="img" aria-label="GRIS kapak görseli">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1" gradientTransform="rotate(99 0.5 0.5)">
+<stop offset="0" stop-color="#1e3a8a"/><stop offset="1" stop-color="#4338ca"/>
+</linearGradient>
+<radialGradient id="v" cx="50%" cy="38%" r="78%">
+<stop offset="0.45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.88"/>
+</radialGradient>
+<linearGradient id="f" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0.52" stop-color="#04030c" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.92"/>
+</linearGradient>
+<filter id="n"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+</defs>
+<rect width="600" height="800" fill="#0b0a18"/>
+<rect width="600" height="800" fill="url(#g)"/>
+<g stroke="#60a5fa" stroke-opacity="0.30" stroke-width="1.8" fill="none" stroke-linecap="round"><path d="M540 20 L608 20 L526 20 L526 61 L526 14 L526 -95 L634 -95"/><circle cx="634" cy="-95" r="4" fill="#60a5fa" fill-opacity="0.55" stroke="none"/><path d="M420 620 L317 620 L385 620 L385 537 L385 602 L303 602 L303 664"/><circle cx="303" cy="664" r="4" fill="#60a5fa" fill-opacity="0.55" stroke="none"/><path d="M400 740 L400 797 L400 694 L291 694 L214 694"/><circle cx="214" cy="694" r="4" fill="#60a5fa" fill-opacity="0.55" stroke="none"/><path d="M300 140 L300 199 L241 199 L241 250"/><circle cx="241" cy="250" r="4" fill="#60a5fa" fill-opacity="0.55" stroke="none"/><path d="M60 660 L116 660 L116 723 L116 842 L116 904 L46 904 L118 904"/><circle cx="118" cy="904" r="4" fill="#60a5fa" fill-opacity="0.55" stroke="none"/><path d="M400 120 L400 231 L400 184 L400 228 L350 228"/><circle cx="350" cy="228" r="4" fill="#60a5fa" fill-opacity="0.55" stroke="none"/><path d="M460 400 L405 400 L405 285 L405 204 L489 204"/><circle cx="489" cy="204" r="4" fill="#60a5fa" fill-opacity="0.55" stroke="none"/><path d="M120 640 L120 543 L120 447 L18 447"/><circle cx="18" cy="447" r="4" fill="#60a5fa" fill-opacity="0.55" stroke="none"/><path d="M60 200 L-52 200 L-148 200 L-148 293 L-148 387 L-101 387"/><circle cx="-101" cy="387" r="4" fill="#60a5fa" fill-opacity="0.55" stroke="none"/><path d="M240 0 L240 113 L240 22 L287 22 L220 22"/><circle cx="220" cy="22" r="4" fill="#60a5fa" fill-opacity="0.55" stroke="none"/></g>
+<rect width="600" height="800" fill="url(#v)"/>
+<rect width="600" height="800" fill="url(#f)"/>
+<rect width="600" height="800" filter="url(#n)" opacity="0.055"/>
+<rect x="44" y="644" width="56" height="4" rx="2" fill="#60a5fa"/>
+<text x="44" y="722" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="56" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">GRIS</text>
+</svg>

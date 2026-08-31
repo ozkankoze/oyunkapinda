@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800" role="img" aria-label="Blood &amp; Truth kapak görseli">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1" gradientTransform="rotate(98 0.5 0.5)">
+<stop offset="0" stop-color="#581c87"/><stop offset="1" stop-color="#0369a1"/>
+</linearGradient>
+<radialGradient id="v" cx="50%" cy="38%" r="78%">
+<stop offset="0.45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.88"/>
+</radialGradient>
+<linearGradient id="f" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0.52" stop-color="#04030c" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.92"/>
+</linearGradient>
+<filter id="n"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+</defs>
+<rect width="600" height="800" fill="#0b0a18"/>
+<rect width="600" height="800" fill="url(#g)"/>
+<g stroke="#a78bfa" stroke-opacity="0.16" stroke-width="1"><line x1="45" y1="0" x2="45" y2="800"/><line x1="90" y1="0" x2="90" y2="800"/><line x1="135" y1="0" x2="135" y2="800"/><line x1="180" y1="0" x2="180" y2="800"/><line x1="225" y1="0" x2="225" y2="800"/><line x1="270" y1="0" x2="270" y2="800"/><line x1="315" y1="0" x2="315" y2="800"/><line x1="360" y1="0" x2="360" y2="800"/><line x1="405" y1="0" x2="405" y2="800"/><line x1="450" y1="0" x2="450" y2="800"/><line x1="495" y1="0" x2="495" y2="800"/><line x1="540" y1="0" x2="540" y2="800"/><line x1="585" y1="0" x2="585" y2="800"/><line x1="0" y1="45" x2="600" y2="45"/><line x1="0" y1="90" x2="600" y2="90"/><line x1="0" y1="135" x2="600" y2="135"/><line x1="0" y1="180" x2="600" y2="180"/><line x1="0" y1="225" x2="600" y2="225"/><line x1="0" y1="270" x2="600" y2="270"/><line x1="0" y1="315" x2="600" y2="315"/><line x1="0" y1="360" x2="600" y2="360"/><line x1="0" y1="405" x2="600" y2="405"/><line x1="0" y1="450" x2="600" y2="450"/><line x1="0" y1="495" x2="600" y2="495"/><line x1="0" y1="540" x2="600" y2="540"/><line x1="0" y1="585" x2="600" y2="585"/><line x1="0" y1="630" x2="600" y2="630"/><line x1="0" y1="675" x2="600" y2="675"/><line x1="0" y1="720" x2="600" y2="720"/><line x1="0" y1="765" x2="600" y2="765"/></g><rect x="540" y="630" width="45" height="45" fill="#a78bfa" fill-opacity="0.135"/><rect x="270" y="720" width="45" height="45" fill="#a78bfa" fill-opacity="0.205"/><rect x="0" y="225" width="45" height="45" fill="#a78bfa" fill-opacity="0.065"/><rect x="495" y="270" width="45" height="45" fill="#a78bfa" fill-opacity="0.095"/><rect x="270" y="540" width="45" height="45" fill="#a78bfa" fill-opacity="0.078"/><rect x="360" y="0" width="45" height="45" fill="#a78bfa" fill-opacity="0.081"/><rect x="270" y="270" width="45" height="45" fill="#a78bfa" fill-opacity="0.123"/><rect x="360" y="225" width="45" height="45" fill="#a78bfa" fill-opacity="0.195"/><rect x="180" y="765" width="45" height="45" fill="#a78bfa" fill-opacity="0.155"/><rect x="135" y="495" width="45" height="45" fill="#a78bfa" fill-opacity="0.163"/><rect x="360" y="585" width="45" height="45" fill="#a78bfa" fill-opacity="0.163"/><rect x="270" y="180" width="45" height="45" fill="#a78bfa" fill-opacity="0.201"/>
+<rect width="600" height="800" fill="url(#v)"/>
+<rect width="600" height="800" fill="url(#f)"/>
+<rect width="600" height="800" filter="url(#n)" opacity="0.055"/>
+<rect x="44" y="644" width="56" height="4" rx="2" fill="#a78bfa"/>
+<text x="44" y="722" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="56" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">BLOOD &amp; TRUTH</text>
+</svg>
