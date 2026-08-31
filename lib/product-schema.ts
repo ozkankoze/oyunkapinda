@@ -58,9 +58,22 @@ function str(value: unknown, field: string, issues: Issue[], opts: { max?: numbe
   if (opts.max && value.length > opts.max) issues.push(`${field}: en fazla ${opts.max} karakter`);
 }
 
-/** Yalnızca /art/<dosya> biçimindeki yerel yollara izin verilir */
+/**
+ * Görsel adresi doğrulaması.
+ *
+ * İki biçim kabul edilir:
+ *  - `/art/<dosya>`  → repodaki tohum kapaklar ve yerel geliştirme yüklemeleri
+ *  - `https://<store>.public.blob.vercel-storage.com/...` → canlıdaki yüklemeler
+ *
+ * Başka hiçbir host kabul edilmez; `next.config.ts` içindeki
+ * `images.remotePatterns` ile birebir aynı kısıt.
+ */
+const LOCAL_IMAGE = /^\/art\/[a-z0-9][a-z0-9._-]*\.(svg|png|jpg|jpeg|webp|avif)$/i;
+const BLOB_IMAGE =
+  /^https:\/\/[a-z0-9-]+\.public\.blob\.vercel-storage\.com\/[A-Za-z0-9/._-]+\.(png|jpg|jpeg|webp|avif)$/i;
+
 export function isSafeImagePath(value: string) {
-  return /^\/art\/[a-z0-9][a-z0-9._-]*\.(svg|png|jpg|jpeg|webp|avif)$/i.test(value);
+  return LOCAL_IMAGE.test(value) || BLOB_IMAGE.test(value);
 }
 
 export function validateProduct(raw: unknown, index: number): Issue[] {
@@ -130,7 +143,7 @@ export function validateProduct(raw: unknown, index: number): Issue[] {
 
   if (p.image !== undefined) {
     if (typeof p.image !== "string" || !isSafeImagePath(p.image)) {
-      issues.push(`${at} görsel: /art/ altındaki bir dosya olmalı`);
+      issues.push(`${at} görsel: /art/ altında ya da Blob deposunda bir dosya olmalı`);
     }
   }
 

@@ -27,7 +27,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     return { title: "Kategori bulunamadı", robots: { index: false, follow: false } };
   }
 
-  const count = byCategory(category.id).length;
+  const count = (await byCategory(category.id)).length;
   const description =
     category.description ??
     `${category.label} kategorisindeki dijital ürünler ${BRAND.name}'da.`;
@@ -53,7 +53,7 @@ export default async function CategoryPage({ params }: PageProps) {
 
   if (!category) notFound();
 
-  const products = byCategory(category.id);
+  const products = await byCategory(category.id);
 
   return (
     <div className="mx-auto max-w-[1600px] px-4 pb-4 pt-5">

@@ -93,7 +93,11 @@ export interface Platform {
   href: string;
   icon: string;
   accent: string;
-  count: number;
+  /**
+   * Katalogdaki ürün sayısı. Statik listede yok (istemci bileşenleri
+   * katalog okumaz); `platformsWithCounts()` doldurur.
+   */
+  count?: number;
 }
 
 export interface HeroSlide {

@@ -4,9 +4,24 @@ import Image from "next/image";
 import Link from "next/link";
 import { Search, X, CornerDownLeft } from "lucide-react";
 import { useEffect, useMemo, useRef, useState } from "react";
-import { PRODUCTS } from "@/data/products";
 import { CATEGORIES } from "@/data/categories";
 import { cn, formatPrice, normalizeForSearch } from "@/lib/utils";
+
+/**
+ * Arama sonucu kaydı.
+ *
+ * Katalog artık uzak depoda tutulduğu için istemciye gömülemiyor;
+ * ürün sonuçları `/api/arama` ucundan geliyor. Uç yalnızca burada
+ * gösterilen alanları döndürüyor. Kategoriler statik olduğu için
+ * eskisi gibi anında, ağ beklemeden eşleşiyor.
+ */
+type SearchHit = {
+  slug: string;
+  title: string;
+  blurb: string;
+  price: number;
+  image: string;
+};
 
 const PLACEHOLDERS = [
   "Ürün, oyun veya kategori ara...",
@@ -53,18 +68,39 @@ export function SearchBar({ className }: { className?: string }) {
     return () => document.removeEventListener("keydown", onKey);
   }, []);
 
+  /* Ürün sonuçları: yazmayı bıraktıktan 180 ms sonra tek istek.
+     Önceki istek iptal edilir, geç dönen cevap ekranı bozmaz. */
+  const [hits, setHits] = useState<SearchHit[]>([]);
+
+  useEffect(() => {
+    const q = query.trim();
+    // Kısa sorguda istek atılmaz. Eldeki sonuçlar temizlenmiyor:
+    // aşağıdaki `results` zaten kısa sorguda boş liste döndürüyor ve
+    // böylece kullanıcı bir harf silince liste "boş"a düşüp geri
+    // gelmiyor.
+    if (q.length < 2) return;
+    const controller = new AbortController();
+    const timer = window.setTimeout(() => {
+      fetch(`/api/arama?q=${encodeURIComponent(q)}`, { signal: controller.signal })
+        .then((res) => (res.ok ? res.json() : { products: [] }))
+        .then((data: { products?: SearchHit[] }) => setHits(data.products ?? []))
+        .catch(() => {
+          /* iptal veya ağ hatası — sonuç listesi olduğu gibi kalır */
+        });
+    }, 180);
+
+    return () => {
+      window.clearTimeout(timer);
+      controller.abort();
+    };
+  }, [query]);
+
   const results = useMemo(() => {
     const q = normalizeForSearch(query.trim());
-    if (q.length < 2) return { products: [], categories: [] };
-    const products = PRODUCTS.filter(
-      (p) =>
-        normalizeForSearch(p.title).includes(q) ||
-        normalizeForSearch(p.blurb).includes(q) ||
-        p.platform.some((pl) => normalizeForSearch(pl).includes(q)),
-    ).slice(0, 6);
+    if (q.length < 2) return { products: [] as SearchHit[], categories: [] };
     const categories = CATEGORIES.filter((c) => normalizeForSearch(c.label).includes(q)).slice(0, 3);
-    return { products, categories };
-  }, [query]);
+    return { products: hits, categories };
+  }, [query, hits]);
 
   const flat = [...results.products, ...results.categories];
   const hasResults = flat.length > 0;
@@ -150,7 +186,7 @@ export function SearchBar({ className }: { className?: string }) {
                   </p>
                   {results.products.map((p, i) => (
                     <Link
-                      key={p.id}
+                      key={p.slug}
                       href={`/urun/${p.slug}`}
                       role="option"
                       aria-selected={active === i}

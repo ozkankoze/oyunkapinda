@@ -1,39 +1,44 @@
-import { readFile } from "node:fs/promises";
-import path from "node:path";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 
-import { IS_DEV } from "@/lib/admin-guard";
+import { hasAdminPassword, isAuthenticated } from "@/lib/admin-auth";
 import { CATEGORIES } from "@/data/categories";
-import type { ProductInput } from "@/lib/product-schema";
+import { activeDriver, readCatalog } from "@/lib/catalog-store";
 import { AdminPanel } from "@/components/admin/AdminPanel";
+import { AdminLogin } from "@/components/admin/AdminLogin";
 
 /**
- * Yerel yönetim paneli.
+ * Yönetim paneli.
  *
- * Yalnızca `npm run dev` ile açılır. Üretim derlemesinde IS_DEV false
- * olduğu için sayfa 404 döner ve arama motorlarına kapalıdır.
+ * Koruma sunucuda, bu sayfanın içinde:
+ *  - ADMIN_PASSWORD tanımlı değilse 404. Rotanın varlığı sızdırılmaz;
+ *    "şifre yok" durumu panelin herkese açılması anlamına gelemez.
+ *  - Oturum yoksa giriş ekranı render edilir (aynı URL, yönlendirme yok).
+ *  - Oturum varsa katalog sunucuda okunup panele prop olarak verilir.
  *
- * Katalog burada, sunucuda okunup prop olarak veriliyor; böylece
- * istemcide "önce boş, sonra fetch" adımı hiç yaşanmıyor.
+ * Panel HTML'i yalnızca yetkili istekte üretilir; yetkisiz kullanıcıya
+ * katalog verisi hiç gönderilmez.
  */
 export const metadata: Metadata = {
   title: "Yönetim",
   robots: { index: false, follow: false },
 };
 
-/** Panel her açılışta dosyadaki güncel hali göstermeli */
 export const dynamic = "force-dynamic";
 
 export default async function AdminPage() {
-  if (!IS_DEV) notFound();
+  if (!hasAdminPassword()) notFound();
+  if (!(await isAuthenticated())) return <AdminLogin />;
 
-  const raw = await readFile(path.join(process.cwd(), "data", "products.json"), "utf8");
-  const products = JSON.parse(raw) as ProductInput[];
-
-  // Kategori listesini prop olarak veriyoruz; böylece tüm katalog
-  // istemci paketine ikinci kez girmiyor.
+  const { products, etag } = await readCatalog();
   const categories = CATEGORIES.map((c) => ({ id: c.id, label: c.label }));
 
-  return <AdminPanel initialProducts={products} categories={categories} />;
+  return (
+    <AdminPanel
+      initialProducts={products}
+      initialEtag={etag}
+      categories={categories}
+      driver={activeDriver()}
+    />
+  );
 }

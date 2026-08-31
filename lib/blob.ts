@@ -1,0 +1,203 @@
+/**
+ * Depolama erişiminin TEK merkezi.
+ *
+ * Projede iki Blob store var:
+ *   - katalog  → PRIVATE. products.json burada. Tutarlı okuma gerektiği
+ *                için private: `get(..., { useCache: false })` yalnızca
+ *                private store'da CDN yayılma gecikmesini atlar.
+ *   - gorsel   → PUBLIC. Ürün kapakları. next/image doğrudan CDN URL'ini
+ *                kullansın diye public; aksi halde her görsel bir
+ *                fonksiyon çağrısı olurdu.
+ *
+ * ORTAM DEĞİŞKENİ ADLARI TAHMİN EDİLMEZ.
+ * Vercel, store'u projeye bağlarken değişkenlere önek verdirebiliyor
+ * (`KATALOG_`, `GORSEL_` gibi) ve gerçek adlar bağlama anında belli
+ * oluyor. Bu yüzden adlar sabit yazılmak yerine `resolveStore()` ile
+ * çalışma anında keşfediliyor: önce açık override, sonra bilinen önek
+ * kalıpları, sonra öneksiz tekil kurulum. Adlar değişirse aşağıdaki
+ * CANDIDATES listesine bir satır eklemek yeterli — başka hiçbir dosya
+ * değişmez.
+ */
+
+import { get, put, del, BlobPreconditionFailedError } from "@vercel/blob";
+
+export type StoreKind = "katalog" | "gorsel";
+
+/** Store başına aranacak ortam değişkeni adları, öncelik sırasıyla. */
+const CANDIDATES: Record<StoreKind, { storeId: string[]; token: string[] }> = {
+  katalog: {
+    storeId: [
+      "KATALOG_BLOB_STORE_ID",
+      "CATALOG_BLOB_STORE_ID",
+      "BLOB_STORE_ID",
+    ],
+    token: [
+      "KATALOG_BLOB_READ_WRITE_TOKEN",
+      "CATALOG_BLOB_READ_WRITE_TOKEN",
+      "BLOB_READ_WRITE_TOKEN",
+    ],
+  },
+  gorsel: {
+    storeId: [
+      "GORSEL_BLOB_STORE_ID",
+      "IMAGES_BLOB_STORE_ID",
+      "BLOB_STORE_ID",
+    ],
+    token: [
+      "GORSEL_BLOB_READ_WRITE_TOKEN",
+      "IMAGES_BLOB_READ_WRITE_TOKEN",
+      "BLOB_READ_WRITE_TOKEN",
+    ],
+  },
+};
+
+function firstSet(names: string[]) {
+  for (const name of names) {
+    const value = process.env[name];
+    if (value && value.trim() !== "") return { name, value: value.trim() };
+  }
+  return null;
+}
+
+export interface StoreConfig {
+  kind: StoreKind;
+  access: "private" | "public";
+  /** OIDC ile kullanılan store kimliği (sır değil) */
+  storeId?: string;
+  /** Statik read-write token — yalnızca OIDC yoksa */
+  token?: string;
+  /** Hangi değişkenlerden çözüldüğü — teşhis için, DEĞER İÇERMEZ */
+  resolvedFrom: string[];
+}
+
+/**
+ * Bir store'un yapılandırmasını ortamdan çözer.
+ * Hiçbir kimlik bulunamazsa null döner — çağıran taraf buna göre
+ * yerel sürücüye düşer ya da hata verir.
+ */
+export function resolveStore(kind: StoreKind): StoreConfig | null {
+  const access = kind === "katalog" ? "private" : "public";
+  const resolvedFrom: string[] = [];
+
+  const storeId = firstSet(CANDIDATES[kind].storeId);
+  const hasOidc = Boolean(process.env.VERCEL_OIDC_TOKEN);
+  if (storeId && hasOidc) {
+    resolvedFrom.push(storeId.name, "VERCEL_OIDC_TOKEN");
+    return { kind, access, storeId: storeId.value, resolvedFrom };
+  }
+
+  const token = firstSet(CANDIDATES[kind].token);
+  if (token) {
+    resolvedFrom.push(token.name);
+    return { kind, access, token: token.value, resolvedFrom };
+  }
+
+  return null;
+}
+
+export const isBlobConfigured = (kind: StoreKind) => resolveStore(kind) !== null;
+
+/** SDK çağrılarına eklenecek kimlik seçenekleri */
+function auth(config: StoreConfig) {
+  // `token` ve `storeId` birbirini dışlar: OIDC varsa storeId, yoksa token.
+  return config.storeId ? { storeId: config.storeId } : { token: config.token };
+}
+
+/* ------------------------------------------------------------------ */
+/*  Düşük seviye işlemler                                              */
+/* ------------------------------------------------------------------ */
+
+export interface StoredObject {
+  text: string;
+  etag: string;
+}
+
+/**
+ * Metin içerikli bir nesneyi okur.
+ *
+ * `useCache: false` — panelin ve kaydetme akışının HER ZAMAN en güncel
+ * sürümü görmesi için. CDN'in 60 saniyeye kadar süren yayılma
+ * gecikmesi burada kabul edilebilir değil: bayat okuma, bayat ETag ve
+ * gereksiz 409 demek olurdu.
+ */
+export async function readText(
+  config: StoreConfig,
+  pathname: string,
+): Promise<StoredObject | null> {
+  const result = await get(pathname, {
+    access: config.access,
+    useCache: false,
+    ...auth(config),
+  });
+  if (!result || result.statusCode !== 200) return null;
+  return { text: await new Response(result.stream).text(), etag: result.blob.etag };
+}
+
+export class PreconditionFailed extends Error {
+  constructor() {
+    super("Depodaki sürüm değişmiş");
+    this.name = "PreconditionFailed";
+  }
+}
+
+/**
+ * Metin yazar. `ifMatch` verilirse koşullu yazma yapılır: nesne o
+ * ETag'den beri değiştiyse yazma GERÇEKLEŞMEZ ve PreconditionFailed
+ * fırlatılır. Kaybedilen güncelleme bu sayede mimari olarak imkânsız.
+ *
+ * `ifMatch: null` "nesne henüz yok" anlamına gelir; bu durumda
+ * `allowOverwrite` kapalı bırakılır, yani araya başka bir yazma
+ * girdiyse yine hata alınır.
+ *
+ * `ifMatch` BİLEREK zorunlu: opsiyonel bırakılsaydı, unutulan tek bir
+ * çağrı koşulsuz üzerine yazarak kaybedilen-güncelleme korumasını
+ * sessizce kapatırdı.
+ */
+export async function writeText(
+  config: StoreConfig,
+  pathname: string,
+  text: string,
+  options: { ifMatch: string | null; contentType?: string; cacheControlMaxAge?: number },
+): Promise<StoredObject> {
+  const { ifMatch, contentType = "application/json", cacheControlMaxAge } = options;
+  try {
+    const result = await put(pathname, text, {
+      access: config.access,
+      contentType,
+      addRandomSuffix: false,
+      allowOverwrite: ifMatch !== null,
+      ...(ifMatch ? { ifMatch } : {}),
+      ...(cacheControlMaxAge !== undefined ? { cacheControlMaxAge } : {}),
+      ...auth(config),
+    });
+    return { text, etag: result.etag };
+  } catch (error) {
+    if (error instanceof BlobPreconditionFailedError) throw new PreconditionFailed();
+    throw error;
+  }
+}
+
+/**
+ * İkili dosya yazar. Kapaklar için `addRandomSuffix: true` kullanılır:
+ * her yükleme yeni bir URL üretir, böylece CDN önbelleği hiç bayatlamaz
+ * ("blob'ları değişmez kabul et" tavsiyesi). Eski dosya silme işi
+ * çağırana bırakılır — katalog kaydı BAŞARILI olduktan sonra.
+ */
+export async function writeBinary(
+  config: StoreConfig,
+  pathname: string,
+  body: Uint8Array,
+  contentType: string,
+): Promise<{ url: string; pathname: string }> {
+  const result = await put(pathname, Buffer.from(body), {
+    access: config.access,
+    contentType,
+    addRandomSuffix: true,
+    ...auth(config),
+  });
+  return { url: result.url, pathname: result.pathname };
+}
+
+export async function remove(config: StoreConfig, urlOrPathname: string) {
+  await del(urlOrPathname, auth(config));
+}

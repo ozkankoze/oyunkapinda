@@ -3,8 +3,8 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { ArrowRight } from "lucide-react";
 
-import { CATEGORIES, categoryCount } from "@/data/categories";
-import { PRODUCTS } from "@/data/products";
+import { getProducts } from "@/data/products";
+import { categoriesWithCounts } from "@/lib/catalog-stats";
 import { BRAND } from "@/lib/brand";
 
 import { Breadcrumb } from "@/components/ui/Breadcrumb";
@@ -19,7 +19,9 @@ export const metadata: Metadata = {
   alternates: { canonical: "/kategoriler" },
 };
 
-export default function CategoriesPage() {
+export default async function CategoriesPage() {
+  const [products, categories] = await Promise.all([getProducts(), categoriesWithCounts()]);
+
   return (
     <div className="mx-auto max-w-[1600px] px-4 pb-4 pt-5">
       <Breadcrumb items={[{ label: "Ana sayfa", href: "/" }, { label: "Kategoriler" }]} />
@@ -27,15 +29,15 @@ export default function CategoriesPage() {
       <header className="mb-8 mt-5">
         <h1 className="text-2xl leading-tight sm:text-3xl">Tüm Kategoriler</h1>
         <p className="mt-1.5 text-[14px] text-muted">
-          Katalogdaki <span className="font-semibold tabular-nums text-fg-secondary">{PRODUCTS.length}</span>{" "}
-          ürün {CATEGORIES.length} kategoriye ayrılıyor.
+          Katalogdaki <span className="font-semibold tabular-nums text-fg-secondary">{products.length}</span>{" "}
+          ürün {categories.length} kategoriye ayrılıyor.
         </p>
       </header>
 
       {/* Kategori kartları */}
       <ul className="mb-14 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-        {CATEGORIES.map((cat) => {
-          const count = categoryCount(cat.id);
+        {categories.map((cat) => {
+          const count = cat.count;
           return (
             <li key={cat.id}>
               <Link
@@ -69,7 +71,7 @@ export default function CategoriesPage() {
       <section aria-labelledby="tum-urunler">
         <SectionHeader id="tum-urunler" eyebrow="Kataloğun tamamı" title="Tüm Ürünler" />
         <Suspense fallback={<BrowserSkeleton />}>
-          <ProductBrowser products={PRODUCTS} />
+          <ProductBrowser products={products} />
         </Suspense>
       </section>
     </div>

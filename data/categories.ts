@@ -1,20 +1,20 @@
 import type { Category, CategoryChip, Platform } from "@/lib/types";
-import { PRODUCTS } from "@/data/products";
 
 /**
- * Ana navigasyon kategorileri.
+ * Kategori ve platform listeleri — TAMAMEN STATİK.
+ *
+ * Bu dosya istemci bileşenlerinden de import ediliyor (MobileMenu,
+ * SearchBar), bu yüzden katalogla hiçbir bağı olmamalı: buraya ürün
+ * verisi import edilirse tüm katalog ve depolama kodu istemci paketine
+ * girer. Ürün sayıları `lib/catalog-stats.ts` içinde, yalnızca sunucu
+ * tarafında hesaplanıyor.
  *
  * Kapsam kararı: satış modeli hesap ağırlıklı olduğu için "PC Oyunları",
- * "Steam Key", "E-Pin" ve "Random Key" kategorileri kaldırıldı; bu
- * kategorilerdeki ürünler de katalogdan çıkarıldı.
- *
- * "Sosyal Medya" ve "Abonelikler" birbirinden bağımsız iki ayrı
- * kategoridir; ikisi de listede yer alır.
+ * "Steam Key", "E-Pin" ve "Random Key" kategorileri kaldırıldı.
  *
  * `children` yalnızca ürün verisinde gerçekten karşılığı olan
  * kırılımları içerir — `tur` değerleri Product.tags ile, `durum`
- * değerleri Product.badge / discount / stock alanlarıyla eşleşir.
- * Karşılığı olmayan alt başlık (ör. PS4/PS5 ayrımı) eklenmez.
+ * değerleri Product.badge / discount alanlarıyla eşleşir.
  */
 export const CATEGORIES: Category[] = [
   {
@@ -89,14 +89,7 @@ export const CATEGORIES: Category[] = [
 
 export const getCategory = (id: string) => CATEGORIES.find((c) => c.id === id);
 
-/** Kategorideki ürün sayısı — uydurma sayaç yok, katalogdan sayılır */
-export const categoryCount = (id: string) =>
-  PRODUCTS.filter((p) => p.category === id).length;
-
-/**
- * Navigasyonun altındaki renkli kategori chipleri.
- * Hepsi var olan bir kategori sayfasına gider.
- */
+/** Navigasyonun altındaki renkli kategori chipleri */
 export const CATEGORY_CHIPS: CategoryChip[] = [
   { id: "playstation", label: "PlayStation Oyunları", href: "/kategori/playstation", icon: "Gamepad", from: "#4338ca", to: "#7c3aed" },
   { id: "kombo", label: "Kombo Paketler", href: "/kategori/combo-paketler", icon: "Gift", from: "#1d4ed8", to: "#4f46e5" },
@@ -107,25 +100,16 @@ export const CATEGORY_CHIPS: CategoryChip[] = [
 ];
 
 /**
- * Platform kırılımı.
- *
- * `count` katalogdan sayılır — elle girilen sayaç yok. Kataloğunda hiç
- * ürünü olmayan platform listeye girmez. Linkler /kategoriler sayfasına
- * platform filtresiyle gider; o sayfa filtreyi URL'den okur.
+ * Platform kırılımı — sayaçsız statik liste.
+ * Sayaçlı sürüm için `platformsWithCounts()` (sunucu) kullanılır.
  */
-const PLATFORM_META: { id: Platform["id"]; label: string; icon: string; accent: string }[] = [
-  { id: "playstation", label: "PlayStation", icon: "Gamepad", accent: "#60a5fa" },
-  { id: "pc", label: "PC", icon: "Monitor", accent: "#22d3ee" },
-  { id: "steam", label: "Steam", icon: "KeyRound", accent: "#a78bfa" },
-  { id: "xbox", label: "Xbox", icon: "Gamepad2", accent: "#34d399" },
-  { id: "ea", label: "EA App", icon: "Trophy", accent: "#fb923c" },
-  { id: "ubisoft", label: "Ubisoft", icon: "Swords", accent: "#22d3ee" },
-  { id: "microsoft-store", label: "Microsoft Store", icon: "LayoutGrid", accent: "#4ade80" },
-  { id: "epic", label: "Epic Games", icon: "Store", accent: "#e879f9" },
+export const PLATFORMS: Platform[] = [
+  { id: "playstation", label: "PlayStation", icon: "Gamepad", accent: "#60a5fa", href: "/kategoriler?platform=playstation" },
+  { id: "pc", label: "PC", icon: "Monitor", accent: "#22d3ee", href: "/kategoriler?platform=pc" },
+  { id: "steam", label: "Steam", icon: "KeyRound", accent: "#a78bfa", href: "/kategoriler?platform=steam" },
+  { id: "xbox", label: "Xbox", icon: "Gamepad2", accent: "#34d399", href: "/kategoriler?platform=xbox" },
+  { id: "ea", label: "EA App", icon: "Trophy", accent: "#fb923c", href: "/kategoriler?platform=ea" },
+  { id: "ubisoft", label: "Ubisoft", icon: "Swords", accent: "#22d3ee", href: "/kategoriler?platform=ubisoft" },
+  { id: "microsoft-store", label: "Microsoft Store", icon: "LayoutGrid", accent: "#4ade80", href: "/kategoriler?platform=microsoft-store" },
+  { id: "epic", label: "Epic Games", icon: "Store", accent: "#e879f9", href: "/kategoriler?platform=epic" },
 ];
-
-export const PLATFORMS: Platform[] = PLATFORM_META.map((meta) => ({
-  ...meta,
-  href: `/kategoriler?platform=${meta.id}`,
-  count: PRODUCTS.filter((p) => p.platform.includes(meta.id)).length,
-})).filter((p) => p.count > 0);

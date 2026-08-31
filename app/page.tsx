@@ -6,15 +6,17 @@ import { DealSection } from "@/components/home/DealSection";
 import { PlatformSection } from "@/components/home/PlatformSection";
 import { ProductGrid, SectionHeader } from "@/components/product/ProductSection";
 import { bestSellers, byCategory, digitalProducts, newReleases } from "@/data/products";
-import { getDeals } from "@/data/campaigns";
+import { getDeals } from "@/lib/deals";
 import { BRAND } from "@/lib/brand";
 
-export default function HomePage() {
-  const deals = getDeals();
-  const featured = bestSellers();
-  const fresh = newReleases();
-  const digital = digitalProducts();
-  const combos = byCategory("combo-paketler");
+export default async function HomePage() {
+  const [deals, featured, fresh, digital, combos] = await Promise.all([
+    getDeals(),
+    bestSellers(),
+    newReleases(),
+    digitalProducts(),
+    byCategory("combo-paketler"),
+  ]);
 
   /* Arama motorları için yapısal veri */
   const jsonLd = {

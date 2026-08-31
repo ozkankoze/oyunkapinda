@@ -1,9 +1,12 @@
 import Link from "next/link";
-import { PLATFORMS } from "@/data/categories";
+import { platformsWithCounts } from "@/lib/catalog-stats";
 import { Icon } from "@/components/ui/Icon";
 import { SectionHeader } from "@/components/product/ProductSection";
 
-export function PlatformSection() {
+/** Sunucu bileşeni — sayaçlar katalogdan geliyor */
+export async function PlatformSection() {
+  const platforms = await platformsWithCounts();
+
   return (
     <section aria-labelledby="platformlar-baslik">
       <SectionHeader
@@ -14,7 +17,7 @@ export function PlatformSection() {
         hrefLabel="Tüm kategoriler"
       />
       <div className="grid grid-cols-2 gap-3 sm:grid-cols-4 lg:grid-cols-8">
-        {PLATFORMS.map((platform) => (
+        {platforms.map((platform) => (
           <Link
             key={platform.id}
             href={platform.href}

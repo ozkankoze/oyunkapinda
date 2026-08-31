@@ -28,6 +28,17 @@ tüm veri `data/` altındaki statik TypeScript dosyalarından geliyor.
 
 ---
 
+### Ortam değişkenleri
+
+```bash
+cp .env.example .env.local     # ADMIN_PASSWORD değerini doldurun
+vercel link && vercel env pull # Blob kimliklerini almak için (opsiyonel)
+```
+
+`ADMIN_PASSWORD` olmadan panel açılmaz (404); vitrin normal çalışır.
+
+---
+
 ## Teknoloji
 
 | Katman | Seçim |
@@ -54,10 +65,11 @@ components/
   ui/         buton, rozet, fiyat, puan, geri sayım, logo, ikon
   admin/      yerel yönetim paneli (yalnızca dev)
   category/   kategori sayfası filtre/sıralama aracı
-data/         products.json (katalog verisi) · products.ts (tip + yardımcılar)
-              categories.ts · campaigns.ts
+data/         products.json (TOHUM) · products.ts (async okuma + önbellek)
+              categories.ts (statik) · campaigns.ts
 lib/          types.ts · store.ts · utils.ts · brand.ts
-              product-schema.ts (yazma doğrulaması) · admin-guard.ts
+              blob.ts (store çözümleme) · catalog-store.ts · image-store.ts
+              admin-auth.ts · product-schema.ts · catalog-stats.ts
 scripts/      gen-art.mjs — ürün kapağı üretici
 public/art/   ürün kapakları (üretilmiş SVG veya yüklenmiş görsel)
 ```
@@ -81,36 +93,69 @@ Kendi görsellerinizi yüklemek için aşağıdaki yönetim panelini kullanın.
 
 ---
 
-## Yönetim paneli (yalnızca yerel)
+## Yönetim paneli
 
-`npm run dev` çalışırken <http://localhost:3000/yonetim> adresinden
-açılır. Buradan ürünlerin kapak görselini, fiyatını, stoğunu, başlığını,
-açıklamasını, kategorisini, platformlarını, garantisini, paylaşım
-bilgisini ve etiketlerini düzenleyebilir; yeni ürün ekleyip
-silebilirsiniz.
+Canlıda `oyunkapinda.com/yonetim`, yerelde `http://localhost:3000/yonetim`.
+Ürünlerin kapak görselini, fiyatını, stoğunu, başlığını, açıklamasını,
+kategorisini, platformlarını, garantisini, paylaşım bilgisini ve
+etiketlerini düzenleyebilir; yeni ürün ekleyip silebilirsiniz.
 
-Nasıl çalışır:
+### Giriş
 
-- Katalog `data/products.json` dosyasında tutulur. **Kaydet**, dosyanın
-  tamamını tek seferde yazar — önce `.bak` yedeği alınır, sonra geçici
-  dosya üzerinden atomik olarak değiştirilir.
-- Görsel yüklediğinizde dosya `public/art/` altına, **ürünün
-  slug'ından üretilen** bir adla kaydedilir; aynı ürünün eski kapağı
-  (ör. üretilmiş `.svg`) silinir. Dosya adı istemciden alınmaz, bu yüzden
-  yol geçişi mümkün değildir.
-- Dosya türü, istemcinin bildirdiği content-type'a değil dosyanın ilk
-  baytlarındaki imzaya bakılarak belirlenir. PNG, JPG, WebP ve AVIF
-  kabul edilir; **SVG kabul edilmez** (betik taşıyabilir). Sınır 5 MB.
-- Değişiklikler kaydedildikten sonra git'e girer; canlıya çıkmaları için
-  commit edip push etmeniz gerekir.
+Şifre `ADMIN_PASSWORD` ortam değişkeninden okunur — kodda yazılı
+değildir. Başarılı girişte 8 saat geçerli, `HttpOnly` + `Secure` +
+`SameSite=Lax` bir çerez yazılır. Çerez yalnızca imzalı bir süre damgası
+taşır; şifre ya da şifrenin özeti içinde yer almaz. İmza anahtarı
+şifreden türetildiği için **şifreyi değiştirmek tüm oturumları düşürür**.
 
-> **Panel canlıda çalışmaz — bilerek.** Sayfa ve API uçları
-> `process.env.NODE_ENV === "development"` kontrolüyle korunuyor
-> (`lib/admin-guard.ts`); üretim derlemesinde `/yonetim` ve
-> `/api/yonetim/*` 404 döner. Kimlik doğrulaması olmayan bir yazma ucunu
-> internete açmak, siteyi herkesin ürün ekleyip silebildiği bir yere
-> çevirirdi. Paneli canlıda istiyorsanız önce oturum sistemi, dosya
-> depolama (Vercel Blob / S3 / Cloudinary) ve bir veritabanı gerekir.
+`ADMIN_PASSWORD` tanımlı değilse `/yonetim` ve `/api/yonetim/*` **404**
+döner — panelin varlığı bile sızdırılmaz.
+
+Koruma sayfanın ve her API ucunun kendi içindedir; middleware
+kullanılmıyor, çünkü tek bir bypass tüm korumayı düşürürdü.
+
+### Veri nerede duruyor
+
+| Ne | Nerede |
+|---|---|
+| Katalog | **Private** Vercel Blob → `katalog/products.json` |
+| Yedekler | Aynı store → `katalog/yedek/<zaman>.json` (her kayıtta) |
+| Kapak görselleri | **Public** Vercel Blob → `urun/<slug>-<rastgele>.<uzantı>` |
+
+> **`data/products.json` artık gerçeğin kaynağı değil, yalnızca
+> TOHUM.** Blob boşken ilk okumada oraya yazılır. Canlıda panelden
+> yaptığınız değişiklikler **Git'e yansımaz**; sürüm geçmişi Blob'daki
+> yedeklerde tutulur.
+
+Kaydetme koşulludur: panel okuduğu ETag'i geri gönderir, depodaki sürüm
+o ETag'den beri değiştiyse **hiçbir şey yazılmaz** ve panel çakışma
+uyarısı gösterir. İki sekme ya da bayat bir sekme kimsenin değişikliğini
+ezemez.
+
+Kayıttan sonra `revalidateTag(..., { expire: 0 })` ve `revalidatePath`
+çağrılır; ana sayfa, kategori sayfaları ve ürün sayfaları bir sonraki
+istekte güncel veriyle üretilir. Yeni eklenen ürünün sayfası deploy
+gerekmeden açılır.
+
+### Görsel yükleme
+
+Sürükle-bırak veya dosya seçme. PNG, JPG, WebP, AVIF; **en fazla 4 MB**
+(Vercel'in fonksiyon gövde sınırı 4,5 MB). SVG kabul edilmez — betik
+taşıyabilir. Dosya türü, istemcinin bildirdiği content-type'a değil
+dosyanın ilk baytlarındaki imzaya bakılarak belirlenir. Dosya adı
+istemciden alınmaz, ürünün slug'ından üretilir.
+
+Her yükleme yeni bir URL üretir (önbellek bayatlığı olmasın diye) ve
+**eski görsel yalnızca katalog kaydı başarıyla tamamlandıktan sonra**
+silinir.
+
+### Blob olmadan çalıştırmak
+
+Yerelde Blob bağlamadan da geliştirebilirsiniz: kimlik bulunamazsa panel
+`.data/products.json` dosyasını kullanır (gitignore'da) ve görselleri
+`public/art/` altına yazar. Bu sürücü **yalnızca üretim dışında**
+devreye girer. Üretimde Blob yapılandırılmamışsa katalog salt okunur
+olur ve kaydetme `503` döner — dosya sistemine yazma yolu yoktur.
 
 Yüklediğiniz görsellerin kullanım hakkına sahip olduğunuzdan emin olun;
 yayıncıların resmî kapak görselleri telif korumasındadır.

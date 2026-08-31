@@ -3,7 +3,7 @@ import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { Package, Star } from "lucide-react";
 
-import { PRODUCTS, getProductBySlug, byCategory } from "@/data/products";
+import { getProducts, getProductBySlug, byCategory } from "@/data/products";
 import { getCategory } from "@/data/categories";
 import { BRAND } from "@/lib/brand";
 import { formatPrice } from "@/lib/utils";
@@ -35,15 +35,15 @@ const PLATFORM_LABELS: Record<string, string> = {
 };
 
 /** 32 ürünün tamamı build sırasında statik üretilir */
-export function generateStaticParams() {
-  return PRODUCTS.map((p) => ({ slug: p.slug }));
+export async function generateStaticParams() {
+  return (await getProducts()).map((p) => ({ slug: p.slug }));
 }
 
 type PageProps = { params: Promise<{ slug: string }> };
 
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
   const { slug } = await params;
-  const product = getProductBySlug(slug);
+  const product = await getProductBySlug(slug);
 
   if (!product) {
     return { title: "Ürün bulunamadı", robots: { index: false, follow: false } };
@@ -124,12 +124,12 @@ function buildJsonLd(product: Product) {
 
 export default async function ProductPage({ params }: PageProps) {
   const { slug } = await params;
-  const product = getProductBySlug(slug);
+  const product = await getProductBySlug(slug);
 
   if (!product) notFound();
 
   const category = getCategory(product.category);
-  const similar = byCategory(product.category)
+  const similar = (await byCategory(product.category))
     .filter((p) => p.id !== product.id)
     .slice(0, 5);
 

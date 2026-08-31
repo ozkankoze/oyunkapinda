@@ -1,6 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { useRouter } from "next/navigation";
 import {
   Search,
   Plus,
@@ -13,6 +14,9 @@ import {
   Loader2,
   RotateCcw,
   ExternalLink,
+  LogOut,
+  Cloud,
+  HardDrive,
 } from "lucide-react";
 
 import { PLATFORM_IDS, BADGE_KINDS, type ProductInput } from "@/lib/product-schema";
@@ -22,8 +26,14 @@ import { cn, formatPrice, normalizeForSearch, slugify } from "@/lib/utils";
  * Yerel ürün yönetim paneli.
  *
  * Katalog sunucudan prop olarak gelir, tüm düzenlemeler bellekte
- * yapılır ve "Kaydet" tek bir PUT ile data/products.json dosyasını
- * yazar. Yazma atomiktir ve öncesinde .bak yedeği alınır.
+ * yapılır ve "Kaydet" tek bir PUT ile kalıcı depoya (Vercel Blob)
+ * yazar.
+ *
+ * Kaydetmede okunan ETag geri gönderilir. Depodaki sürüm o ETag'den
+ * beri değiştiyse sunucu 409 döner ve HİÇBİR ŞEY YAZILMAZ; panel
+ * çakışma uyarısı gösterir. Böylece ikinci bir sekme ya da bayat bir
+ * sekme kimsenin değişikliğini ezemez.
+ *
  * Doğrulama sunucuda yapıldığı için burada kural kopyalanmaz; sunucu
  * ne söylerse ekranda o gösterilir.
  */
@@ -58,20 +68,35 @@ function nextId(items: ProductInput[]) {
 }
 
 function uniqueSlug(base: string, items: ProductInput[], selfId: string) {
-  let slug = base || "urun";
+  // Taban boşsa "-2" gibi geçersiz bir slug üretmemek için önce
+  // yedek tabana düşülür.
+  const root = base || "urun";
+  let slug = root;
   let i = 2;
-  while (items.some((p) => p.slug === slug && p.id !== selfId)) slug = `${base}-${i++}`;
+  while (items.some((p) => p.slug === slug && p.id !== selfId)) slug = `${root}-${i++}`;
   return slug;
 }
 
 export function AdminPanel({
   initialProducts,
+  initialEtag,
   categories,
+  driver,
 }: {
   initialProducts: ProductInput[];
+  initialEtag: string;
   categories: Category[];
+  driver: "blob" | "yerel" | "salt-okunur";
 }) {
+  const router = useRouter();
   const [items, setItems] = useState<ProductInput[]>(initialProducts);
+  const [etag, setEtag] = useState(initialEtag);
+  const [conflict, setConflict] = useState(false);
+  const [sessionLost, setSessionLost] = useState(false);
+  /* Yükleme sonrası artık kullanılmayan görseller. Silme, katalog
+     kaydı BAŞARILI olduktan sonra yapılır — kayıt başarısız olursa
+     görsel yerinde kalsın diye. */
+  const staleImages = useRef<string[]>([]);
   const [selectedId, setSelectedId] = useState<string | null>(initialProducts[0]?.id ?? null);
   const [dirty, setDirty] = useState(false);
   const [search, setSearch] = useState("");
@@ -85,11 +110,19 @@ export function AdminPanel({
     try {
       const res = await fetch("/api/yonetim/urunler", { cache: "no-store" });
       if (!res.ok) throw new Error(`Katalog okunamadı (${res.status})`);
-      const data: ProductInput[] = await res.json();
-      setItems(data);
-      setSelectedId((current) => (data.some((p) => p.id === current) ? current : data[0]?.id ?? null));
+      const data: { products: ProductInput[]; etag: string } = await res.json();
+      setItems(data.products);
+      setEtag(data.etag);
+      setSelectedId((current) =>
+        data.products.some((p) => p.id === current) ? current : data.products[0]?.id ?? null,
+      );
       setDirty(false);
       setIssues([]);
+      setConflict(false);
+      /* Depodan gelen hal, yüklenip kaydedilememiş görselleri geri
+         alıyor olabilir. Kuyruğu temizlemezsek sonraki başarılı kayıt,
+         yeniden kullanımda olan bir görseli silerdi. */
+      staleImages.current = [];
     } catch (err) {
       setIssues([err instanceof Error ? err.message : "Katalog okunamadı"]);
     }
@@ -126,25 +159,56 @@ export function AdminPanel({
   async function save() {
     setSaving(true);
     setIssues([]);
+    setConflict(false);
     try {
       const res = await fetch("/api/yonetim/urunler", {
         method: "PUT",
         headers: { "content-type": "application/json" },
-        body: JSON.stringify(items),
+        body: JSON.stringify({ products: items, etag }),
       });
-      const data = await res.json();
-      if (!res.ok) {
-        setIssues(data.issues ?? ["Kaydedilemedi"]);
+
+      if (res.status === 401) {
+        setSessionLost(true);
         return;
       }
+
+      const data = await res.json().catch(() => ({}));
+
+      if (res.status === 409) {
+        // Üzerine YAZILMADI. Kullanıcının işi ekranda duruyor.
+        setConflict(true);
+        return;
+      }
+      if (!res.ok) {
+        setIssues(data.issues ?? [data.error ?? "Kaydedilemedi"]);
+        return;
+      }
+
+      setEtag(data.etag);
       setDirty(false);
       setFlash(`${data.count} ürün kaydedildi`);
       setTimeout(() => setFlash(null), 3000);
+
+      // Kayıt başarılı — artık kullanılmayan görseller temizlenebilir.
+      const stale = staleImages.current;
+      staleImages.current = [];
+      await Promise.all(
+        stale.map((url) =>
+          fetch(`/api/yonetim/gorsel?url=${encodeURIComponent(url)}`, {
+            method: "DELETE",
+          }).catch(() => undefined),
+        ),
+      );
     } catch {
       setIssues(["Sunucuya ulaşılamadı"]);
     } finally {
       setSaving(false);
     }
+  }
+
+  async function logout() {
+    await fetch("/api/yonetim/oturum", { method: "DELETE" }).catch(() => undefined);
+    router.refresh();
   }
 
   function addProduct() {
@@ -161,7 +225,9 @@ export function AdminPanel({
         rating: 0,
         ratingCount: 0,
         stock: 0,
-        blurb: "",
+        // Sunucu boş kısa açıklamayı reddediyor; kaydetmeden
+        // önce düzenlensin diye yer tutucu veriliyor.
+        blurb: "Kısa açıklama girin",
       };
       setSelectedId(id);
       return [fresh, ...prev];
@@ -184,10 +250,24 @@ export function AdminPanel({
       <div className="mb-5 flex flex-wrap items-center justify-between gap-3">
         <div>
           <h1 className="text-2xl leading-tight">Ürün yönetimi</h1>
-          <p className="mt-1 text-[13px] text-muted">
-            {items.length} ürün · değişiklikler{" "}
-            <code className="rounded bg-surface-2 px-1 py-0.5 text-[12px]">data/products.json</code>{" "}
-            dosyasına yazılır
+          <p className="mt-1 flex flex-wrap items-center gap-2 text-[13px] text-muted">
+            <span>{items.length} ürün</span>
+            <span aria-hidden="true">·</span>
+            <span
+              className="inline-flex items-center gap-1.5 rounded-md border border-line bg-surface-2 px-2 py-0.5 text-[11px]"
+              title={
+                driver === "blob"
+                  ? "Değişiklikler Vercel Blob'a yazılır"
+                  : "Yerel geliştirme deposu (.data/products.json)"
+              }
+            >
+              {driver === "blob" ? (
+                <Cloud className="h-3 w-3" aria-hidden="true" />
+              ) : (
+                <HardDrive className="h-3 w-3" aria-hidden="true" />
+              )}
+              {driver === "blob" ? "Kalıcı depo" : "Yerel depo"}
+            </span>
           </p>
         </div>
 
@@ -234,8 +314,56 @@ export function AdminPanel({
             )}
             {dirty ? "Kaydet" : "Kaydedildi"}
           </button>
+          <button
+            type="button"
+            onClick={() => void logout()}
+            title="Oturumu kapat"
+            className="inline-flex items-center gap-1.5 rounded-xl border border-line px-3 py-2 text-[13px] text-fg-secondary transition-colors hover:border-danger/50 hover:text-danger"
+          >
+            <LogOut className="h-4 w-4" aria-hidden="true" />
+            Çıkış
+          </button>
         </div>
       </div>
+
+      {sessionLost ? (
+        <div className="mb-5 rounded-2xl border border-accent/40 bg-accent/10 p-4">
+          <p className="text-[13px] font-semibold text-accent">Oturum süresi doldu</p>
+          <p className="mt-1 text-[12.5px] text-fg-secondary">
+            Değişiklikleriniz ekranda duruyor ama kaydedilemedi. Yeniden giriş yapıp tekrar
+            kaydedin.
+          </p>
+          <button
+            type="button"
+            onClick={() => router.refresh()}
+            className="mt-3 rounded-lg border border-line px-3 py-1.5 text-[13px] text-fg-secondary transition-colors hover:border-line-accent"
+          >
+            Giriş ekranına dön
+          </button>
+        </div>
+      ) : null}
+
+      {conflict ? (
+        <div className="mb-5 rounded-2xl border border-danger/40 bg-danger-soft p-4">
+          <p className="flex items-center gap-2 text-[13px] font-semibold text-danger">
+            <AlertTriangle className="h-4 w-4" aria-hidden="true" />
+            Çakışma — hiçbir şey kaydedilmedi
+          </p>
+          <p className="mt-1 text-[12.5px] text-danger/90">
+            Katalog siz düzenlerken başka bir yerden (ör. ikinci bir sekme) değiştirildi.
+            Üzerine yazmadık. &quot;Depodan yenile&quot; ile güncel hali alıp
+            değişikliğinizi tekrar uygulayın.
+          </p>
+          <button
+            type="button"
+            onClick={() => void reload()}
+            className="mt-3 inline-flex items-center gap-1.5 rounded-lg border border-line px-3 py-1.5 text-[13px] text-fg-secondary transition-colors hover:border-line-accent"
+          >
+            <RotateCcw className="h-3.5 w-3.5" aria-hidden="true" />
+            Depodan yenile
+          </button>
+        </div>
+      ) : null}
 
       {issues.length > 0 ? (
         <div className="mb-5 rounded-2xl border border-danger/40 bg-danger-soft p-4">
@@ -323,6 +451,9 @@ export function AdminPanel({
             categories={categories}
             onPatch={patch}
             onDelete={() => removeProduct(selected.id)}
+            onImageReplaced={(oldUrl) => {
+              if (oldUrl) staleImages.current.push(oldUrl);
+            }}
           />
         ) : (
           <p className="rounded-2xl border border-dashed border-line bg-surface/60 p-8 text-center text-[14px] text-muted">
@@ -375,22 +506,25 @@ function ProductForm({
   categories,
   onPatch,
   onDelete,
+  onImageReplaced,
 }: {
   product: ProductInput;
   items: ProductInput[];
   categories: Category[];
   onPatch: (changes: Partial<ProductInput>) => void;
   onDelete: () => void;
+  /** Yerini yeni yüklemeye bırakan görselin URL'i (varsa) */
+  onImageReplaced: (oldUrl: string | undefined) => void;
 }) {
   const [confirmDelete, setConfirmDelete] = useState(false);
   const [uploading, setUploading] = useState(false);
   const [uploadError, setUploadError] = useState<string | null>(null);
-  const [cacheBust, setCacheBust] = useState(0);
   const [dragging, setDragging] = useState(false);
   const fileInput = useRef<HTMLInputElement>(null);
 
+  /* Her yükleme benzersiz bir URL ürettiği için önbellek kırmaya
+     gerek yok — adres değişince tarayıcı zaten yeniden indiriyor. */
   const imagePath = product.image ?? `/art/${product.slug}.svg`;
-  const previewSrc = cacheBust ? `${imagePath}?v=${cacheBust}` : imagePath;
 
   async function upload(file: File) {
     setUploading(true);
@@ -400,13 +534,14 @@ function ProductForm({
       body.append("dosya", file);
       body.append("slug", product.slug);
       const res = await fetch("/api/yonetim/gorsel", { method: "POST", body });
-      const data = await res.json();
+      const data = await res.json().catch(() => ({}));
       if (!res.ok) {
         setUploadError(data.error ?? "Yüklenemedi");
         return;
       }
-      onPatch({ image: data.path });
-      setCacheBust(Date.now());
+      // Her yükleme yeni bir URL üretiyor; eskisi kaydetmeden sonra silinecek.
+      onImageReplaced(product.image);
+      onPatch({ image: data.url });
     } catch {
       setUploadError("Sunucuya ulaşılamadı");
     } finally {
@@ -422,8 +557,8 @@ function ProductForm({
           <div className="w-[168px] shrink-0">
             <div className="aspect-[3/4] overflow-hidden rounded-xl border border-line bg-surface-2">
               <Thumb
-                key={previewSrc}
-                src={previewSrc}
+                key={imagePath}
+                src={imagePath}
                 alt={`${product.title} kapağı`}
                 className="h-full w-full"
               />
@@ -476,7 +611,7 @@ function ProductForm({
               }}
             />
             <p className="text-[11px] leading-relaxed text-muted-dark">
-              PNG, JPG, WebP veya AVIF · en fazla 5 MB · dikey 3:4 en iyi sonucu verir.
+              PNG, JPG, WebP veya AVIF · en fazla 4 MB · dikey 3:4 en iyi sonucu verir.
               <br />
               Dosya adı ürünün slug&apos;ından üretilir, eski kapak silinir.
             </p>

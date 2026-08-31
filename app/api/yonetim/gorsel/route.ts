@@ -1,80 +1,91 @@
-import { writeFile, unlink, readdir } from "node:fs/promises";
-import path from "node:path";
-import { NextResponse } from "next/server";
-
-import { IS_DEV } from "@/lib/admin-guard";
+import { checkOrigin, guardAdminApi } from "@/lib/admin-auth";
+import { StorageUnavailable } from "@/lib/catalog-store";
+import { MAX_IMAGE_BYTES, detectImageType, storeImage } from "@/lib/image-store";
 import { slugify } from "@/lib/utils";
 
 /**
- * Kapak görseli yükleme ucu — YALNIZCA yerel geliştirme.
+ * Kapak görseli yükleme.
  *
- * Güvenlik notları:
- *  - Dosya adı istemciden ALINMAZ; ürünün slug'ından yeniden üretilir,
- *    böylece "../../" gibi yol geçişi denemeleri anlamsız kalır.
- *  - Yalnızca raster formatlara izin verilir. SVG kabul edilmez: SVG
- *    betik taşıyabilir ve panel görselleri doğrudan gösteriyor.
- *  - Uzantı, dosyanın ilk baytlarındaki imzadan (magic bytes) tespit
- *    edilir; istemcinin bildirdiği content-type'a güvenilmez.
+ * Güvenlik:
+ *  - Kimlik kontrolü işleyicinin içinde (middleware'e güvenilmiyor).
+ *  - Dosya adı İSTEMCİDEN ALINMAZ; ürünün slug'ından üretilir, bu yüzden
+ *    yol geçişi denemesi anlamsız.
+ *  - Tür, istemcinin bildirdiği content-type'a değil dosyanın ilk
+ *    baytlarındaki imzaya bakılarak belirlenir. SVG kabul edilmez.
+ *  - Sınır 4 MB: Vercel'in fonksiyon gövde sınırı 4,5 MB.
+ *
+ * Yükleme yalnızca dosyayı depoya koyar ve URL döndürür. URL'in ürüne
+ * yazılması ve ESKİ GÖRSELİN SİLİNMESİ katalog kaydından sonra olur
+ * (bkz. PUT /api/yonetim/urunler ve panelin kaydetme akışı).
  */
 
-const ART_DIR = path.join(process.cwd(), "public", "art");
-const MAX_BYTES = 5 * 1024 * 1024;
+export const runtime = "nodejs";
+export const dynamic = "force-dynamic";
 
-const notFound = () => new NextResponse(null, { status: 404 });
-const fail = (message: string, status = 400) => NextResponse.json({ error: message }, { status });
-
-/** İçerik imzasından gerçek dosya türünü bulur */
-function detectType(bytes: Uint8Array): "png" | "jpg" | "webp" | "avif" | null {
-  const b = bytes;
-  if (b.length < 16) return null;
-  if (b[0] === 0x89 && b[1] === 0x50 && b[2] === 0x4e && b[3] === 0x47) return "png";
-  if (b[0] === 0xff && b[1] === 0xd8 && b[2] === 0xff) return "jpg";
-  const ascii = (i: number, s: string) =>
-    [...s].every((ch, k) => b[i + k] === ch.charCodeAt(0));
-  if (ascii(0, "RIFF") && ascii(8, "WEBP")) return "webp";
-  if (ascii(4, "ftyp") && (ascii(8, "avif") || ascii(8, "avis"))) return "avif";
-  return null;
-}
+const fail = (message: string, status = 400) =>
+  Response.json({ error: message }, { status });
 
 export async function POST(request: Request) {
-  if (!IS_DEV) return notFound();
+  const denied = await guardAdminApi();
+  if (denied) return denied;
 
-  const form = await request.formData();
+  const origin = checkOrigin(request);
+  if (origin) return origin;
+
+  let form: FormData;
+  try {
+    form = await request.formData();
+  } catch {
+    return fail("Form verisi okunamadı");
+  }
+
   const file = form.get("dosya");
   const slugRaw = form.get("slug");
 
   if (!(file instanceof File)) return fail("Dosya bulunamadı");
   if (typeof slugRaw !== "string" || slugRaw.trim() === "") return fail("Ürün slug'ı gerekli");
 
-  // Dosya adı istemciden değil, slug'dan üretilir.
   const slug = slugify(slugRaw);
   if (!slug) return fail("Slug geçersiz");
 
   if (file.size === 0) return fail("Dosya boş");
-  if (file.size > MAX_BYTES) return fail("Dosya 5 MB sınırını aşıyor");
-
-  const bytes = new Uint8Array(await file.arrayBuffer());
-  const type = detectType(bytes);
-  if (!type) return fail("Yalnızca PNG, JPG, WebP veya AVIF yüklenebilir");
-
-  const filename = `${slug}.${type}`;
-  await writeFile(path.join(ART_DIR, filename), bytes);
-
-  // Aynı ürünün başka uzantılı eski kapağı varsa (ör. üretilmiş .svg)
-  // artık kullanılmadığı için siliniyor; klasörde ölü dosya kalmasın.
-  const removed: string[] = [];
-  for (const entry of await readdir(ART_DIR)) {
-    if (entry === filename) continue;
-    if (entry.startsWith(`${slug}.`) && /\.(svg|png|jpe?g|webp|avif)$/i.test(entry)) {
-      await unlink(path.join(ART_DIR, entry));
-      removed.push(entry);
-    }
+  if (file.size > MAX_IMAGE_BYTES) {
+    return fail("Dosya 4 MB sınırını aşıyor", 413);
   }
 
-  return NextResponse.json({
-    path: `/art/${filename}`,
-    bytes: file.size,
-    type,
-    removed,
-  });
+  const bytes = new Uint8Array(await file.arrayBuffer());
+  const type = detectImageType(bytes);
+  if (!type) return fail("Yalnızca PNG, JPG, WebP veya AVIF yüklenebilir");
+
+  try {
+    const { url } = await storeImage(slug, bytes, type);
+    return Response.json({ url, bytes: file.size, type });
+  } catch (error) {
+    if (error instanceof StorageUnavailable) {
+      return Response.json({ error: error.message }, { status: 503 });
+    }
+    return Response.json(
+      { error: error instanceof Error ? error.message : "Yüklenemedi" },
+      { status: 500 },
+    );
+  }
+}
+
+/**
+ * Artık kullanılmayan bir görseli siler.
+ * Panel bunu YALNIZCA katalog kaydı başarılı olduktan sonra çağırır.
+ */
+export async function DELETE(request: Request) {
+  const denied = await guardAdminApi();
+  if (denied) return denied;
+
+  const origin = checkOrigin(request);
+  if (origin) return origin;
+
+  const { deleteImage } = await import("@/lib/image-store");
+  const url = new URL(request.url).searchParams.get("url");
+  if (!url) return fail("url parametresi gerekli");
+
+  await deleteImage(url);
+  return Response.json({ ok: true });
 }
