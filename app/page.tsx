@@ -64,7 +64,7 @@ export default function HomePage() {
               id="cok-satanlar"
               eyebrow="Bu hafta en çok tercih edilenler"
               title="Çok Satanlar"
-              href="/kategori/pc-oyunlari"
+              href="/kategoriler"
             />
             <ProductGrid products={featured} priorityCount={5} />
           </section>

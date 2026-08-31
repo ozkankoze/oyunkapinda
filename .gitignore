@@ -53,7 +53,7 @@ next-env.d.ts
 /p2a.mjs
 /final.mjs
 /logoshot.mjs
-/shot-desc.png
+/shot-*.png
 
 # Katalog/açıklama üretimi için tek seferlik yardımcı betikler ve
 # ara veri dosyaları. Sonuçları data/products.ts içine yazıldı;

@@ -12,11 +12,11 @@ const COLUMNS = [
   {
     title: "Oyunlar",
     links: [
-      { label: "PC Oyunları", href: "/kategori/pc-oyunlari" },
       { label: "PlayStation", href: "/kategori/playstation" },
-      { label: "Steam Key", href: "/kategori/steam-key" },
+      { label: "Ön Siparişler", href: "/kategori/playstation?durum=on-siparis" },
       { label: "Kombo Paketler", href: "/kategori/combo-paketler" },
-      { label: "Random Key", href: "/kategori/random-key" },
+      { label: "Fırsat Paketleri", href: "/kategori/firsat-paketleri" },
+      { label: "Tüm Kategoriler", href: "/kategoriler" },
     ],
   },
   {
@@ -25,8 +25,8 @@ const COLUMNS = [
       { label: "Windows Lisans", href: "/kategori/dijital-yazilim?tur=windows" },
       { label: "Office", href: "/kategori/dijital-yazilim?tur=office" },
       { label: "Antivirüs", href: "/kategori/dijital-yazilim?tur=antivirus" },
-      { label: "E-Pin", href: "/kategori/epin" },
       { label: "Abonelikler", href: "/kategori/abonelikler" },
+      { label: "Sosyal Medya", href: "/kategori/sosyal-medya" },
     ],
   },
   {

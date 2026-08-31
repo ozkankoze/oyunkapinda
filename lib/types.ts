@@ -17,13 +17,9 @@ export type PlatformId =
   | "epic";
 
 export type CategoryId =
-  | "pc-oyunlari"
   | "playstation"
-  | "steam-key"
-  | "random-key"
   | "combo-paketler"
   | "dijital-yazilim"
-  | "epin"
   | "firsat-paketleri"
   | "sosyal-medya"
   | "abonelikler";
@@ -53,6 +49,12 @@ export interface Product {
   blurb: string;
   /** Ürün detay sayfası için uzun açıklama */
   description?: string;
+  /**
+   * Kategori içi alt kırılım etiketleri. Ürünün kendi kimliğinden
+   * türetilir (ör. "Windows 11 Pro" -> "windows"); uydurma sınıflandırma
+   * yapılmaz. Navigasyon alt menüleri ve ?tur= filtresi bunu kullanır.
+   */
+  tags?: string[];
   /**
    * Paylaşımlı hesap ürünlerinde şeffaflık göstergesi.
    * Rakiplerin hiçbirinde yok — ana farklılaşma noktamız.

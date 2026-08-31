@@ -8,8 +8,8 @@ export const HERO_SLIDES: HeroSlide[] = [
     title: "Yeni sezon burada",
     subtitle:
       "Yeni çıkan oyunları liste fiyatının çok altında keşfet. Siparişin saniyeler içinde teslim edilir.",
-    cta: { label: "Şimdi keşfet", href: "/kategori/pc-oyunlari" },
-    image: "/art/baldurs-gate-3.svg",
+    cta: { label: "Şimdi keşfet", href: "/kategori/playstation" },
+    image: "/art/marvels-spider-man-2.svg",
     from: "#4338ca",
     to: "#0e7490",
   },
@@ -49,10 +49,10 @@ export const CAMPAIGN_BANNERS: CampaignBannerData[] = [
   },
   {
     id: "c2",
-    title: "Steam key vitrini",
-    subtitle: "Anında teslim, orijinal anahtar",
-    href: "/kategori/steam-key",
-    image: "/art/red-dead-redemption-2.svg",
+    title: "Abonelik fırsatları",
+    subtitle: "Game Pass, PS Plus ve daha fazlası",
+    href: "/kategori/abonelikler",
+    image: "/art/xbox-game-pass-ultimate-3-ay.svg",
     from: "#581c87",
     to: "#0369a1",
   },
@@ -80,7 +80,7 @@ const dealSlugs = [
   "grand-theft-auto-v",
   "windows-11-pro-lisans",
   "assassins-creed-mirage",
-  "steam-random-key-efsane",
+  "xbox-game-pass-ultimate-3-ay",
 ];
 
 export function getDeals(): Deal[] {
