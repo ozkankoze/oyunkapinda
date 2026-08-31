@@ -213,21 +213,36 @@ ${text}
 
 /* ---------- CLI ---------- */
 if (process.argv[1] && process.argv[1].endsWith("gen-art.mjs")) {
-  const { readFileSync } = await import("node:fs");
-  const src = readFileSync(resolve(HERE, "..", "data", "products.ts"), "utf8");
-
-  // products.ts içindeki title/slug çiftlerini sırayla topla.
-  const pairs = [...src.matchAll(/title:\s*"([^"]+)",\s*\n\s*slug:\s*"([^"]+)"/g)].map(
-    (m) => ({ title: m[1], slug: m[2] }),
+  const { readFileSync, existsSync } = await import("node:fs");
+  const products = JSON.parse(
+    readFileSync(resolve(HERE, "..", "data", "products.json"), "utf8"),
   );
 
-  if (pairs.length === 0) {
-    console.error("products.ts içinde ürün bulunamadı — dosya formatı değişmiş olabilir.");
+  if (!Array.isArray(products) || products.length === 0) {
+    console.error("data/products.json içinde ürün bulunamadı.");
     process.exit(1);
   }
 
-  for (const { slug, title } of pairs) {
-    writeFileSync(resolve(OUT, `${slug}.svg`), buildCover(slug, title), "utf8");
+  // `--force` verilmedikçe var olan kapaklara dokunulmaz: yönetim
+  // panelinden yüklenen gerçek görselleri ezmemek için.
+  const force = process.argv.includes("--force");
+  let written = 0;
+  let skipped = 0;
+
+  for (const { slug, title, image } of products) {
+    // Ürünün kendi görseli varsa (panelden yüklenmiş) üretim yapılmaz.
+    const hasUploaded = typeof image === "string" && !image.endsWith(".svg");
+    const target = resolve(OUT, `${slug}.svg`);
+    if (!force && (hasUploaded || existsSync(target))) {
+      skipped++;
+      continue;
+    }
+    writeFileSync(target, buildCover(slug, title), "utf8");
+    written++;
   }
-  console.log(`${pairs.length} kapak görseli üretildi -> public/art/`);
+
+  console.log(
+    `${written} kapak üretildi, ${skipped} mevcut kapak korundu -> public/art/` +
+      (force ? " (--force)" : " (hepsini yenilemek için --force)"),
+  );
 }

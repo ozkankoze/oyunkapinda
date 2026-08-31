@@ -7,8 +7,7 @@ import "./globals.css";
 import { AnnouncementBar } from "@/components/layout/AnnouncementBar";
 import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
-import { ChatWidget } from "@/components/ChatWidget";
-import { CookiePopup } from "@/components/CookiePopup";
+import { SiteOverlays } from "@/components/SiteOverlays";
 import { BRAND } from "@/lib/brand";
 
 export const metadata: Metadata = {
@@ -69,8 +68,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <Footer />
         </div>
 
-        <ChatWidget />
-        <CookiePopup />
+        <SiteOverlays />
       </body>
     </html>
   );

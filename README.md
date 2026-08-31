@@ -52,10 +52,14 @@ components/
   home/       hero slider, kampanya bannerları, fırsatlar, platformlar
   product/    ürün kartı, grid, sepete ekle
   ui/         buton, rozet, fiyat, puan, geri sayım, logo, ikon
-data/         products.ts · categories.ts · campaigns.ts  (mock katalog)
+  admin/      yerel yönetim paneli (yalnızca dev)
+  category/   kategori sayfası filtre/sıralama aracı
+data/         products.json (katalog verisi) · products.ts (tip + yardımcılar)
+              categories.ts · campaigns.ts
 lib/          types.ts · store.ts · utils.ts · brand.ts
+              product-schema.ts (yazma doğrulaması) · admin-guard.ts
 scripts/      gen-art.mjs — ürün kapağı üretici
-public/art/   32 adet üretilmiş SVG kapak
+public/art/   ürün kapakları (üretilmiş SVG veya yüklenmiş görsel)
 ```
 
 ### Marka
@@ -67,14 +71,49 @@ kurumsal bilgiler oradan okunur — değiştirmek için tek dosya yeterli.
 
 `public/art/` altındaki kapaklar `scripts/gen-art.mjs` ile üretiliyor
 (her slug için deterministik, soyut SVG). Telifli oyun kapağı
-kullanılmıyor. Yeni ürün eklediğinizde:
+kullanılmıyor. Kapağı olmayan yeni ürünler için:
 
 ```bash
 node scripts/gen-art.mjs
 ```
 
-Gerçek ürün görselleriniz olduğunda `public/art/` içeriğini değiştirmeniz
-yeterli; kod değişmez.
+Kendi görsellerinizi yüklemek için aşağıdaki yönetim panelini kullanın.
+
+---
+
+## Yönetim paneli (yalnızca yerel)
+
+`npm run dev` çalışırken <http://localhost:3000/yonetim> adresinden
+açılır. Buradan ürünlerin kapak görselini, fiyatını, stoğunu, başlığını,
+açıklamasını, kategorisini, platformlarını, garantisini, paylaşım
+bilgisini ve etiketlerini düzenleyebilir; yeni ürün ekleyip
+silebilirsiniz.
+
+Nasıl çalışır:
+
+- Katalog `data/products.json` dosyasında tutulur. **Kaydet**, dosyanın
+  tamamını tek seferde yazar — önce `.bak` yedeği alınır, sonra geçici
+  dosya üzerinden atomik olarak değiştirilir.
+- Görsel yüklediğinizde dosya `public/art/` altına, **ürünün
+  slug'ından üretilen** bir adla kaydedilir; aynı ürünün eski kapağı
+  (ör. üretilmiş `.svg`) silinir. Dosya adı istemciden alınmaz, bu yüzden
+  yol geçişi mümkün değildir.
+- Dosya türü, istemcinin bildirdiği content-type'a değil dosyanın ilk
+  baytlarındaki imzaya bakılarak belirlenir. PNG, JPG, WebP ve AVIF
+  kabul edilir; **SVG kabul edilmez** (betik taşıyabilir). Sınır 5 MB.
+- Değişiklikler kaydedildikten sonra git'e girer; canlıya çıkmaları için
+  commit edip push etmeniz gerekir.
+
+> **Panel canlıda çalışmaz — bilerek.** Sayfa ve API uçları
+> `process.env.NODE_ENV === "development"` kontrolüyle korunuyor
+> (`lib/admin-guard.ts`); üretim derlemesinde `/yonetim` ve
+> `/api/yonetim/*` 404 döner. Kimlik doğrulaması olmayan bir yazma ucunu
+> internete açmak, siteyi herkesin ürün ekleyip silebildiği bir yere
+> çevirirdi. Paneli canlıda istiyorsanız önce oturum sistemi, dosya
+> depolama (Vercel Blob / S3 / Cloudinary) ve bir veritabanı gerekir.
+
+Yüklediğiniz görsellerin kullanım hakkına sahip olduğunuzdan emin olun;
+yayıncıların resmî kapak görselleri telif korumasındadır.
 
 ---
 

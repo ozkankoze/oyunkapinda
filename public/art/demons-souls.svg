@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800" role="img" aria-label="Demon&apos;s Souls kapak görseli">
 <defs>
-<linearGradient id="g" x1="0" y1="0" x2="1" y2="1" gradientTransform="rotate(112 0.5 0.5)">
-<stop offset="0" stop-color="#831843"/><stop offset="1" stop-color="#4c1d95"/>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1" gradientTransform="rotate(91 0.5 0.5)">
+<stop offset="0" stop-color="#1e3a8a"/><stop offset="1" stop-color="#4338ca"/>
 </linearGradient>
 <radialGradient id="v" cx="50%" cy="38%" r="78%">
 <stop offset="0.45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.88"/>
@@ -13,10 +13,10 @@
 </defs>
 <rect width="600" height="800" fill="#0b0a18"/>
 <rect width="600" height="800" fill="url(#g)"/>
-<g stroke="#f0abfc" stroke-opacity="0.30" stroke-width="1.8" fill="none" stroke-linecap="round"><path d="M40 560 L40 602 L40 542 L40 469 L40 521 L96 521"/><circle cx="96" cy="521" r="4" fill="#f0abfc" fill-opacity="0.55" stroke="none"/><path d="M200 500 L200 588 L150 588 L83 588 L174 588 L123 588 L123 497"/><circle cx="123" cy="497" r="4" fill="#f0abfc" fill-opacity="0.55" stroke="none"/><path d="M140 520 L208 520 L319 520 L319 624 L251 624 L139 624 L183 624"/><circle cx="183" cy="624" r="4" fill="#f0abfc" fill-opacity="0.55" stroke="none"/><path d="M200 140 L200 241 L263 241 L263 286"/><circle cx="263" cy="286" r="4" fill="#f0abfc" fill-opacity="0.55" stroke="none"/><path d="M380 700 L302 700 L362 700 L362 638"/><circle cx="362" cy="638" r="4" fill="#f0abfc" fill-opacity="0.55" stroke="none"/><path d="M220 780 L167 780 L167 710 L167 624"/><circle cx="167" cy="624" r="4" fill="#f0abfc" fill-opacity="0.55" stroke="none"/><path d="M500 60 L500 -47 L500 -160 L500 -242 L500 -125 L500 -36"/><circle cx="500" cy="-36" r="4" fill="#f0abfc" fill-opacity="0.55" stroke="none"/><path d="M120 780 L120 707 L74 707 L74 776"/><circle cx="74" cy="776" r="4" fill="#f0abfc" fill-opacity="0.55" stroke="none"/><path d="M280 340 L209 340 L209 427 L209 490 L110 490 L201 490"/><circle cx="201" cy="490" r="4" fill="#f0abfc" fill-opacity="0.55" stroke="none"/><path d="M380 120 L380 74 L380 191 L438 191 L438 305 L438 394 L438 475"/><circle cx="438" cy="475" r="4" fill="#f0abfc" fill-opacity="0.55" stroke="none"/></g>
+<rect x="479" y="663" width="140" height="31" rx="15.3" fill="#60a5fa" fill-opacity="0.071" transform="rotate(-2.7 549 679)"/><rect x="595" y="734" width="151" height="12" rx="5.9" fill="#ffffff" fill-opacity="0.177" transform="rotate(-24.0 671 740)"/><rect x="441" y="787" width="203" height="32" rx="16.0" fill="#ffffff" fill-opacity="0.083" transform="rotate(6.6 543 803)"/><rect x="458" y="39" width="201" height="33" rx="16.3" fill="#60a5fa" fill-opacity="0.061" transform="rotate(-29.7 559 56)"/><rect x="287" y="610" width="155" height="33" rx="16.6" fill="#ffffff" fill-opacity="0.069" transform="rotate(-30.5 365 627)"/><rect x="599" y="584" width="131" height="33" rx="16.6" fill="#ffffff" fill-opacity="0.095" transform="rotate(-3.3 665 601)"/><rect x="56" y="330" width="70" height="31" rx="15.3" fill="#60a5fa" fill-opacity="0.115" transform="rotate(-13.5 92 346)"/><rect x="100" y="690" width="217" height="32" rx="16.0" fill="#ffffff" fill-opacity="0.108" transform="rotate(1.8 209 706)"/><rect x="133" y="108" width="46" height="10" rx="5.2" fill="#ffffff" fill-opacity="0.098" transform="rotate(18.8 156 113)"/>
 <rect width="600" height="800" fill="url(#v)"/>
 <rect width="600" height="800" fill="url(#f)"/>
 <rect width="600" height="800" filter="url(#n)" opacity="0.055"/>
-<rect x="44" y="644" width="56" height="4" rx="2" fill="#f0abfc"/>
+<rect x="44" y="644" width="56" height="4" rx="2" fill="#60a5fa"/>
 <text x="44" y="722" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="56" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">DEMON&apos;S SOULS</text>
 </svg>

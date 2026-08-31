@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800" role="img" aria-label="Death Stranding Director&apos;s Cut kapak görseli">
 <defs>
-<linearGradient id="g" x1="0" y1="0" x2="1" y2="1" gradientTransform="rotate(67 0.5 0.5)">
-<stop offset="0" stop-color="#065f46"/><stop offset="1" stop-color="#0e7490"/>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1" gradientTransform="rotate(102 0.5 0.5)">
+<stop offset="0" stop-color="#831843"/><stop offset="1" stop-color="#4c1d95"/>
 </linearGradient>
 <radialGradient id="v" cx="50%" cy="38%" r="78%">
 <stop offset="0.45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.88"/>
@@ -13,10 +13,10 @@
 </defs>
 <rect width="600" height="800" fill="#0b0a18"/>
 <rect width="600" height="800" fill="url(#g)"/>
-<g stroke="#34d399" stroke-opacity="0.16" stroke-width="1"><line x1="53" y1="0" x2="53" y2="800"/><line x1="106" y1="0" x2="106" y2="800"/><line x1="159" y1="0" x2="159" y2="800"/><line x1="212" y1="0" x2="212" y2="800"/><line x1="265" y1="0" x2="265" y2="800"/><line x1="318" y1="0" x2="318" y2="800"/><line x1="371" y1="0" x2="371" y2="800"/><line x1="424" y1="0" x2="424" y2="800"/><line x1="477" y1="0" x2="477" y2="800"/><line x1="530" y1="0" x2="530" y2="800"/><line x1="583" y1="0" x2="583" y2="800"/><line x1="0" y1="53" x2="600" y2="53"/><line x1="0" y1="106" x2="600" y2="106"/><line x1="0" y1="159" x2="600" y2="159"/><line x1="0" y1="212" x2="600" y2="212"/><line x1="0" y1="265" x2="600" y2="265"/><line x1="0" y1="318" x2="600" y2="318"/><line x1="0" y1="371" x2="600" y2="371"/><line x1="0" y1="424" x2="600" y2="424"/><line x1="0" y1="477" x2="600" y2="477"/><line x1="0" y1="530" x2="600" y2="530"/><line x1="0" y1="583" x2="600" y2="583"/><line x1="0" y1="636" x2="600" y2="636"/><line x1="0" y1="689" x2="600" y2="689"/><line x1="0" y1="742" x2="600" y2="742"/><line x1="0" y1="795" x2="600" y2="795"/></g><rect x="477" y="689" width="53" height="53" fill="#34d399" fill-opacity="0.092"/><rect x="530" y="53" width="53" height="53" fill="#34d399" fill-opacity="0.091"/><rect x="371" y="0" width="53" height="53" fill="#34d399" fill-opacity="0.170"/><rect x="0" y="371" width="53" height="53" fill="#34d399" fill-opacity="0.059"/><rect x="477" y="0" width="53" height="53" fill="#34d399" fill-opacity="0.108"/><rect x="424" y="106" width="53" height="53" fill="#34d399" fill-opacity="0.076"/><rect x="106" y="424" width="53" height="53" fill="#34d399" fill-opacity="0.147"/><rect x="53" y="212" width="53" height="53" fill="#34d399" fill-opacity="0.157"/><rect x="265" y="636" width="53" height="53" fill="#34d399" fill-opacity="0.105"/><rect x="0" y="212" width="53" height="53" fill="#34d399" fill-opacity="0.171"/><rect x="106" y="583" width="53" height="53" fill="#34d399" fill-opacity="0.146"/><rect x="212" y="318" width="53" height="53" fill="#34d399" fill-opacity="0.161"/>
+<circle cx="300" cy="336" r="81" fill="#f0abfc" fill-opacity="0.20"/><ellipse cx="300" cy="336" rx="110" ry="35" fill="none" stroke="#f0abfc" stroke-opacity="0.340" stroke-width="1.6" transform="rotate(3.2 300 336)"/><ellipse cx="300" cy="336" rx="172" ry="84" fill="none" stroke="#f0abfc" stroke-opacity="0.280" stroke-width="1.6" transform="rotate(125.7 300 336)"/><ellipse cx="300" cy="336" rx="234" ry="113" fill="none" stroke="#f0abfc" stroke-opacity="0.220" stroke-width="1.6" transform="rotate(106.7 300 336)"/><ellipse cx="300" cy="336" rx="296" ry="106" fill="none" stroke="#f0abfc" stroke-opacity="0.160" stroke-width="1.6" transform="rotate(131.6 300 336)"/>
 <rect width="600" height="800" fill="url(#v)"/>
 <rect width="600" height="800" fill="url(#f)"/>
 <rect width="600" height="800" filter="url(#n)" opacity="0.055"/>
-<rect x="44" y="594" width="56" height="4" rx="2" fill="#34d399"/>
+<rect x="44" y="594" width="56" height="4" rx="2" fill="#f0abfc"/>
 <text x="44" y="666" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="50" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">DEATH STRANDING</text><text x="44" y="722" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="50" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">DIRECTOR&apos;S CUT</text>
 </svg>

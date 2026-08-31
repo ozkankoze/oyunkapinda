@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800" role="img" aria-label="Ghost of Tsushima Director&apos;s Cut kapak görseli">
 <defs>
-<linearGradient id="g" x1="0" y1="0" x2="1" y2="1" gradientTransform="rotate(114 0.5 0.5)">
-<stop offset="0" stop-color="#4c1d95"/><stop offset="1" stop-color="#be185d"/>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1" gradientTransform="rotate(51 0.5 0.5)">
+<stop offset="0" stop-color="#1e3a8a"/><stop offset="1" stop-color="#4338ca"/>
 </linearGradient>
 <radialGradient id="v" cx="50%" cy="38%" r="78%">
 <stop offset="0.45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.88"/>
@@ -13,10 +13,10 @@
 </defs>
 <rect width="600" height="800" fill="#0b0a18"/>
 <rect width="600" height="800" fill="url(#g)"/>
-<circle cx="300" cy="336" r="85" fill="#f472b6" fill-opacity="0.20"/><ellipse cx="300" cy="336" rx="110" ry="56" fill="none" stroke="#f472b6" stroke-opacity="0.340" stroke-width="1.6" transform="rotate(76.0 300 336)"/><ellipse cx="300" cy="336" rx="172" ry="61" fill="none" stroke="#f472b6" stroke-opacity="0.280" stroke-width="1.6" transform="rotate(12.6 300 336)"/><ellipse cx="300" cy="336" rx="234" ry="91" fill="none" stroke="#f472b6" stroke-opacity="0.220" stroke-width="1.6" transform="rotate(7.7 300 336)"/><ellipse cx="300" cy="336" rx="296" ry="144" fill="none" stroke="#f472b6" stroke-opacity="0.160" stroke-width="1.6" transform="rotate(178.9 300 336)"/>
+<g stroke="#60a5fa" stroke-opacity="0.30" stroke-width="1.8" fill="none" stroke-linecap="round"><path d="M460 500 L543 500 L543 403 L662 403"/><circle cx="662" cy="403" r="4" fill="#60a5fa" fill-opacity="0.55" stroke="none"/><path d="M180 740 L137 740 L137 858 L96 858 L157 858 L157 968"/><circle cx="157" cy="968" r="4" fill="#60a5fa" fill-opacity="0.55" stroke="none"/><path d="M580 780 L580 674 L653 674 L598 674 L598 590 L598 656"/><circle cx="598" cy="656" r="4" fill="#60a5fa" fill-opacity="0.55" stroke="none"/><path d="M600 160 L709 160 L602 160 L671 160 L581 160 L529 160 L443 160"/><circle cx="443" cy="160" r="4" fill="#60a5fa" fill-opacity="0.55" stroke="none"/><path d="M340 780 L340 710 L412 710 L412 818"/><circle cx="412" cy="818" r="4" fill="#60a5fa" fill-opacity="0.55" stroke="none"/><path d="M100 240 L100 330 L206 330 L281 330 L371 330"/><circle cx="371" cy="330" r="4" fill="#60a5fa" fill-opacity="0.55" stroke="none"/><path d="M420 800 L337 800 L255 800 L255 719 L159 719 L159 818 L159 766"/><circle cx="159" cy="766" r="4" fill="#60a5fa" fill-opacity="0.55" stroke="none"/><path d="M400 480 L400 547 L400 429 L400 354 L400 401"/><circle cx="400" cy="401" r="4" fill="#60a5fa" fill-opacity="0.55" stroke="none"/><path d="M100 580 L100 694 L155 694 L212 694 L154 694"/><circle cx="154" cy="694" r="4" fill="#60a5fa" fill-opacity="0.55" stroke="none"/><path d="M540 400 L540 338 L540 253 L540 312"/><circle cx="540" cy="312" r="4" fill="#60a5fa" fill-opacity="0.55" stroke="none"/></g>
 <rect width="600" height="800" fill="url(#v)"/>
 <rect width="600" height="800" fill="url(#f)"/>
 <rect width="600" height="800" filter="url(#n)" opacity="0.055"/>
-<rect x="44" y="562" width="56" height="4" rx="2" fill="#f472b6"/>
+<rect x="44" y="562" width="56" height="4" rx="2" fill="#60a5fa"/>
 <text x="44" y="626" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="42" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">GHOST OF</text><text x="44" y="674" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="42" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">TSUSHIMA</text><text x="44" y="722" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="42" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">DIRECTOR&apos;S CUT</text>
 </svg>

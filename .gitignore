@@ -55,6 +55,10 @@ next-env.d.ts
 /logoshot.mjs
 /shot-*.png
 
+# Yönetim panelinin yazma sırasında ürettiği yedek/geçici dosyalar
+/data/products.json.bak
+/data/products.json.tmp
+
 # Katalog/açıklama üretimi için tek seferlik yardımcı betikler ve
 # ara veri dosyaları. Sonuçları data/products.ts içine yazıldı;
 # uygulamanın çalışması için gerekli değiller.
