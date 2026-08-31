@@ -39,3 +39,23 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Audit/görsel doğrulama için üretilen geçici scriptler.
+# Build veya çalışma zamanı için gerekli değiller; repoda tutulmuyorlar.
+# (scripts/gen-art.mjs bunlardan farklı — o ürün kapaklarını üretir ve
+#  repoda kalmalıdır, bu yüzden yalnızca kök dizindeki dosyalar yok sayılıyor.)
+/shot.mjs
+/shot2.mjs
+/probe.mjs
+/audit.mjs
+/inspect.mjs
+/verify.mjs
+/p2a.mjs
+/final.mjs
+/logoshot.mjs
+/shot-desc.png
+
+# Katalog/açıklama üretimi için tek seferlik yardımcı betikler ve
+# ara veri dosyaları. Sonuçları data/products.ts içine yazıldı;
+# uygulamanın çalışması için gerekli değiller.
+/scripts/_*

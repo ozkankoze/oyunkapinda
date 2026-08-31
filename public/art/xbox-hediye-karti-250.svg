@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800" role="img" aria-label="Xbox Hediye Kartı 250 ₺ kapak görseli">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1" gradientTransform="rotate(68 0.5 0.5)">
+<stop offset="0" stop-color="#7c2d12"/><stop offset="1" stop-color="#b45309"/>
+</linearGradient>
+<radialGradient id="v" cx="50%" cy="38%" r="78%">
+<stop offset="0.45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.88"/>
+</radialGradient>
+<linearGradient id="f" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0.52" stop-color="#04030c" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.92"/>
+</linearGradient>
+<filter id="n"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+</defs>
+<rect width="600" height="800" fill="#0b0a18"/>
+<rect width="600" height="800" fill="url(#g)"/>
+<rect x="351" y="7" width="55" height="12" rx="6.0" fill="#fbbf24" fill-opacity="0.116" transform="rotate(-7.6 379 13)"/><rect x="332" y="533" width="215" height="8" rx="4.1" fill="#ffffff" fill-opacity="0.098" transform="rotate(-6.8 440 537)"/><rect x="119" y="442" width="215" height="9" rx="4.3" fill="#ffffff" fill-opacity="0.164" transform="rotate(30.3 226 447)"/><rect x="257" y="154" width="46" height="14" rx="6.8" fill="#fbbf24" fill-opacity="0.064" transform="rotate(-8.3 280 161)"/><rect x="11" y="531" width="101" height="25" rx="12.3" fill="#ffffff" fill-opacity="0.072" transform="rotate(15.9 62 543)"/><rect x="514" y="790" width="196" height="26" rx="13.0" fill="#ffffff" fill-opacity="0.122" transform="rotate(4.6 612 803)"/><rect x="64" y="688" width="194" height="31" rx="15.7" fill="#fbbf24" fill-opacity="0.113" transform="rotate(-22.7 161 704)"/><rect x="149" y="550" width="40" height="11" rx="5.5" fill="#ffffff" fill-opacity="0.089" transform="rotate(-28.4 169 556)"/><rect x="445" y="385" width="138" height="29" rx="14.3" fill="#ffffff" fill-opacity="0.067" transform="rotate(18.5 514 399)"/>
+<rect width="600" height="800" fill="url(#v)"/>
+<rect width="600" height="800" fill="url(#f)"/>
+<rect width="600" height="800" filter="url(#n)" opacity="0.055"/>
+<rect x="44" y="594" width="56" height="4" rx="2" fill="#fbbf24"/>
+<text x="44" y="666" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="50" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">XBOX HEDIYE</text><text x="44" y="722" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="50" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">KARTI 250 ₺</text>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800" role="img" aria-label="Sifu kapak görseli">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1" gradientTransform="rotate(31 0.5 0.5)">
+<stop offset="0" stop-color="#0e7490"/><stop offset="1" stop-color="#7c3aed"/>
+</linearGradient>
+<radialGradient id="v" cx="50%" cy="38%" r="78%">
+<stop offset="0.45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.88"/>
+</radialGradient>
+<linearGradient id="f" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0.52" stop-color="#04030c" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.92"/>
+</linearGradient>
+<filter id="n"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+</defs>
+<rect width="600" height="800" fill="#0b0a18"/>
+<rect width="600" height="800" fill="url(#g)"/>
+<g stroke="#22d3ee" stroke-opacity="0.30" stroke-width="1.8" fill="none" stroke-linecap="round"><path d="M560 260 L560 169 L560 121 L560 50 L498 50 L400 50 L400 -3"/><circle cx="400" cy="-3" r="4" fill="#22d3ee" fill-opacity="0.55" stroke="none"/><path d="M580 100 L580 12 L580 68 L682 68 L682 -23 L755 -23 L805 -23"/><circle cx="805" cy="-23" r="4" fill="#22d3ee" fill-opacity="0.55" stroke="none"/><path d="M100 400 L100 466 L14 466 L-68 466 L-155 466 L-155 405"/><circle cx="-155" cy="405" r="4" fill="#22d3ee" fill-opacity="0.55" stroke="none"/><path d="M540 420 L629 420 L629 312 L629 379 L629 289 L629 212 L511 212"/><circle cx="511" cy="212" r="4" fill="#22d3ee" fill-opacity="0.55" stroke="none"/><path d="M380 200 L296 200 L225 200 L225 252"/><circle cx="225" cy="252" r="4" fill="#22d3ee" fill-opacity="0.55" stroke="none"/><path d="M300 500 L300 557 L300 640 L300 559 L366 559"/><circle cx="366" cy="559" r="4" fill="#22d3ee" fill-opacity="0.55" stroke="none"/><path d="M300 380 L245 380 L191 380 L191 280 L129 280 L170 280"/><circle cx="170" cy="280" r="4" fill="#22d3ee" fill-opacity="0.55" stroke="none"/><path d="M40 180 L-49 180 L-123 180 L-123 230 L-123 340 L-123 411"/><circle cx="-123" cy="411" r="4" fill="#22d3ee" fill-opacity="0.55" stroke="none"/><path d="M260 460 L260 543 L260 465 L148 465 L68 465"/><circle cx="68" cy="465" r="4" fill="#22d3ee" fill-opacity="0.55" stroke="none"/><path d="M100 180 L-8 180 L-8 108 L102 108"/><circle cx="102" cy="108" r="4" fill="#22d3ee" fill-opacity="0.55" stroke="none"/></g>
+<rect width="600" height="800" fill="url(#v)"/>
+<rect width="600" height="800" fill="url(#f)"/>
+<rect width="600" height="800" filter="url(#n)" opacity="0.055"/>
+<rect x="44" y="644" width="56" height="4" rx="2" fill="#22d3ee"/>
+<text x="44" y="722" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="56" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">SIFU</text>
+</svg>

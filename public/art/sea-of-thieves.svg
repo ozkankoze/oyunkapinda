@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800" role="img" aria-label="Sea of Thieves kapak görseli">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1" gradientTransform="rotate(52 0.5 0.5)">
+<stop offset="0" stop-color="#581c87"/><stop offset="1" stop-color="#0369a1"/>
+</linearGradient>
+<radialGradient id="v" cx="50%" cy="38%" r="78%">
+<stop offset="0.45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.88"/>
+</radialGradient>
+<linearGradient id="f" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0.52" stop-color="#04030c" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.92"/>
+</linearGradient>
+<filter id="n"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+</defs>
+<rect width="600" height="800" fill="#0b0a18"/>
+<rect width="600" height="800" fill="url(#g)"/>
+<g stroke="#a78bfa" stroke-opacity="0.30" stroke-width="1.8" fill="none" stroke-linecap="round"><path d="M20 80 L89 80 L-29 80 L-29 121 L-29 59"/><circle cx="-29" cy="59" r="4" fill="#a78bfa" fill-opacity="0.55" stroke="none"/><path d="M300 20 L300 108 L300 6 L419 6 L324 6 L278 6 L278 -66"/><circle cx="278" cy="-66" r="4" fill="#a78bfa" fill-opacity="0.55" stroke="none"/><path d="M220 800 L220 697 L220 808 L220 910"/><circle cx="220" cy="910" r="4" fill="#a78bfa" fill-opacity="0.55" stroke="none"/><path d="M340 460 L229 460 L269 460 L269 341"/><circle cx="269" cy="341" r="4" fill="#a78bfa" fill-opacity="0.55" stroke="none"/><path d="M100 200 L9 200 L88 200 L-9 200 L92 200 L92 276"/><circle cx="92" cy="276" r="4" fill="#a78bfa" fill-opacity="0.55" stroke="none"/><path d="M160 760 L240 760 L284 760 L284 811 L329 811 L329 893"/><circle cx="329" cy="893" r="4" fill="#a78bfa" fill-opacity="0.55" stroke="none"/><path d="M480 80 L480 17 L480 -59 L480 -157 L527 -157 L449 -157"/><circle cx="449" cy="-157" r="4" fill="#a78bfa" fill-opacity="0.55" stroke="none"/><path d="M520 200 L411 200 L411 276 L351 276 L351 382"/><circle cx="351" cy="382" r="4" fill="#a78bfa" fill-opacity="0.55" stroke="none"/><path d="M220 760 L131 760 L131 646 L131 691 L12 691 L55 691 L-64 691"/><circle cx="-64" cy="691" r="4" fill="#a78bfa" fill-opacity="0.55" stroke="none"/><path d="M400 360 L501 360 L549 360 L477 360 L477 423 L477 538 L477 441"/><circle cx="477" cy="441" r="4" fill="#a78bfa" fill-opacity="0.55" stroke="none"/></g>
+<rect width="600" height="800" fill="url(#v)"/>
+<rect width="600" height="800" fill="url(#f)"/>
+<rect width="600" height="800" filter="url(#n)" opacity="0.055"/>
+<rect x="44" y="644" width="56" height="4" rx="2" fill="#a78bfa"/>
+<text x="44" y="722" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="56" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">SEA OF THIEVES</text>
+</svg>

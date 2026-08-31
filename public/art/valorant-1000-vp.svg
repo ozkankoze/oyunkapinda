@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800" role="img" aria-label="Valorant 1.000 VP kapak görseli">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1" gradientTransform="rotate(65 0.5 0.5)">
+<stop offset="0" stop-color="#065f46"/><stop offset="1" stop-color="#0e7490"/>
+</linearGradient>
+<radialGradient id="v" cx="50%" cy="38%" r="78%">
+<stop offset="0.45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.88"/>
+</radialGradient>
+<linearGradient id="f" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0.52" stop-color="#04030c" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.92"/>
+</linearGradient>
+<filter id="n"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+</defs>
+<rect width="600" height="800" fill="#0b0a18"/>
+<rect width="600" height="800" fill="url(#g)"/>
+<g stroke="#34d399" stroke-opacity="0.30" stroke-width="1.8" fill="none" stroke-linecap="round"><path d="M540 440 L470 440 L563 440 L563 517 L563 455 L563 510"/><circle cx="563" cy="510" r="4" fill="#34d399" fill-opacity="0.55" stroke="none"/><path d="M120 100 L212 100 L212 192 L267 192 L212 192"/><circle cx="212" cy="192" r="4" fill="#34d399" fill-opacity="0.55" stroke="none"/><path d="M380 780 L281 780 L281 726 L281 681"/><circle cx="281" cy="681" r="4" fill="#34d399" fill-opacity="0.55" stroke="none"/><path d="M580 660 L479 660 L552 660 L509 660 L509 571"/><circle cx="509" cy="571" r="4" fill="#34d399" fill-opacity="0.55" stroke="none"/><path d="M120 540 L169 540 L91 540 L-14 540 L-14 490 L-14 572 L54 572"/><circle cx="54" cy="572" r="4" fill="#34d399" fill-opacity="0.55" stroke="none"/><path d="M180 340 L180 261 L111 261 L111 202 L111 267 L170 267 L170 375"/><circle cx="170" cy="375" r="4" fill="#34d399" fill-opacity="0.55" stroke="none"/><path d="M100 320 L100 256 L100 145 L100 97 L174 97"/><circle cx="174" cy="97" r="4" fill="#34d399" fill-opacity="0.55" stroke="none"/><path d="M120 460 L120 407 L120 310 L43 310 L43 260 L43 344"/><circle cx="43" cy="344" r="4" fill="#34d399" fill-opacity="0.55" stroke="none"/><path d="M260 580 L260 699 L260 748 L260 851 L260 967 L260 1085 L260 1023"/><circle cx="260" cy="1023" r="4" fill="#34d399" fill-opacity="0.55" stroke="none"/><path d="M380 660 L380 730 L380 816 L336 816"/><circle cx="336" cy="816" r="4" fill="#34d399" fill-opacity="0.55" stroke="none"/></g>
+<rect width="600" height="800" fill="url(#v)"/>
+<rect width="600" height="800" fill="url(#f)"/>
+<rect width="600" height="800" filter="url(#n)" opacity="0.055"/>
+<rect x="44" y="594" width="56" height="4" rx="2" fill="#34d399"/>
+<text x="44" y="666" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="50" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">VALORANT 1.000</text><text x="44" y="722" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="50" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">VP</text>
+</svg>

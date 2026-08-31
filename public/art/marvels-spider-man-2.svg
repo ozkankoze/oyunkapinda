@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800" role="img" aria-label="Marvel&apos;s Spider-Man 2 kapak görseli">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1" gradientTransform="rotate(93 0.5 0.5)">
+<stop offset="0" stop-color="#134e4a"/><stop offset="1" stop-color="#1e40af"/>
+</linearGradient>
+<radialGradient id="v" cx="50%" cy="38%" r="78%">
+<stop offset="0.45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.88"/>
+</radialGradient>
+<linearGradient id="f" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0.52" stop-color="#04030c" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.92"/>
+</linearGradient>
+<filter id="n"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+</defs>
+<rect width="600" height="800" fill="#0b0a18"/>
+<rect width="600" height="800" fill="url(#g)"/>
+<g stroke="#5eead4" stroke-opacity="0.30" stroke-width="1.8" fill="none" stroke-linecap="round"><path d="M540 760 L466 760 L466 816 L466 725"/><circle cx="466" cy="725" r="4" fill="#5eead4" fill-opacity="0.55" stroke="none"/><path d="M400 20 L342 20 L342 72 L450 72"/><circle cx="450" cy="72" r="4" fill="#5eead4" fill-opacity="0.55" stroke="none"/><path d="M100 200 L100 258 L100 176 L22 176 L22 115 L22 50"/><circle cx="22" cy="50" r="4" fill="#5eead4" fill-opacity="0.55" stroke="none"/><path d="M280 420 L327 420 L327 348 L327 237"/><circle cx="327" cy="237" r="4" fill="#5eead4" fill-opacity="0.55" stroke="none"/><path d="M60 760 L60 860 L-3 860 L-3 773 L-85 773 L-85 850"/><circle cx="-85" cy="850" r="4" fill="#5eead4" fill-opacity="0.55" stroke="none"/><path d="M140 460 L243 460 L243 402 L243 497 L132 497 L132 443 L237 443"/><circle cx="237" cy="443" r="4" fill="#5eead4" fill-opacity="0.55" stroke="none"/><path d="M240 580 L315 580 L315 500 L383 500"/><circle cx="383" cy="500" r="4" fill="#5eead4" fill-opacity="0.55" stroke="none"/><path d="M280 640 L227 640 L176 640 L127 640 L127 754 L127 871 L45 871"/><circle cx="45" cy="871" r="4" fill="#5eead4" fill-opacity="0.55" stroke="none"/><path d="M60 240 L-39 240 L-39 289 L-39 359 L32 359 L32 430"/><circle cx="32" cy="430" r="4" fill="#5eead4" fill-opacity="0.55" stroke="none"/><path d="M140 180 L97 180 L-4 180 L-4 121 L-4 192 L-4 304"/><circle cx="-4" cy="304" r="4" fill="#5eead4" fill-opacity="0.55" stroke="none"/></g>
+<rect width="600" height="800" fill="url(#v)"/>
+<rect width="600" height="800" fill="url(#f)"/>
+<rect width="600" height="800" filter="url(#n)" opacity="0.055"/>
+<rect x="44" y="594" width="56" height="4" rx="2" fill="#5eead4"/>
+<text x="44" y="666" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="50" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">MARVEL&apos;S</text><text x="44" y="722" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="50" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">SPIDER-MAN 2</text>
+</svg>

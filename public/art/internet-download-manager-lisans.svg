@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800" role="img" aria-label="Internet Download Manager Lisans kapak görseli">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1" gradientTransform="rotate(89 0.5 0.5)">
+<stop offset="0" stop-color="#0e7490"/><stop offset="1" stop-color="#7c3aed"/>
+</linearGradient>
+<radialGradient id="v" cx="50%" cy="38%" r="78%">
+<stop offset="0.45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.88"/>
+</radialGradient>
+<linearGradient id="f" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0.52" stop-color="#04030c" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.92"/>
+</linearGradient>
+<filter id="n"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+</defs>
+<rect width="600" height="800" fill="#0b0a18"/>
+<rect width="600" height="800" fill="url(#g)"/>
+<g stroke="#22d3ee" stroke-opacity="0.30" stroke-width="1.8" fill="none" stroke-linecap="round"><path d="M100 380 L4 380 L-115 380 L-205 380 L-158 380 L-158 468 L-158 538"/><circle cx="-158" cy="538" r="4" fill="#22d3ee" fill-opacity="0.55" stroke="none"/><path d="M300 40 L300 -57 L402 -57 L506 -57"/><circle cx="506" cy="-57" r="4" fill="#22d3ee" fill-opacity="0.55" stroke="none"/><path d="M560 240 L464 240 L506 240 L449 240 L554 240"/><circle cx="554" cy="240" r="4" fill="#22d3ee" fill-opacity="0.55" stroke="none"/><path d="M60 220 L-54 220 L52 220 L118 220 L118 290 L168 290"/><circle cx="168" cy="290" r="4" fill="#22d3ee" fill-opacity="0.55" stroke="none"/><path d="M560 60 L560 18 L462 18 L410 18"/><circle cx="410" cy="18" r="4" fill="#22d3ee" fill-opacity="0.55" stroke="none"/><path d="M200 160 L313 160 L355 160 L250 160 L250 88"/><circle cx="250" cy="88" r="4" fill="#22d3ee" fill-opacity="0.55" stroke="none"/><path d="M40 740 L-2 740 L-2 688 L-2 583 L-75 583 L-75 535"/><circle cx="-75" cy="535" r="4" fill="#22d3ee" fill-opacity="0.55" stroke="none"/><path d="M220 560 L220 637 L265 637 L155 637 L208 637"/><circle cx="208" cy="637" r="4" fill="#22d3ee" fill-opacity="0.55" stroke="none"/><path d="M320 200 L320 156 L320 80 L320 36 L234 36 L280 36 L280 107"/><circle cx="280" cy="107" r="4" fill="#22d3ee" fill-opacity="0.55" stroke="none"/><path d="M460 500 L551 500 L551 575 L501 575 L398 575 L483 575"/><circle cx="483" cy="575" r="4" fill="#22d3ee" fill-opacity="0.55" stroke="none"/></g>
+<rect width="600" height="800" fill="url(#v)"/>
+<rect width="600" height="800" fill="url(#f)"/>
+<rect width="600" height="800" filter="url(#n)" opacity="0.055"/>
+<rect x="44" y="562" width="56" height="4" rx="2" fill="#22d3ee"/>
+<text x="44" y="626" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="42" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">INTERNET</text><text x="44" y="674" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="42" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">DOWNLOAD</text><text x="44" y="722" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="42" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">MANAGER LISANS</text>
+</svg>

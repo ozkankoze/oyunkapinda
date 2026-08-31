@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800" role="img" aria-label="RPG Kombo Paketi — 5 Oyun kapak görseli">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1" gradientTransform="rotate(61 0.5 0.5)">
+<stop offset="0" stop-color="#1e3a8a"/><stop offset="1" stop-color="#4338ca"/>
+</linearGradient>
+<radialGradient id="v" cx="50%" cy="38%" r="78%">
+<stop offset="0.45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.88"/>
+</radialGradient>
+<linearGradient id="f" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0.52" stop-color="#04030c" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.92"/>
+</linearGradient>
+<filter id="n"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+</defs>
+<rect width="600" height="800" fill="#0b0a18"/>
+<rect width="600" height="800" fill="url(#g)"/>
+<g stroke="#60a5fa" stroke-opacity="0.30" stroke-width="1.8" fill="none" stroke-linecap="round"><path d="M440 80 L440 31 L554 31 L640 31 L640 -88 L640 -13"/><circle cx="640" cy="-13" r="4" fill="#60a5fa" fill-opacity="0.55" stroke="none"/><path d="M560 520 L560 622 L477 622 L407 622 L320 622 L432 622"/><circle cx="432" cy="622" r="4" fill="#60a5fa" fill-opacity="0.55" stroke="none"/><path d="M40 220 L40 274 L40 340 L40 258 L40 169 L112 169"/><circle cx="112" cy="169" r="4" fill="#60a5fa" fill-opacity="0.55" stroke="none"/><path d="M220 380 L295 380 L295 329 L388 329 L457 329"/><circle cx="457" cy="329" r="4" fill="#60a5fa" fill-opacity="0.55" stroke="none"/><path d="M80 160 L80 245 L193 245 L147 245 L147 160 L147 240"/><circle cx="147" cy="240" r="4" fill="#60a5fa" fill-opacity="0.55" stroke="none"/><path d="M380 200 L380 309 L300 309 L300 269 L300 181 L300 135 L300 91"/><circle cx="300" cy="91" r="4" fill="#60a5fa" fill-opacity="0.55" stroke="none"/><path d="M280 120 L280 164 L385 164 L385 67"/><circle cx="385" cy="67" r="4" fill="#60a5fa" fill-opacity="0.55" stroke="none"/><path d="M240 700 L240 630 L155 630 L39 630 L-76 630 L-124 630 L-124 585"/><circle cx="-124" cy="585" r="4" fill="#60a5fa" fill-opacity="0.55" stroke="none"/><path d="M520 460 L520 526 L467 526 L573 526 L573 462 L690 462 L755 462"/><circle cx="755" cy="462" r="4" fill="#60a5fa" fill-opacity="0.55" stroke="none"/><path d="M200 300 L130 300 L130 249 L130 356 L130 459"/><circle cx="130" cy="459" r="4" fill="#60a5fa" fill-opacity="0.55" stroke="none"/></g>
+<rect width="600" height="800" fill="url(#v)"/>
+<rect width="600" height="800" fill="url(#f)"/>
+<rect width="600" height="800" filter="url(#n)" opacity="0.055"/>
+<rect x="44" y="594" width="56" height="4" rx="2" fill="#60a5fa"/>
+<text x="44" y="666" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="50" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">RPG KOMBO</text><text x="44" y="722" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="50" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">PAKETI — 5 OYUN</text>
+</svg>

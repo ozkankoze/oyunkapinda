@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800" role="img" aria-label="FPS Kombo Paketi — 4 Oyun kapak görseli">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1" gradientTransform="rotate(54 0.5 0.5)">
+<stop offset="0" stop-color="#4c1d95"/><stop offset="1" stop-color="#be185d"/>
+</linearGradient>
+<radialGradient id="v" cx="50%" cy="38%" r="78%">
+<stop offset="0.45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.88"/>
+</radialGradient>
+<linearGradient id="f" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0.52" stop-color="#04030c" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.92"/>
+</linearGradient>
+<filter id="n"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+</defs>
+<rect width="600" height="800" fill="#0b0a18"/>
+<rect width="600" height="800" fill="url(#g)"/>
+<g stroke="#f472b6" stroke-opacity="0.30" stroke-width="1.8" fill="none" stroke-linecap="round"><path d="M60 780 L158 780 L205 780 L321 780 L363 780 L470 780"/><circle cx="470" cy="780" r="4" fill="#f472b6" fill-opacity="0.55" stroke="none"/><path d="M160 40 L46 40 L46 -45 L46 -164 L46 -63 L46 -2"/><circle cx="46" cy="-2" r="4" fill="#f472b6" fill-opacity="0.55" stroke="none"/><path d="M340 760 L278 760 L354 760 L443 760 L443 876 L443 925"/><circle cx="443" cy="925" r="4" fill="#f472b6" fill-opacity="0.55" stroke="none"/><path d="M520 40 L411 40 L508 40 L582 40 L538 40 L538 114 L538 208"/><circle cx="538" cy="208" r="4" fill="#f472b6" fill-opacity="0.55" stroke="none"/><path d="M540 140 L540 241 L639 241 L639 154 L566 154"/><circle cx="566" cy="154" r="4" fill="#f472b6" fill-opacity="0.55" stroke="none"/><path d="M40 240 L40 327 L40 279 L156 279 L262 279 L262 344 L262 452"/><circle cx="262" cy="452" r="4" fill="#f472b6" fill-opacity="0.55" stroke="none"/><path d="M440 600 L394 600 L394 539 L394 458 L394 416 L500 416 L500 495"/><circle cx="500" cy="495" r="4" fill="#f472b6" fill-opacity="0.55" stroke="none"/><path d="M360 720 L417 720 L417 633 L417 732 L417 819 L376 819 L453 819"/><circle cx="453" cy="819" r="4" fill="#f472b6" fill-opacity="0.55" stroke="none"/><path d="M240 700 L290 700 L371 700 L371 654 L371 562"/><circle cx="371" cy="562" r="4" fill="#f472b6" fill-opacity="0.55" stroke="none"/><path d="M180 440 L180 483 L180 410 L180 296 L260 296 L318 296 L409 296"/><circle cx="409" cy="296" r="4" fill="#f472b6" fill-opacity="0.55" stroke="none"/></g>
+<rect width="600" height="800" fill="url(#v)"/>
+<rect width="600" height="800" fill="url(#f)"/>
+<rect width="600" height="800" filter="url(#n)" opacity="0.055"/>
+<rect x="44" y="594" width="56" height="4" rx="2" fill="#f472b6"/>
+<text x="44" y="666" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="50" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">FPS KOMBO</text><text x="44" y="722" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="50" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">PAKETI — 4 OYUN</text>
+</svg>

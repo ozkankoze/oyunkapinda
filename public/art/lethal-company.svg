@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800" role="img" aria-label="Lethal Company kapak görseli">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1" gradientTransform="rotate(112 0.5 0.5)">
+<stop offset="0" stop-color="#4c1d95"/><stop offset="1" stop-color="#be185d"/>
+</linearGradient>
+<radialGradient id="v" cx="50%" cy="38%" r="78%">
+<stop offset="0.45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.88"/>
+</radialGradient>
+<linearGradient id="f" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0.52" stop-color="#04030c" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.92"/>
+</linearGradient>
+<filter id="n"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+</defs>
+<rect width="600" height="800" fill="#0b0a18"/>
+<rect width="600" height="800" fill="url(#g)"/>
+<rect x="569" y="317" width="204" height="10" rx="4.9" fill="#f472b6" fill-opacity="0.060" transform="rotate(-6.1 671 322)"/><rect x="216" y="774" width="191" height="33" rx="16.4" fill="#ffffff" fill-opacity="0.094" transform="rotate(-11.8 311 790)"/><rect x="205" y="352" width="179" height="29" rx="14.5" fill="#ffffff" fill-opacity="0.146" transform="rotate(-11.9 294 366)"/><rect x="307" y="42" width="107" height="20" rx="10.1" fill="#f472b6" fill-opacity="0.169" transform="rotate(-26.3 360 52)"/><rect x="215" y="62" width="118" height="18" rx="9.0" fill="#ffffff" fill-opacity="0.064" transform="rotate(-30.9 275 71)"/><rect x="437" y="500" width="120" height="11" rx="5.3" fill="#ffffff" fill-opacity="0.092" transform="rotate(10.0 498 505)"/><rect x="444" y="401" width="176" height="16" rx="7.9" fill="#f472b6" fill-opacity="0.058" transform="rotate(-25.7 532 409)"/><rect x="211" y="638" width="67" height="29" rx="14.3" fill="#ffffff" fill-opacity="0.138" transform="rotate(0.6 244 653)"/><rect x="419" y="324" width="197" height="32" rx="16.0" fill="#ffffff" fill-opacity="0.075" transform="rotate(23.6 517 340)"/>
+<rect width="600" height="800" fill="url(#v)"/>
+<rect width="600" height="800" fill="url(#f)"/>
+<rect width="600" height="800" filter="url(#n)" opacity="0.055"/>
+<rect x="44" y="644" width="56" height="4" rx="2" fill="#f472b6"/>
+<text x="44" y="722" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="56" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">LETHAL COMPANY</text>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800" role="img" aria-label="Windows 10 Pro Lisans kapak görseli">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1" gradientTransform="rotate(42 0.5 0.5)">
+<stop offset="0" stop-color="#831843"/><stop offset="1" stop-color="#4c1d95"/>
+</linearGradient>
+<radialGradient id="v" cx="50%" cy="38%" r="78%">
+<stop offset="0.45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.88"/>
+</radialGradient>
+<linearGradient id="f" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0.52" stop-color="#04030c" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.92"/>
+</linearGradient>
+<filter id="n"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+</defs>
+<rect width="600" height="800" fill="#0b0a18"/>
+<rect width="600" height="800" fill="url(#g)"/>
+<rect x="267" y="72" width="104" height="16" rx="8.1" fill="#f0abfc" fill-opacity="0.075" transform="rotate(-3.3 318 80)"/><rect x="168" y="393" width="173" height="10" rx="5.2" fill="#ffffff" fill-opacity="0.148" transform="rotate(26.4 255 398)"/><rect x="440" y="159" width="130" height="16" rx="8.0" fill="#ffffff" fill-opacity="0.069" transform="rotate(-25.6 505 167)"/><rect x="461" y="749" width="175" height="24" rx="11.9" fill="#f0abfc" fill-opacity="0.077" transform="rotate(13.6 548 761)"/><rect x="479" y="616" width="144" height="14" rx="7.1" fill="#ffffff" fill-opacity="0.118" transform="rotate(12.0 551 624)"/><rect x="487" y="523" width="58" height="33" rx="16.5" fill="#ffffff" fill-opacity="0.114" transform="rotate(-13.8 516 539)"/><rect x="311" y="7" width="96" height="8" rx="4.2" fill="#f0abfc" fill-opacity="0.126" transform="rotate(-4.5 358 11)"/><rect x="382" y="247" width="63" height="15" rx="7.4" fill="#ffffff" fill-opacity="0.080" transform="rotate(-5.8 413 255)"/><rect x="99" y="177" width="101" height="21" rx="10.6" fill="#ffffff" fill-opacity="0.157" transform="rotate(-31.1 150 188)"/>
+<rect width="600" height="800" fill="url(#v)"/>
+<rect width="600" height="800" fill="url(#f)"/>
+<rect width="600" height="800" filter="url(#n)" opacity="0.055"/>
+<rect x="44" y="594" width="56" height="4" rx="2" fill="#f0abfc"/>
+<text x="44" y="666" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="50" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">WINDOWS 10 PRO</text><text x="44" y="722" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="50" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">LISANS</text>
+</svg>

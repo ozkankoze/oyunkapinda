@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800" role="img" aria-label="The Last of Us Part II Remastered kapak görseli">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1" gradientTransform="rotate(33 0.5 0.5)">
+<stop offset="0" stop-color="#134e4a"/><stop offset="1" stop-color="#1e40af"/>
+</linearGradient>
+<radialGradient id="v" cx="50%" cy="38%" r="78%">
+<stop offset="0.45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.88"/>
+</radialGradient>
+<linearGradient id="f" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0.52" stop-color="#04030c" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.92"/>
+</linearGradient>
+<filter id="n"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+</defs>
+<rect width="600" height="800" fill="#0b0a18"/>
+<rect width="600" height="800" fill="url(#g)"/>
+<g stroke="#5eead4" stroke-opacity="0.30" stroke-width="1.8" fill="none" stroke-linecap="round"><path d="M120 720 L120 635 L120 736 L120 642"/><circle cx="120" cy="642" r="4" fill="#5eead4" fill-opacity="0.55" stroke="none"/><path d="M340 700 L340 637 L235 637 L235 733 L235 690 L235 621 L235 698"/><circle cx="235" cy="698" r="4" fill="#5eead4" fill-opacity="0.55" stroke="none"/><path d="M320 140 L365 140 L464 140 L541 140 L599 140"/><circle cx="599" cy="140" r="4" fill="#5eead4" fill-opacity="0.55" stroke="none"/><path d="M380 120 L380 43 L473 43 L473 -64 L394 -64 L470 -64 L470 -24"/><circle cx="470" cy="-24" r="4" fill="#5eead4" fill-opacity="0.55" stroke="none"/><path d="M160 80 L160 140 L85 140 L85 259 L85 325 L85 252 L85 347"/><circle cx="85" cy="347" r="4" fill="#5eead4" fill-opacity="0.55" stroke="none"/><path d="M60 780 L145 780 L145 860 L46 860 L-7 860 L-7 906 L-68 906"/><circle cx="-68" cy="906" r="4" fill="#5eead4" fill-opacity="0.55" stroke="none"/><path d="M100 320 L100 412 L100 509 L195 509 L195 449"/><circle cx="195" cy="449" r="4" fill="#5eead4" fill-opacity="0.55" stroke="none"/><path d="M40 760 L140 760 L194 760 L194 832 L194 932 L278 932 L278 879"/><circle cx="278" cy="879" r="4" fill="#5eead4" fill-opacity="0.55" stroke="none"/><path d="M220 100 L121 100 L194 100 L303 100"/><circle cx="303" cy="100" r="4" fill="#5eead4" fill-opacity="0.55" stroke="none"/><path d="M340 700 L246 700 L289 700 L240 700 L294 700 L294 817 L294 754"/><circle cx="294" cy="754" r="4" fill="#5eead4" fill-opacity="0.55" stroke="none"/></g>
+<rect width="600" height="800" fill="url(#v)"/>
+<rect width="600" height="800" fill="url(#f)"/>
+<rect width="600" height="800" filter="url(#n)" opacity="0.055"/>
+<rect x="44" y="562" width="56" height="4" rx="2" fill="#5eead4"/>
+<text x="44" y="626" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="42" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">THE LAST OF US</text><text x="44" y="674" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="42" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">PART II</text><text x="44" y="722" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="42" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">REMASTERED</text>
+</svg>

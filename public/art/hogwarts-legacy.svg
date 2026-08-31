@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800" role="img" aria-label="Hogwarts Legacy kapak görseli">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1" gradientTransform="rotate(73 0.5 0.5)">
+<stop offset="0" stop-color="#0e7490"/><stop offset="1" stop-color="#7c3aed"/>
+</linearGradient>
+<radialGradient id="v" cx="50%" cy="38%" r="78%">
+<stop offset="0.45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.88"/>
+</radialGradient>
+<linearGradient id="f" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0.52" stop-color="#04030c" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.92"/>
+</linearGradient>
+<filter id="n"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+</defs>
+<rect width="600" height="800" fill="#0b0a18"/>
+<rect width="600" height="800" fill="url(#g)"/>
+<g stroke="#22d3ee" stroke-opacity="0.30" stroke-width="1.8" fill="none" stroke-linecap="round"><path d="M280 420 L162 420 L162 475 L162 587 L251 587 L251 642"/><circle cx="251" cy="642" r="4" fill="#22d3ee" fill-opacity="0.55" stroke="none"/><path d="M440 220 L331 220 L331 333 L331 234 L331 131"/><circle cx="331" cy="131" r="4" fill="#22d3ee" fill-opacity="0.55" stroke="none"/><path d="M520 560 L580 560 L489 560 L401 560 L456 560 L505 560 L596 560"/><circle cx="596" cy="560" r="4" fill="#22d3ee" fill-opacity="0.55" stroke="none"/><path d="M420 340 L420 290 L420 399 L380 399 L380 511"/><circle cx="380" cy="511" r="4" fill="#22d3ee" fill-opacity="0.55" stroke="none"/><path d="M500 680 L452 680 L452 571 L387 571 L387 510"/><circle cx="387" cy="510" r="4" fill="#22d3ee" fill-opacity="0.55" stroke="none"/><path d="M560 740 L613 740 L569 740 L569 835 L622 835"/><circle cx="622" cy="835" r="4" fill="#22d3ee" fill-opacity="0.55" stroke="none"/><path d="M180 500 L180 386 L180 304 L180 209 L180 293 L112 293"/><circle cx="112" cy="293" r="4" fill="#22d3ee" fill-opacity="0.55" stroke="none"/><path d="M540 580 L653 580 L653 624 L598 624"/><circle cx="598" cy="624" r="4" fill="#22d3ee" fill-opacity="0.55" stroke="none"/><path d="M200 420 L148 420 L148 460 L255 460"/><circle cx="255" cy="460" r="4" fill="#22d3ee" fill-opacity="0.55" stroke="none"/><path d="M480 260 L520 260 L520 365 L597 365 L686 365"/><circle cx="686" cy="365" r="4" fill="#22d3ee" fill-opacity="0.55" stroke="none"/></g>
+<rect width="600" height="800" fill="url(#v)"/>
+<rect width="600" height="800" fill="url(#f)"/>
+<rect width="600" height="800" filter="url(#n)" opacity="0.055"/>
+<rect x="44" y="644" width="56" height="4" rx="2" fill="#22d3ee"/>
+<text x="44" y="722" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="56" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">HOGWARTS LEGACY</text>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800" role="img" aria-label="Xbox Game Pass PC — 3 Ay kapak görseli">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1" gradientTransform="rotate(83 0.5 0.5)">
+<stop offset="0" stop-color="#065f46"/><stop offset="1" stop-color="#0e7490"/>
+</linearGradient>
+<radialGradient id="v" cx="50%" cy="38%" r="78%">
+<stop offset="0.45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.88"/>
+</radialGradient>
+<linearGradient id="f" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0.52" stop-color="#04030c" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.92"/>
+</linearGradient>
+<filter id="n"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+</defs>
+<rect width="600" height="800" fill="#0b0a18"/>
+<rect width="600" height="800" fill="url(#g)"/>
+<g stroke="#34d399" stroke-opacity="0.30" stroke-width="1.8" fill="none" stroke-linecap="round"><path d="M220 680 L305 680 L305 736 L305 629 L305 739"/><circle cx="305" cy="739" r="4" fill="#34d399" fill-opacity="0.55" stroke="none"/><path d="M360 500 L295 500 L339 500 L287 500 L287 443 L221 443 L221 542"/><circle cx="221" cy="542" r="4" fill="#34d399" fill-opacity="0.55" stroke="none"/><path d="M360 460 L360 519 L276 519 L276 591 L202 591 L142 591"/><circle cx="142" cy="591" r="4" fill="#34d399" fill-opacity="0.55" stroke="none"/><path d="M160 320 L160 439 L160 366 L160 409 L160 320"/><circle cx="160" cy="320" r="4" fill="#34d399" fill-opacity="0.55" stroke="none"/><path d="M220 40 L220 122 L161 122 L252 122 L252 220"/><circle cx="252" cy="220" r="4" fill="#34d399" fill-opacity="0.55" stroke="none"/><path d="M500 620 L607 620 L536 620 L536 682 L536 771 L536 862 L536 958"/><circle cx="536" cy="958" r="4" fill="#34d399" fill-opacity="0.55" stroke="none"/><path d="M140 400 L86 400 L86 357 L127 357 L127 475 L127 356"/><circle cx="127" cy="356" r="4" fill="#34d399" fill-opacity="0.55" stroke="none"/><path d="M480 240 L480 344 L480 265 L387 265 L387 171"/><circle cx="387" cy="171" r="4" fill="#34d399" fill-opacity="0.55" stroke="none"/><path d="M480 540 L480 490 L480 608 L417 608 L417 661 L417 576"/><circle cx="417" cy="576" r="4" fill="#34d399" fill-opacity="0.55" stroke="none"/><path d="M200 600 L200 706 L259 706 L192 706 L192 807 L106 807"/><circle cx="106" cy="807" r="4" fill="#34d399" fill-opacity="0.55" stroke="none"/></g>
+<rect width="600" height="800" fill="url(#v)"/>
+<rect width="600" height="800" fill="url(#f)"/>
+<rect width="600" height="800" filter="url(#n)" opacity="0.055"/>
+<rect x="44" y="594" width="56" height="4" rx="2" fill="#34d399"/>
+<text x="44" y="666" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="50" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">XBOX GAME PASS</text><text x="44" y="722" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="50" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">PC — 3 AY</text>
+</svg>

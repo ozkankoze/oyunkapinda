@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800" role="img" aria-label="Uncharted: Legacy of Thieves kapak görseli">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1" gradientTransform="rotate(83 0.5 0.5)">
+<stop offset="0" stop-color="#0e7490"/><stop offset="1" stop-color="#7c3aed"/>
+</linearGradient>
+<radialGradient id="v" cx="50%" cy="38%" r="78%">
+<stop offset="0.45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.88"/>
+</radialGradient>
+<linearGradient id="f" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0.52" stop-color="#04030c" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.92"/>
+</linearGradient>
+<filter id="n"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+</defs>
+<rect width="600" height="800" fill="#0b0a18"/>
+<rect width="600" height="800" fill="url(#g)"/>
+<rect x="278" y="101" width="111" height="20" rx="9.8" fill="#22d3ee" fill-opacity="0.070" transform="rotate(22.8 333 111)"/><rect x="309" y="395" width="118" height="32" rx="16.0" fill="#ffffff" fill-opacity="0.064" transform="rotate(-28.1 368 411)"/><rect x="83" y="355" width="143" height="24" rx="12.1" fill="#ffffff" fill-opacity="0.111" transform="rotate(21.6 154 367)"/><rect x="545" y="43" width="224" height="26" rx="12.8" fill="#22d3ee" fill-opacity="0.168" transform="rotate(9.0 657 56)"/><rect x="389" y="591" width="169" height="12" rx="5.8" fill="#ffffff" fill-opacity="0.119" transform="rotate(-27.2 474 597)"/><rect x="379" y="715" width="217" height="13" rx="6.7" fill="#ffffff" fill-opacity="0.122" transform="rotate(-13.9 488 722)"/><rect x="115" y="680" width="206" height="28" rx="13.9" fill="#22d3ee" fill-opacity="0.132" transform="rotate(28.8 218 694)"/><rect x="378" y="219" width="179" height="11" rx="5.6" fill="#ffffff" fill-opacity="0.170" transform="rotate(-9.2 467 225)"/><rect x="313" y="179" width="201" height="21" rx="10.4" fill="#ffffff" fill-opacity="0.146" transform="rotate(15.9 414 190)"/>
+<rect width="600" height="800" fill="url(#v)"/>
+<rect width="600" height="800" fill="url(#f)"/>
+<rect width="600" height="800" filter="url(#n)" opacity="0.055"/>
+<rect x="44" y="562" width="56" height="4" rx="2" fill="#22d3ee"/>
+<text x="44" y="626" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="42" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">UNCHARTED:</text><text x="44" y="674" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="42" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">LEGACY OF</text><text x="44" y="722" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="42" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">THIEVES</text>
+</svg>

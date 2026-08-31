@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800" role="img" aria-label="Korku Kombo Paketi — 5 Oyun kapak görseli">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1" gradientTransform="rotate(48 0.5 0.5)">
+<stop offset="0" stop-color="#581c87"/><stop offset="1" stop-color="#0369a1"/>
+</linearGradient>
+<radialGradient id="v" cx="50%" cy="38%" r="78%">
+<stop offset="0.45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.88"/>
+</radialGradient>
+<linearGradient id="f" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0.52" stop-color="#04030c" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.92"/>
+</linearGradient>
+<filter id="n"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+</defs>
+<rect width="600" height="800" fill="#0b0a18"/>
+<rect width="600" height="800" fill="url(#g)"/>
+<rect x="403" y="672" width="152" height="20" rx="10.2" fill="#a78bfa" fill-opacity="0.120" transform="rotate(2.5 478 683)"/><rect x="119" y="457" width="92" height="12" rx="6.1" fill="#ffffff" fill-opacity="0.158" transform="rotate(16.7 165 463)"/><rect x="545" y="568" width="192" height="10" rx="4.9" fill="#ffffff" fill-opacity="0.110" transform="rotate(1.2 641 573)"/><rect x="409" y="286" width="51" height="19" rx="9.4" fill="#a78bfa" fill-opacity="0.123" transform="rotate(-19.9 434 295)"/><rect x="559" y="88" width="109" height="13" rx="6.5" fill="#ffffff" fill-opacity="0.093" transform="rotate(-23.5 614 95)"/><rect x="66" y="214" width="72" height="29" rx="14.5" fill="#ffffff" fill-opacity="0.087" transform="rotate(19.5 102 229)"/><rect x="414" y="132" width="47" height="25" rx="12.5" fill="#a78bfa" fill-opacity="0.116" transform="rotate(19.4 438 145)"/><rect x="263" y="481" width="105" height="27" rx="13.3" fill="#ffffff" fill-opacity="0.123" transform="rotate(-2.1 315 495)"/><rect x="31" y="649" width="211" height="12" rx="6.2" fill="#ffffff" fill-opacity="0.054" transform="rotate(16.9 137 655)"/>
+<rect width="600" height="800" fill="url(#v)"/>
+<rect width="600" height="800" fill="url(#f)"/>
+<rect width="600" height="800" filter="url(#n)" opacity="0.055"/>
+<rect x="44" y="594" width="56" height="4" rx="2" fill="#a78bfa"/>
+<text x="44" y="666" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="50" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">KORKU KOMBO</text><text x="44" y="722" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="50" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">PAKETI — 5 OYUN</text>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800" role="img" aria-label="EA Sports FC 26 kapak görseli">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1" gradientTransform="rotate(111 0.5 0.5)">
+<stop offset="0" stop-color="#065f46"/><stop offset="1" stop-color="#0e7490"/>
+</linearGradient>
+<radialGradient id="v" cx="50%" cy="38%" r="78%">
+<stop offset="0.45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.88"/>
+</radialGradient>
+<linearGradient id="f" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0.52" stop-color="#04030c" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.92"/>
+</linearGradient>
+<filter id="n"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+</defs>
+<rect width="600" height="800" fill="#0b0a18"/>
+<rect width="600" height="800" fill="url(#g)"/>
+<g stroke="#34d399" stroke-opacity="0.30" stroke-width="1.8" fill="none" stroke-linecap="round"><path d="M560 540 L519 540 L519 616 L519 557"/><circle cx="519" cy="557" r="4" fill="#34d399" fill-opacity="0.55" stroke="none"/><path d="M320 20 L320 -38 L250 -38 L250 -125 L250 -227 L250 -139"/><circle cx="250" cy="-139" r="4" fill="#34d399" fill-opacity="0.55" stroke="none"/><path d="M420 140 L468 140 L389 140 L315 140"/><circle cx="315" cy="140" r="4" fill="#34d399" fill-opacity="0.55" stroke="none"/><path d="M100 220 L100 168 L100 287 L100 191 L100 293 L100 184"/><circle cx="100" cy="184" r="4" fill="#34d399" fill-opacity="0.55" stroke="none"/><path d="M260 440 L260 483 L175 483 L175 547 L175 591"/><circle cx="175" cy="591" r="4" fill="#34d399" fill-opacity="0.55" stroke="none"/><path d="M360 260 L360 160 L472 160 L552 160"/><circle cx="552" cy="160" r="4" fill="#34d399" fill-opacity="0.55" stroke="none"/><path d="M100 60 L1 60 L1 -13 L1 -56 L1 63 L65 63 L65 -27"/><circle cx="65" cy="-27" r="4" fill="#34d399" fill-opacity="0.55" stroke="none"/><path d="M420 200 L420 156 L420 272 L420 364"/><circle cx="420" cy="364" r="4" fill="#34d399" fill-opacity="0.55" stroke="none"/><path d="M20 340 L128 340 L245 340 L338 340 L390 340 L390 400"/><circle cx="390" cy="400" r="4" fill="#34d399" fill-opacity="0.55" stroke="none"/><path d="M80 420 L80 474 L80 561 L170 561 L256 561 L256 488 L256 532"/><circle cx="256" cy="532" r="4" fill="#34d399" fill-opacity="0.55" stroke="none"/></g>
+<rect width="600" height="800" fill="url(#v)"/>
+<rect width="600" height="800" fill="url(#f)"/>
+<rect width="600" height="800" filter="url(#n)" opacity="0.055"/>
+<rect x="44" y="644" width="56" height="4" rx="2" fill="#34d399"/>
+<text x="44" y="722" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="56" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">EA SPORTS FC 26</text>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800" role="img" aria-label="Cyberpunk 2077 Ultimate kapak görseli">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1" gradientTransform="rotate(66 0.5 0.5)">
+<stop offset="0" stop-color="#581c87"/><stop offset="1" stop-color="#0369a1"/>
+</linearGradient>
+<radialGradient id="v" cx="50%" cy="38%" r="78%">
+<stop offset="0.45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.88"/>
+</radialGradient>
+<linearGradient id="f" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0.52" stop-color="#04030c" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.92"/>
+</linearGradient>
+<filter id="n"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+</defs>
+<rect width="600" height="800" fill="#0b0a18"/>
+<rect width="600" height="800" fill="url(#g)"/>
+<g stroke="#a78bfa" stroke-opacity="0.30" stroke-width="1.8" fill="none" stroke-linecap="round"><path d="M580 340 L580 271 L505 271 L425 271"/><circle cx="425" cy="271" r="4" fill="#a78bfa" fill-opacity="0.55" stroke="none"/><path d="M420 320 L420 362 L420 291 L420 248 L311 248 L311 144"/><circle cx="311" cy="144" r="4" fill="#a78bfa" fill-opacity="0.55" stroke="none"/><path d="M280 40 L369 40 L369 117 L369 164 L329 164 L329 83"/><circle cx="329" cy="83" r="4" fill="#a78bfa" fill-opacity="0.55" stroke="none"/><path d="M500 340 L434 340 L434 386 L360 386 L360 336 L457 336 L457 435"/><circle cx="457" cy="435" r="4" fill="#a78bfa" fill-opacity="0.55" stroke="none"/><path d="M420 400 L420 492 L420 429 L420 316"/><circle cx="420" cy="316" r="4" fill="#a78bfa" fill-opacity="0.55" stroke="none"/><path d="M340 500 L340 580 L425 580 L425 671 L378 671"/><circle cx="378" cy="671" r="4" fill="#a78bfa" fill-opacity="0.55" stroke="none"/><path d="M600 600 L654 600 L568 600 L503 600 L580 600 L580 693"/><circle cx="580" cy="693" r="4" fill="#a78bfa" fill-opacity="0.55" stroke="none"/><path d="M540 480 L617 480 L520 480 L468 480 L360 480"/><circle cx="360" cy="480" r="4" fill="#a78bfa" fill-opacity="0.55" stroke="none"/><path d="M20 360 L20 315 L135 315 L217 315 L327 315"/><circle cx="327" cy="315" r="4" fill="#a78bfa" fill-opacity="0.55" stroke="none"/><path d="M460 400 L460 507 L460 623 L460 547 L460 463 L460 350 L565 350"/><circle cx="565" cy="350" r="4" fill="#a78bfa" fill-opacity="0.55" stroke="none"/></g>
+<rect width="600" height="800" fill="url(#v)"/>
+<rect width="600" height="800" fill="url(#f)"/>
+<rect width="600" height="800" filter="url(#n)" opacity="0.055"/>
+<rect x="44" y="594" width="56" height="4" rx="2" fill="#a78bfa"/>
+<text x="44" y="666" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="50" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">CYBERPUNK 2077</text><text x="44" y="722" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="50" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">ULTIMATE</text>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800" role="img" aria-label="Resident Evil Village kapak görseli">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1" gradientTransform="rotate(30 0.5 0.5)">
+<stop offset="0" stop-color="#7c2d12"/><stop offset="1" stop-color="#b45309"/>
+</linearGradient>
+<radialGradient id="v" cx="50%" cy="38%" r="78%">
+<stop offset="0.45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.88"/>
+</radialGradient>
+<linearGradient id="f" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0.52" stop-color="#04030c" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.92"/>
+</linearGradient>
+<filter id="n"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+</defs>
+<rect width="600" height="800" fill="#0b0a18"/>
+<rect width="600" height="800" fill="url(#g)"/>
+<g stroke="#fbbf24" stroke-opacity="0.30" stroke-width="1.8" fill="none" stroke-linecap="round"><path d="M100 160 L35 160 L35 100 L35 196 L35 294 L35 190 L35 251"/><circle cx="35" cy="251" r="4" fill="#fbbf24" fill-opacity="0.55" stroke="none"/><path d="M140 440 L140 501 L70 501 L129 501"/><circle cx="129" cy="501" r="4" fill="#fbbf24" fill-opacity="0.55" stroke="none"/><path d="M460 740 L460 647 L460 717 L460 823"/><circle cx="460" cy="823" r="4" fill="#fbbf24" fill-opacity="0.55" stroke="none"/><path d="M280 400 L232 400 L311 400 L377 400 L377 504"/><circle cx="377" cy="504" r="4" fill="#fbbf24" fill-opacity="0.55" stroke="none"/><path d="M540 260 L590 260 L687 260 L687 345 L687 387 L731 387"/><circle cx="731" cy="387" r="4" fill="#fbbf24" fill-opacity="0.55" stroke="none"/><path d="M120 140 L120 223 L66 223 L106 223 L106 295 L106 211"/><circle cx="106" cy="211" r="4" fill="#fbbf24" fill-opacity="0.55" stroke="none"/><path d="M360 80 L277 80 L277 -34 L277 -84 L277 -129"/><circle cx="277" cy="-129" r="4" fill="#fbbf24" fill-opacity="0.55" stroke="none"/><path d="M420 300 L420 370 L340 370 L340 471"/><circle cx="340" cy="471" r="4" fill="#fbbf24" fill-opacity="0.55" stroke="none"/><path d="M20 460 L76 460 L154 460 L154 380 L227 380 L182 380 L182 433"/><circle cx="182" cy="433" r="4" fill="#fbbf24" fill-opacity="0.55" stroke="none"/><path d="M300 0 L300 96 L300 136 L300 77 L300 131 L186 131"/><circle cx="186" cy="131" r="4" fill="#fbbf24" fill-opacity="0.55" stroke="none"/></g>
+<rect width="600" height="800" fill="url(#v)"/>
+<rect width="600" height="800" fill="url(#f)"/>
+<rect width="600" height="800" filter="url(#n)" opacity="0.055"/>
+<rect x="44" y="594" width="56" height="4" rx="2" fill="#fbbf24"/>
+<text x="44" y="666" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="50" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">RESIDENT EVIL</text><text x="44" y="722" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="50" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">VILLAGE</text>
+</svg>

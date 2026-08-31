@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800" role="img" aria-label="NBA 2K25 kapak görseli">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1" gradientTransform="rotate(62 0.5 0.5)">
+<stop offset="0" stop-color="#831843"/><stop offset="1" stop-color="#4c1d95"/>
+</linearGradient>
+<radialGradient id="v" cx="50%" cy="38%" r="78%">
+<stop offset="0.45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.88"/>
+</radialGradient>
+<linearGradient id="f" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0.52" stop-color="#04030c" stop-opacity="0"/><stop offset="1" stop-color="#04030c" stop-opacity="0.92"/>
+</linearGradient>
+<filter id="n"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+</defs>
+<rect width="600" height="800" fill="#0b0a18"/>
+<rect width="600" height="800" fill="url(#g)"/>
+<g stroke="#f0abfc" stroke-opacity="0.30" stroke-width="1.8" fill="none" stroke-linecap="round"><path d="M100 0 L100 -76 L189 -76 L189 -180 L132 -180"/><circle cx="132" cy="-180" r="4" fill="#f0abfc" fill-opacity="0.55" stroke="none"/><path d="M580 220 L688 220 L688 120 L589 120 L629 120"/><circle cx="629" cy="120" r="4" fill="#f0abfc" fill-opacity="0.55" stroke="none"/><path d="M580 340 L685 340 L762 340 L762 388 L831 388 L884 388 L884 454"/><circle cx="884" cy="454" r="4" fill="#f0abfc" fill-opacity="0.55" stroke="none"/><path d="M380 100 L459 100 L529 100 L529 214 L529 332 L620 332"/><circle cx="620" cy="332" r="4" fill="#f0abfc" fill-opacity="0.55" stroke="none"/><path d="M420 280 L510 280 L426 280 L358 280 L294 280 L294 234"/><circle cx="294" cy="234" r="4" fill="#f0abfc" fill-opacity="0.55" stroke="none"/><path d="M140 60 L248 60 L148 60 L213 60 L213 123 L264 123 L155 123"/><circle cx="155" cy="123" r="4" fill="#f0abfc" fill-opacity="0.55" stroke="none"/><path d="M560 240 L560 153 L659 153 L764 153 L764 110 L764 214 L764 273"/><circle cx="764" cy="273" r="4" fill="#f0abfc" fill-opacity="0.55" stroke="none"/><path d="M520 200 L520 135 L520 43 L520 109 L633 109 L633 182 L569 182"/><circle cx="569" cy="182" r="4" fill="#f0abfc" fill-opacity="0.55" stroke="none"/><path d="M540 440 L540 543 L646 543 L646 636"/><circle cx="646" cy="636" r="4" fill="#f0abfc" fill-opacity="0.55" stroke="none"/><path d="M320 400 L219 400 L219 286 L303 286 L255 286 L154 286 L154 236"/><circle cx="154" cy="236" r="4" fill="#f0abfc" fill-opacity="0.55" stroke="none"/></g>
+<rect width="600" height="800" fill="url(#v)"/>
+<rect width="600" height="800" fill="url(#f)"/>
+<rect width="600" height="800" filter="url(#n)" opacity="0.055"/>
+<rect x="44" y="644" width="56" height="4" rx="2" fill="#f0abfc"/>
+<text x="44" y="722" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="56" font-weight="800" letter-spacing="-1.2" fill="#ffffff" fill-opacity="0.96">NBA 2K25</text>
+</svg>

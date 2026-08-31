@@ -1,69 +1,109 @@
-import Image from "next/image";
+import { CategoryChips } from "@/components/layout/CategoryChips";
+import { HeroSlider } from "@/components/home/HeroSlider";
+import { CampaignBanners } from "@/components/home/CampaignBanner";
+import { TrustStrip } from "@/components/home/TrustStrip";
+import { DealSection } from "@/components/home/DealSection";
+import { PlatformSection } from "@/components/home/PlatformSection";
+import { ProductGrid, SectionHeader } from "@/components/product/ProductSection";
+import { bestSellers, byCategory, digitalProducts, newReleases } from "@/data/products";
+import { getDeals } from "@/data/campaigns";
+import { BRAND } from "@/lib/brand";
 
-export default function Home() {
+export default function HomePage() {
+  const deals = getDeals();
+  const featured = bestSellers();
+  const fresh = newReleases();
+  const digital = digitalProducts();
+  const combos = byCategory("combo-paketler");
+
+  /* Arama motorları için yapısal veri */
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    name: BRAND.name,
+    url: `https://${BRAND.domain}`,
+    description: BRAND.description,
+    potentialAction: {
+      "@type": "SearchAction",
+      target: `https://${BRAND.domain}/arama?q={search_term_string}`,
+      "query-input": "required name=search_term_string",
+    },
+  };
+
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert h-5 w-[100px]"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the{" "}
-            <code className="rounded bg-black/[.06] px-1.5 py-0.5 font-mono text-[0.9em] dark:bg-white/[.08]">
-              page.tsx
-            </code>{" "}
-            file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
+    <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+      />
+
+      {/* Sayfanın tek ana başlığı. Hero bir kaydırıcı olduğu ve başlığı
+          her slaytta değiştiği için ana başlık olarak kullanılamıyor;
+          bu yüzden görsel hiyerarşiyi bozmayan sr-only bir h1 kullanıldı.
+          Metin uydurulmadı — BRAND üzerinden geliyor. */}
+      <h1 className="sr-only">
+        {BRAND.name} — {BRAND.tagline}
+      </h1>
+
+      <CategoryChips />
+
+      <div className="mx-auto max-w-[1600px] px-4">
+        {/* Hero + kampanya bannerları */}
+        <section className="grid gap-4 lg:grid-cols-[1fr_360px]">
+          <HeroSlider />
+          <CampaignBanners />
+        </section>
+
+        <div className="mt-6">
+          <TrustStrip />
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert h-[14px] w-4"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={14}
+
+        <div className="mt-12 flex flex-col gap-12 sm:mt-14 sm:gap-14">
+          <section aria-labelledby="cok-satanlar">
+            <SectionHeader
+              id="cok-satanlar"
+              eyebrow="Bu hafta en çok tercih edilenler"
+              title="Çok Satanlar"
+              href="/kategori/pc-oyunlari"
             />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+            <ProductGrid products={featured} priorityCount={5} />
+          </section>
+
+          <DealSection deals={deals} />
+
+          <section aria-labelledby="yeni-cikanlar">
+            <SectionHeader
+              id="yeni-cikanlar"
+              eyebrow="Yeni ve yakında"
+              title="Yeni Çıkanlar"
+              href="/kategori/playstation"
+            />
+            <ProductGrid products={fresh} />
+          </section>
+
+          <PlatformSection />
+
+          <section aria-labelledby="kombo">
+            <SectionHeader
+              id="kombo"
+              eyebrow="Daha fazlası, daha uygun fiyata"
+              title="Kombo Paketler"
+              href="/kategori/combo-paketler"
+            />
+            <ProductGrid products={combos} />
+          </section>
+
+          <section aria-labelledby="dijital">
+            <SectionHeader
+              id="dijital"
+              eyebrow="Oyun dışı"
+              title="Dijital Ürünler"
+              href="/kategori/dijital-yazilim"
+            />
+            <ProductGrid products={digital} />
+          </section>
         </div>
-      </main>
-    </div>
+      </div>
+    </>
   );
 }
