@@ -97,6 +97,30 @@ export function resolveStore(kind: StoreKind): StoreConfig | null {
 
 export const isBlobConfigured = (kind: StoreKind) => resolveStore(kind) !== null;
 
+/**
+ * Kurulum teşhisi — YALNIZCA DEĞİŞKEN ADLARI.
+ *
+ * Store bağlandığında Vercel'in hangi adları yazdığı önek ayarına göre
+ * değişiyor. Bu fonksiyon, sunucunun ortamda GÖRDÜĞÜ depolama ile
+ * ilgili değişken adlarını listeler ki "neden bulamıyor" sorusu
+ * tahminle değil bakarak çözülsün.
+ *
+ * Hiçbir DEĞER döndürülmez; yalnızca adlar. Çıktısı sadece kimliği
+ * doğrulanmış yöneticiye gösterilir.
+ */
+export function storageDiagnostics() {
+  return {
+    katalog: resolveStore("katalog")?.resolvedFrom ?? null,
+    gorsel: resolveStore("gorsel")?.resolvedFrom ?? null,
+    /** Ortamda görünen depolamayla ilgili değişken ADLARI */
+    gorulenAdlar: Object.keys(process.env)
+      .filter((k) => /BLOB|VERCEL_OIDC/i.test(k))
+      .sort(),
+    /** lib/blob.ts'in aradığı adlar */
+    aranan: CANDIDATES,
+  };
+}
+
 /** SDK çağrılarına eklenecek kimlik seçenekleri */
 function auth(config: StoreConfig) {
   // `token` ve `storeId` birbirini dışlar: OIDC varsa storeId, yoksa token.

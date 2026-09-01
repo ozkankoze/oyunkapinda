@@ -4,6 +4,7 @@ import type { Metadata } from "next";
 import { hasAdminPassword, isAuthenticated } from "@/lib/admin-auth";
 import { CATEGORIES } from "@/data/categories";
 import { activeDriver, readCatalog } from "@/lib/catalog-store";
+import { isBlobConfigured, storageDiagnostics } from "@/lib/blob";
 import { AdminPanel } from "@/components/admin/AdminPanel";
 import { AdminLogin } from "@/components/admin/AdminLogin";
 
@@ -39,6 +40,12 @@ export default async function AdminPage() {
       initialEtag={etag}
       categories={categories}
       driver={activeDriver()}
+      storage={{
+        gorselHazir: isBlobConfigured("gorsel"),
+        uretim: process.env.NODE_ENV === "production",
+        // Yalnızca değişken ADLARI — hiçbir değer taşınmıyor.
+        tani: storageDiagnostics(),
+      }}
     />
   );
 }

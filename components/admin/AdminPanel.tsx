@@ -59,6 +59,15 @@ const BADGE_LABELS: Record<string, string> = {
 
 type Category = { id: string; label: string };
 
+const DRIVER_LABELS: Record<string, { label: string; hint: string }> = {
+  blob: { label: "Kalıcı depo", hint: "Değişiklikler Vercel Blob'a yazılır" },
+  yerel: { label: "Yerel depo", hint: "Yerel geliştirme deposu (.data/products.json)" },
+  "salt-okunur": {
+    label: "Depo yapılandırılmamış",
+    hint: "Blob store bağlı değil — kaydetme ve görsel yükleme çalışmaz",
+  },
+};
+
 function nextId(items: ProductInput[]) {
   const max = items.reduce((acc, p) => {
     const n = Number(p.id.replace(/\D/g, ""));
@@ -82,11 +91,22 @@ export function AdminPanel({
   initialEtag,
   categories,
   driver,
+  storage,
 }: {
   initialProducts: ProductInput[];
   initialEtag: string;
   categories: Category[];
   driver: "blob" | "yerel" | "salt-okunur";
+  storage: {
+    gorselHazir: boolean;
+    uretim: boolean;
+    tani: {
+      katalog: string[] | null;
+      gorsel: string[] | null;
+      gorulenAdlar: string[];
+      aranan: Record<string, { storeId: string[]; token: string[] }>;
+    };
+  };
 }) {
   const router = useRouter();
   const [items, setItems] = useState<ProductInput[]>(initialProducts);
@@ -255,18 +275,16 @@ export function AdminPanel({
             <span aria-hidden="true">·</span>
             <span
               className="inline-flex items-center gap-1.5 rounded-md border border-line bg-surface-2 px-2 py-0.5 text-[11px]"
-              title={
-                driver === "blob"
-                  ? "Değişiklikler Vercel Blob'a yazılır"
-                  : "Yerel geliştirme deposu (.data/products.json)"
-              }
+              title={DRIVER_LABELS[driver].hint}
             >
               {driver === "blob" ? (
                 <Cloud className="h-3 w-3" aria-hidden="true" />
-              ) : (
+              ) : driver === "yerel" ? (
                 <HardDrive className="h-3 w-3" aria-hidden="true" />
+              ) : (
+                <AlertTriangle className="h-3 w-3 text-danger" aria-hidden="true" />
               )}
-              {driver === "blob" ? "Kalıcı depo" : "Yerel depo"}
+              {DRIVER_LABELS[driver].label}
             </span>
           </p>
         </div>
@@ -325,6 +343,81 @@ export function AdminPanel({
           </button>
         </div>
       </div>
+
+      {/* Depo kurulumu eksikse: hata mesajını beklemeden, ne eksik
+          olduğunu ve sunucunun ortamda GÖRDÜĞÜ değişken adlarını göster.
+          Hiçbir değer gösterilmiyor, yalnızca adlar. */}
+      {driver !== "blob" || !storage.gorselHazir ? (
+        <div
+          className={cn(
+            "mb-5 rounded-2xl border p-4",
+            storage.uretim ? "border-danger/40 bg-danger-soft" : "border-line bg-surface",
+          )}
+        >
+          <p
+            className={cn(
+              "flex items-center gap-2 text-[13px] font-semibold",
+              storage.uretim ? "text-danger" : "text-fg",
+            )}
+          >
+            <AlertTriangle className="h-4 w-4" aria-hidden="true" />
+            {storage.uretim ? "Depo yapılandırılmamış" : "Blob bağlı değil (yerel geliştirme)"}
+          </p>
+
+          <ul className="mt-2 space-y-1 text-[12.5px] text-fg-secondary">
+            <li>
+              Katalog deposu:{" "}
+              {storage.tani.katalog ? (
+                <span className="text-success">bağlı ({storage.tani.katalog.join(", ")})</span>
+              ) : (
+                <span className={storage.uretim ? "text-danger" : "text-muted"}>bulunamadı</span>
+              )}
+            </li>
+            <li>
+              Görsel deposu:{" "}
+              {storage.tani.gorsel ? (
+                <span className="text-success">bağlı ({storage.tani.gorsel.join(", ")})</span>
+              ) : (
+                <span className={storage.uretim ? "text-danger" : "text-muted"}>bulunamadı</span>
+              )}
+            </li>
+          </ul>
+
+          <details className="mt-3">
+            <summary className="cursor-pointer text-[12px] text-muted hover:text-fg-secondary">
+              Sunucunun gördüğü değişken adları ({storage.tani.gorulenAdlar.length})
+            </summary>
+            <div className="mt-2 space-y-2 text-[11.5px] leading-relaxed">
+              <p className="text-muted-dark">
+                Yalnızca ADLAR gösteriliyor, hiçbir değer okunmuyor.
+              </p>
+              <code className="block break-words rounded-lg bg-surface-2 p-2.5 text-fg-secondary">
+                {storage.tani.gorulenAdlar.length > 0
+                  ? storage.tani.gorulenAdlar.join("  ·  ")
+                  : "(depolamayla ilgili hiçbir değişken yok)"}
+              </code>
+              <p className="text-muted-dark">Aranan adlar:</p>
+              <code className="block break-words rounded-lg bg-surface-2 p-2.5 text-muted">
+                katalog → {storage.tani.aranan.katalog?.storeId.join(", ")}
+                <br />
+                görsel → {storage.tani.aranan.gorsel?.storeId.join(", ")}
+              </code>
+              <p className="text-muted">
+                Vercel&apos;in yazdığı ad bu listede yoksa adı bana söyleyin; aranan listeye
+                eklenmesi tek satırlık bir değişiklik (lib/blob.ts).
+              </p>
+            </div>
+          </details>
+
+          {storage.uretim ? (
+            <p className="mt-3 text-[12.5px] text-danger/90">
+              Bu durumda kaydetme ve görsel yükleme çalışmaz. Vercel → Storage → Blob
+              store&apos;larını oluşturup projeye bağlayın (katalog: Private, görsel: Public),
+              sonra yeniden dağıtın.
+            </p>
+          ) : null}
+        </div>
+      ) : null}
 
       {sessionLost ? (
         <div className="mb-5 rounded-2xl border border-accent/40 bg-accent/10 p-4">
