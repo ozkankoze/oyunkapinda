@@ -23,32 +23,41 @@ import { get, put, del, BlobPreconditionFailedError } from "@vercel/blob";
 
 export type StoreKind = "katalog" | "gorsel";
 
-/** Store başına aranacak ortam değişkeni adları, öncelik sırasıyla. */
+/**
+ * Ortam değişkeni adları önekten TÜRETİLİR.
+ *
+ * Vercel bir Blob store'u projeye bağlarken verilen öneki varsayılan
+ * `BLOB_` önekinin YERİNE koyuyor. Yani `GORSEL_` öneki
+ * `GORSEL_BLOB_STORE_ID` değil `GORSEL_STORE_ID` üretiyor. Öneksiz
+ * bağlanan store ise `BLOB_STORE_ID` olarak kalıyor.
+ *
+ * Bu yüzden her önek için iki biçim de deneniyor:
+ *   <ÖNEK>STORE_ID        (Vercel'in gerçekte ürettiği)
+ *   <ÖNEK>BLOB_STORE_ID   (öneki BLOB_'un önüne ekleyen kurulumlar)
+ *
+ * DİKKAT: `gorsel` listesinde öneksiz `BLOB_*` YOK. Öneksiz değişkenler
+ * katalog store'una ait; görsel store'u oraya düşerse kapaklar private
+ * katalog deposuna yazılır ve silme işlemi katalog nesnelerine
+ * dokunabilirdi. Görsel store'u ancak kendi önekiyle çözülür.
+ */
+const PREFIXES: Record<StoreKind, string[]> = {
+  katalog: ["KATALOG_", "CATALOG_", "BLOB_"],
+  gorsel: ["GORSEL_", "IMAGES_", "IMAGE_"],
+};
+
+function candidates(kind: StoreKind) {
+  const storeId: string[] = [];
+  const token: string[] = [];
+  for (const prefix of PREFIXES[kind]) {
+    storeId.push(`${prefix}STORE_ID`, `${prefix}BLOB_STORE_ID`);
+    token.push(`${prefix}READ_WRITE_TOKEN`, `${prefix}BLOB_READ_WRITE_TOKEN`);
+  }
+  return { storeId, token };
+}
+
 const CANDIDATES: Record<StoreKind, { storeId: string[]; token: string[] }> = {
-  katalog: {
-    storeId: [
-      "KATALOG_BLOB_STORE_ID",
-      "CATALOG_BLOB_STORE_ID",
-      "BLOB_STORE_ID",
-    ],
-    token: [
-      "KATALOG_BLOB_READ_WRITE_TOKEN",
-      "CATALOG_BLOB_READ_WRITE_TOKEN",
-      "BLOB_READ_WRITE_TOKEN",
-    ],
-  },
-  gorsel: {
-    storeId: [
-      "GORSEL_BLOB_STORE_ID",
-      "IMAGES_BLOB_STORE_ID",
-      "BLOB_STORE_ID",
-    ],
-    token: [
-      "GORSEL_BLOB_READ_WRITE_TOKEN",
-      "IMAGES_BLOB_READ_WRITE_TOKEN",
-      "BLOB_READ_WRITE_TOKEN",
-    ],
-  },
+  katalog: candidates("katalog"),
+  gorsel: candidates("gorsel"),
 };
 
 function firstSet(names: string[]) {
@@ -81,18 +90,38 @@ export function resolveStore(kind: StoreKind): StoreConfig | null {
 
   const storeId = firstSet(CANDIDATES[kind].storeId);
   const hasOidc = Boolean(process.env.VERCEL_OIDC_TOKEN);
+  let config: StoreConfig | null = null;
+
   if (storeId && hasOidc) {
     resolvedFrom.push(storeId.name, "VERCEL_OIDC_TOKEN");
-    return { kind, access, storeId: storeId.value, resolvedFrom };
+    config = { kind, access, storeId: storeId.value, resolvedFrom };
+  } else {
+    const token = firstSet(CANDIDATES[kind].token);
+    if (token) {
+      resolvedFrom.push(token.name);
+      config = { kind, access, token: token.value, resolvedFrom };
+    }
   }
 
-  const token = firstSet(CANDIDATES[kind].token);
-  if (token) {
-    resolvedFrom.push(token.name);
-    return { kind, access, token: token.value, resolvedFrom };
+  if (!config) return null;
+
+  /*
+   * Emniyet: görsel store'u kataloğunkiyle AYNI store'a çözülmemeli.
+   * Kapaklar public store'a, katalog JSON'u private store'a ait; ikisi
+   * aynı olsaydı kapaklar private depoya yazılır ve silme işlemi
+   * katalog nesnesine dokunabilirdi. Böyle bir yapılandırmayı
+   * "yapılandırılmamış" saymak sessizce yanlış yere yazmaktan iyidir.
+   */
+  if (kind === "gorsel") {
+    const katalog = resolveStore("katalog");
+    const ayni =
+      katalog &&
+      ((config.storeId && config.storeId === katalog.storeId) ||
+        (config.token && config.token === katalog.token));
+    if (ayni) return null;
   }
 
-  return null;
+  return config;
 }
 
 export const isBlobConfigured = (kind: StoreKind) => resolveStore(kind) !== null;

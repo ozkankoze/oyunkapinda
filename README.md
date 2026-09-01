@@ -122,6 +122,15 @@ kullanılmıyor, çünkü tek bir bypass tüm korumayı düşürürdü.
 | Yedekler | Aynı store → `katalog/yedek/<zaman>.json` (her kayıtta) |
 | Kapak görselleri | **Public** Vercel Blob → `urun/<slug>-<rastgele>.<uzantı>` |
 
+**Ortam değişkeni adları.** Vercel, store'u projeye bağlarken verdiğiniz
+öneki varsayılan `BLOB_` önekinin *yerine* koyar: `GORSEL_` öneki
+`GORSEL_STORE_ID` üretir, öneksiz bağlanan store ise `BLOB_STORE_ID`
+olarak kalır. `lib/blob.ts` her iki biçimi de tanır. **Görsel store'u
+mutlaka önekli bağlanmalı** — öneksiz `BLOB_*` değişkenleri katalog
+store'una ait sayılır; ikisi aynı store'a çözülürse görsel deposu
+"yapılandırılmamış" kabul edilir (kapakların private katalog deposuna
+yazılmasını önlemek için).
+
 > **`data/products.json` artık gerçeğin kaynağı değil, yalnızca
 > TOHUM.** Blob boşken ilk okumada oraya yazılır. Canlıda panelden
 > yaptığınız değişiklikler **Git'e yansımaz**; sürüm geçmişi Blob'daki
