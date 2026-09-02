@@ -4,6 +4,7 @@ import {
   PreconditionFailed,
   isBlobConfigured,
   readText,
+  readVersioned,
   resolveStore,
   writeText,
 } from "@/lib/blob";
@@ -145,7 +146,9 @@ export async function readCatalog(): Promise<CatalogSnapshot> {
   if (driver === "yerel") return localRead();
 
   const config = resolveStore("katalog")!;
-  const existing = await readText(config, CATALOG_PATH);
+  // `readVersioned` — damga META API'sinden gelir. İçerik başlığındaki
+  // ETag koşullu yazmada eşleşmiyor (bkz. lib/blob.ts, readVersion).
+  const existing = await readVersioned(config, CATALOG_PATH);
   if (existing) {
     return { products: parse(existing.text, CATALOG_PATH), etag: existing.etag, driver };
   }
@@ -156,7 +159,7 @@ export async function readCatalog(): Promise<CatalogSnapshot> {
     const created = await writeText(config, CATALOG_PATH, text, { ifMatch: null });
     return { products: parse(text, "tohum"), etag: created.etag, driver };
   } catch {
-    const afterRace = await readText(config, CATALOG_PATH);
+    const afterRace = await readVersioned(config, CATALOG_PATH);
     if (!afterRace) throw new StorageUnavailable("Katalog tohumlanamadı");
     return { products: parse(afterRace.text, CATALOG_PATH), etag: afterRace.etag, driver };
   }
@@ -195,7 +198,7 @@ export async function writeCatalog(
   if (previous) {
     try {
       const stamp = new Date().toISOString().replace(/[:.]/g, "-");
-      await writeText(config, `${BACKUP_PREFIX}/${stamp}.json`, previous.text, {
+      await writeText(config, `${BACKUP_PREFIX}/${stamp}.json`, previous, {
         ifMatch: null,
       });
     } catch {

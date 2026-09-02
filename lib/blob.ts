@@ -19,7 +19,14 @@
  * değişmez.
  */
 
-import { get, put, del, BlobPreconditionFailedError } from "@vercel/blob";
+import {
+  get,
+  head,
+  put,
+  del,
+  BlobNotFoundError,
+  BlobPreconditionFailedError,
+} from "@vercel/blob";
 
 export type StoreKind = "katalog" | "gorsel";
 
@@ -208,28 +215,84 @@ function auth(config: StoreConfig) {
 
 export interface StoredObject {
   text: string;
+  /** Koşullu yazmaya verilebilir sürüm damgası — META API kaynaklı */
   etag: string;
 }
 
 /**
- * Metin içerikli bir nesneyi okur.
+ * Bir nesnenin SÜRÜM DAMGASI.
  *
- * `useCache: false` — panelin ve kaydetme akışının HER ZAMAN en güncel
- * sürümü görmesi için. CDN'in 60 saniyeye kadar süren yayılma
- * gecikmesi burada kabul edilebilir değil: bayat okuma, bayat ETag ve
- * gereksiz 409 demek olurdu.
+ * ÖNEMLİ — buradaki kaynak seçimi bir hata düzeltmesidir:
+ *
+ * SDK'da ETag iki ayrı yerden geliyor ve İKİSİ AYNI DEĞER DEĞİL.
+ *   - `head()` / `put()` / `list()` / `copy()` → Blob API'sinin JSON
+ *     gövdesindeki `etag`. `x-if-match` başlığı bununla karşılaştırılır.
+ *     SDK tip tanımlarında hepsinin başında şu not var:
+ *     "Can be used with `ifMatch` for conditional writes."
+ *   - `get()` → içeriği SUNAN uç noktanın HTTP `etag` YANIT BAŞLIĞI
+ *     (`response.headers.get("etag")`). Tip tanımında o not YOK.
+ *     Bu değer tırnaklı/zayıf (`W/`) biçimde olabiliyor ve sıkıştırılmış
+ *     yanıtlarda dönüştürülüyor.
+ *
+ * Katalog ~500 KB'lık bir JSON; sıkıştırılarak sunuluyor. `get()`'in
+ * başlıktan okuduğu damga koşullu yazmaya verildiğinde Blob API'si onu
+ * ASLA eşleştiremiyordu: tek sekmede, hiçbir değişiklik olmadan yapılan
+ * her kayıt 409 dönüyordu. Yerel sürücüde damgayı iki tarafta da biz
+ * hesapladığımız için sorun orada hiç görünmüyordu.
+ *
+ * Bu yüzden damga artık YALNIZCA `head()`'den alınır.
+ */
+export async function readVersion(
+  config: StoreConfig,
+  pathname: string,
+): Promise<string | null> {
+  try {
+    const meta = await head(pathname, auth(config));
+    return meta.etag;
+  } catch (error) {
+    if (error instanceof BlobNotFoundError) return null;
+    throw error;
+  }
+}
+
+/**
+ * Metin içerikli bir nesnenin İÇERİĞİ.
+ *
+ * `useCache: false` — okumanın HER ZAMAN en güncel sürümü görmesi için.
+ * CDN'in 60 saniyeye kadar süren yayılma gecikmesi burada kabul
+ * edilebilir değil.
  */
 export async function readText(
   config: StoreConfig,
   pathname: string,
-): Promise<StoredObject | null> {
+): Promise<string | null> {
   const result = await get(pathname, {
     access: config.access,
     useCache: false,
     ...auth(config),
   });
   if (!result || result.statusCode !== 200) return null;
-  return { text: await new Response(result.stream).text(), etag: result.blob.etag };
+  return new Response(result.stream).text();
+}
+
+/**
+ * İçerik + koşullu yazmada kullanılabilir sürüm damgası.
+ *
+ * SIRA ÖNEMLİ: önce damga, sonra içerik. Arada başka bir yazma
+ * girerse elimizde ESKİ damga + YENİ içerik kalır ve sonraki koşullu
+ * yazma başarısız olur — yani güvenli yöne, "çakışma" tarafına düşeriz.
+ * Ters sırada (önce içerik, sonra damga) eski içerik yeni damgayla
+ * eşleşir ve araya giren yazma SESSİZCE ezilirdi.
+ */
+export async function readVersioned(
+  config: StoreConfig,
+  pathname: string,
+): Promise<StoredObject | null> {
+  const etag = await readVersion(config, pathname);
+  if (etag === null) return null;
+  const text = await readText(config, pathname);
+  if (text === null) return null;
+  return { text, etag };
 }
 
 export class PreconditionFailed extends Error {

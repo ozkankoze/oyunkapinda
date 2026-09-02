@@ -137,7 +137,12 @@ export function AdminPanel({
   const router = useRouter();
   const [items, setItems] = useState<ProductInput[]>(initialProducts);
   const [etag, setEtag] = useState(initialEtag);
-  const [conflict, setConflict] = useState(false);
+  /* Çakışma anında iki damgayı da tutuyoruz: farklıysa gerçek bir
+     çakışma, aynıysa damga biçimi sorunu. Bkz. lib/blob.ts. */
+  const [conflict, setConflict] = useState<{
+    gonderilen: string;
+    depodaki: string;
+  } | null>(null);
   const [sessionLost, setSessionLost] = useState(false);
   /* Yükleme sonrası artık kullanılmayan görseller. Silme, katalog
      kaydı BAŞARILI olduktan sonra yapılır — kayıt başarısız olursa
@@ -164,7 +169,7 @@ export function AdminPanel({
       );
       setDirty(false);
       setIssues([]);
-      setConflict(false);
+      setConflict(null);
       /* Depodan gelen hal, yüklenip kaydedilememiş görselleri geri
          alıyor olabilir. Kuyruğu temizlemezsek sonraki başarılı kayıt,
          yeniden kullanımda olan bir görseli silerdi. */
@@ -205,7 +210,7 @@ export function AdminPanel({
   async function save() {
     setSaving(true);
     setIssues([]);
-    setConflict(false);
+    setConflict(null);
     try {
       const res = await fetch("/api/yonetim/urunler", {
         method: "PUT",
@@ -222,7 +227,10 @@ export function AdminPanel({
 
       if (res.status === 409) {
         // Üzerine YAZILMADI. Kullanıcının işi ekranda duruyor.
-        setConflict(true);
+        setConflict({
+          gonderilen: etag,
+          depodaki: typeof data.etag === "string" ? data.etag : "",
+        });
         return;
       }
       if (!res.ok) {
@@ -492,6 +500,23 @@ export function AdminPanel({
             Katalog siz düzenlerken başka bir yerden (ör. ikinci bir sekme) değiştirildi.
             Üzerine yazmadık. &quot;Depodan yenile&quot; ile güncel hali alıp
             değişikliğinizi tekrar uygulayın.
+          </p>
+          {/* Damgalar içerik özetidir, sır değil. Aynı çıkarlarsa
+              çakışma gerçek değildir — sorun sürüm damgasının
+              kaynağındadır ve kodda aranmalıdır. */}
+          <p className="mt-2 font-mono text-[11px] leading-relaxed text-danger/70">
+            gönderilen: {conflict.gonderilen || "—"}
+            <br />
+            depodaki: {conflict.depodaki || "—"}
+            {conflict.gonderilen && conflict.gonderilen === conflict.depodaki ? (
+              <>
+                <br />
+                <span className="font-sans">
+                  Damgalar aynı: katalog aslında değişmemiş, sorun sürüm
+                  damgasında. Bunu bildirin.
+                </span>
+              </>
+            ) : null}
           </p>
           <button
             type="button"

@@ -88,6 +88,15 @@ export async function PUT(request: Request) {
             "Katalog siz düzenlerken başka bir yerden değiştirildi. Değişiklikleriniz kaydedilmedi.",
           conflict: true,
           etag: current.etag,
+          /*
+           * Her iki damgayı da bildiriyoruz. Sürüm damgası içerik
+           * özetidir, sır değil — üstelik bu uç nokta zaten yalnızca
+           * yöneticiye açık. İkisi FARKLIYSA gerçekten başka bir yerden
+           * değişiklik gelmiştir; AYNIYSA damga biçimi uyuşmuyor
+           * demektir ve sorun kodda aranmalıdır. Bu ayrımı görünür
+           * kılmak, aynı hatayı bir daha tahminle kovalamamak için.
+           */
+          tani: { gonderilen: body.etag, depodaki: current.etag },
         },
         { status: 409 },
       );
