@@ -59,6 +59,35 @@ const BADGE_LABELS: Record<string, string> = {
 
 type Category = { id: string; label: string };
 
+type StoreStatus =
+  | { durum: "bagli"; kaynak: string[] }
+  | { durum: "katalogla-ayni"; storeIdVar: string }
+  | { durum: "yok" };
+
+type StorageTani = {
+  katalog: StoreStatus;
+  gorsel: StoreStatus;
+  kimlik: { oidc: boolean; tokenAdlari: string[] };
+  gorulenAdlar: string[];
+  aranan: Record<string, { storeId: string[]; token: string[] }>;
+  dagitim: { commit: string | null; ortam: string | null };
+};
+
+/** Store durumunu tek satırlık, eyleme dönük bir cümleye çevirir */
+function storeMesaji(s: StoreStatus) {
+  switch (s.durum) {
+    case "bagli":
+      return { renk: "text-success", metin: `bağlı (${s.kaynak.join(" + ")})` };
+    case "katalogla-ayni":
+      return {
+        renk: "text-danger",
+        metin: `${s.storeIdVar} katalog store'uyla aynı store'a işaret ediyor — ayrı bir public store gerekiyor`,
+      };
+    default:
+      return { renk: "text-danger", metin: "hiçbir store değişkeni bulunamadı" };
+  }
+}
+
 const DRIVER_LABELS: Record<string, { label: string; hint: string }> = {
   blob: { label: "Kalıcı depo", hint: "Değişiklikler Vercel Blob'a yazılır" },
   yerel: { label: "Yerel depo", hint: "Yerel geliştirme deposu (.data/products.json)" },
@@ -100,12 +129,9 @@ export function AdminPanel({
   storage: {
     gorselHazir: boolean;
     uretim: boolean;
-    tani: {
-      katalog: string[] | null;
-      gorsel: string[] | null;
-      gorulenAdlar: string[];
-      aranan: Record<string, { storeId: string[]; token: string[] }>;
-    };
+    /** Depo okunamadıysa hatanın kendisi */
+    hata: string | null;
+    tani: StorageTani;
   };
 }) {
   const router = useRouter();
@@ -347,7 +373,7 @@ export function AdminPanel({
       {/* Depo kurulumu eksikse: hata mesajını beklemeden, ne eksik
           olduğunu ve sunucunun ortamda GÖRDÜĞÜ değişken adlarını göster.
           Hiçbir değer gösterilmiyor, yalnızca adlar. */}
-      {driver !== "blob" || !storage.gorselHazir ? (
+      {driver !== "blob" || !storage.gorselHazir || storage.hata ? (
         <div
           className={cn(
             "mb-5 rounded-2xl border p-4",
@@ -361,26 +387,46 @@ export function AdminPanel({
             )}
           >
             <AlertTriangle className="h-4 w-4" aria-hidden="true" />
-            {storage.uretim ? "Depo yapılandırılmamış" : "Blob bağlı değil (yerel geliştirme)"}
+            {storage.hata
+              ? "Depoya erişilemedi"
+              : storage.uretim
+                ? "Depo yapılandırılmamış"
+                : "Blob bağlı değil (yerel geliştirme)"}
           </p>
+
+          {storage.hata ? (
+            <p className="mt-2 rounded-lg border border-danger/30 bg-black/20 p-2.5 font-mono text-[12px] text-danger">
+              {storage.hata}
+            </p>
+          ) : null}
 
           <ul className="mt-2 space-y-1 text-[12.5px] text-fg-secondary">
             <li>
               Katalog deposu:{" "}
-              {storage.tani.katalog ? (
-                <span className="text-success">bağlı ({storage.tani.katalog.join(", ")})</span>
-              ) : (
-                <span className={storage.uretim ? "text-danger" : "text-muted"}>bulunamadı</span>
-              )}
+              <span className={storeMesaji(storage.tani.katalog).renk}>
+                {storeMesaji(storage.tani.katalog).metin}
+              </span>
             </li>
             <li>
               Görsel deposu:{" "}
-              {storage.tani.gorsel ? (
-                <span className="text-success">bağlı ({storage.tani.gorsel.join(", ")})</span>
-              ) : (
-                <span className={storage.uretim ? "text-danger" : "text-muted"}>bulunamadı</span>
-              )}
+              <span className={storeMesaji(storage.tani.gorsel).renk}>
+                {storeMesaji(storage.tani.gorsel).metin}
+              </span>
             </li>
+            <li className="text-muted">
+              Kimlik: OIDC jetonu Vercel tarafından her isteğe{" "}
+              <code>x-vercel-oidc-token</code> başlığıyla veriliyor; ortam
+              değişkeni olarak görünmemesi normaldir.
+              {storage.tani.kimlik.tokenAdlari.length > 0
+                ? ` Ayrıca statik token var: ${storage.tani.kimlik.tokenAdlari.join(", ")}.`
+                : null}
+            </li>
+            {storage.tani.dagitim.commit ? (
+              <li className="text-muted">
+                Çalışan dağıtım: <code>{storage.tani.dagitim.commit}</code>
+                {storage.tani.dagitim.ortam ? ` · ${storage.tani.dagitim.ortam}` : null}
+              </li>
+            ) : null}
           </ul>
 
           <details className="mt-3">

@@ -86,21 +86,37 @@ export interface StoreConfig {
  */
 export function resolveStore(kind: StoreKind): StoreConfig | null {
   const access = kind === "katalog" ? "private" : "public";
-  const resolvedFrom: string[] = [];
 
   const storeId = firstSet(CANDIDATES[kind].storeId);
-  const hasOidc = Boolean(process.env.VERCEL_OIDC_TOKEN);
+  const token = firstSet(CANDIDATES[kind].token);
   let config: StoreConfig | null = null;
 
-  if (storeId && hasOidc) {
-    resolvedFrom.push(storeId.name, "VERCEL_OIDC_TOKEN");
-    config = { kind, access, storeId: storeId.value, resolvedFrom };
-  } else {
-    const token = firstSet(CANDIDATES[kind].token);
-    if (token) {
-      resolvedFrom.push(token.name);
-      config = { kind, access, token: token.value, resolvedFrom };
-    }
+  /*
+   * OIDC yolu: store kimliği yeterli.
+   *
+   * `process.env.VERCEL_OIDC_TOKEN` BURADA ARANMAZ. Vercel üretimde
+   * OIDC jetonunu ortam değişkeni olarak değil, İSTEK BAŞLIĞI olarak
+   * veriyor; SDK onu şuradan okuyor (@vercel/oidc):
+   *
+   *   getContext().headers?.["x-vercel-oidc-token"]
+   *     ?? process.env.VERCEL_OIDC_TOKEN
+   *
+   * Yani env değişkeni yalnızca yerel geliştirmede (`vercel env pull`
+   * sonrası) devreye giren bir yedek. Onu ön koşul saymak, OIDC açık
+   * ve çalışır durumdayken store'u "yapılandırılmamış" göstermeye yol
+   * açıyordu. Jetonu bulmak SDK'nın işi; bizim işimiz doğru store
+   * kimliğini vermek.
+   */
+  if (storeId) {
+    config = {
+      kind,
+      access,
+      storeId: storeId.value,
+      resolvedFrom: [storeId.name, "OIDC (istek başlığı ya da env)"],
+    };
+  } else if (token) {
+    // Vercel dışında ya da OIDC kapalıyken statik read-write token
+    config = { kind, access, token: token.value, resolvedFrom: [token.name] };
   }
 
   if (!config) return null;
@@ -109,8 +125,7 @@ export function resolveStore(kind: StoreKind): StoreConfig | null {
    * Emniyet: görsel store'u kataloğunkiyle AYNI store'a çözülmemeli.
    * Kapaklar public store'a, katalog JSON'u private store'a ait; ikisi
    * aynı olsaydı kapaklar private depoya yazılır ve silme işlemi
-   * katalog nesnesine dokunabilirdi. Böyle bir yapılandırmayı
-   * "yapılandırılmamış" saymak sessizce yanlış yere yazmaktan iyidir.
+   * katalog nesnesine dokunabilirdi.
    */
   if (kind === "gorsel") {
     const katalog = resolveStore("katalog");
@@ -126,27 +141,58 @@ export function resolveStore(kind: StoreKind): StoreConfig | null {
 
 export const isBlobConfigured = (kind: StoreKind) => resolveStore(kind) !== null;
 
+/** Bir store'un kurulum durumu — teşhis için */
+export type StoreStatus =
+  | { durum: "bagli"; kaynak: string[] }
+  /** Görsel store'u kataloğunkiyle aynı store'a çözülüyor */
+  | { durum: "katalogla-ayni"; storeIdVar: string }
+  | { durum: "yok" };
+
 /**
- * Kurulum teşhisi — YALNIZCA DEĞİŞKEN ADLARI.
+ * Bir store'un neden çözülemediğini AYIRT EDER.
  *
- * Store bağlandığında Vercel'in hangi adları yazdığı önek ayarına göre
- * değişiyor. Bu fonksiyon, sunucunun ortamda GÖRDÜĞÜ depolama ile
- * ilgili değişken adlarını listeler ki "neden bulamıyor" sorusu
- * tahminle değil bakarak çözülsün.
+ * `resolveStore` yalnızca "oldu / olmadı" döndürüyor; oysa
+ * "store id var ama kimlik yok" ile "hiçbir şey yok" çok farklı iki
+ * sorun ve çözümleri de farklı. Panel bu ayrımı gösteriyor.
+ */
+export function describeStore(kind: StoreKind): StoreStatus {
+  const resolved = resolveStore(kind);
+  if (resolved) return { durum: "bagli", kaynak: resolved.resolvedFrom };
+
+  const storeId = firstSet(CANDIDATES[kind].storeId);
+  if (!storeId) return { durum: "yok" };
+
+  // Store kimliği var ama çözülemedi -> tek olasılık: katalogla aynı store
+  return { durum: "katalogla-ayni", storeIdVar: storeId.name };
+}
+
+/**
+ * Kurulum teşhisi — YALNIZCA DEĞİŞKEN ADLARI, hiçbir değer okunmaz.
  *
- * Hiçbir DEĞER döndürülmez; yalnızca adlar. Çıktısı sadece kimliği
- * doğrulanmış yöneticiye gösterilir.
+ * `gorulenAdlar` filtresi bilerek GENİŞ: Vercel öneki `BLOB_`'un yerine
+ * koyduğu için `GORSEL_STORE_ID` gibi adlarda "BLOB" geçmiyor. Dar bir
+ * filtre bu değişkenleri gizler ve "ortamda yok" sanılmasına yol açar.
  */
 export function storageDiagnostics() {
   return {
-    katalog: resolveStore("katalog")?.resolvedFrom ?? null,
-    gorsel: resolveStore("gorsel")?.resolvedFrom ?? null,
-    /** Ortamda görünen depolamayla ilgili değişken ADLARI */
+    katalog: describeStore("katalog"),
+    gorsel: describeStore("gorsel"),
+    /** Kimlik kaynakları ortamda var mı (yalnızca varlık bilgisi) */
+    kimlik: {
+      oidc: Boolean(process.env.VERCEL_OIDC_TOKEN),
+      tokenAdlari: Object.keys(process.env)
+        .filter((k) => /READ_WRITE_TOKEN$/i.test(k))
+        .sort(),
+    },
     gorulenAdlar: Object.keys(process.env)
-      .filter((k) => /BLOB|VERCEL_OIDC/i.test(k))
+      .filter((k) => /BLOB|OIDC|STORE_ID|READ_WRITE_TOKEN|WEBHOOK_PUBLIC_KEY/i.test(k))
       .sort(),
-    /** lib/blob.ts'in aradığı adlar */
     aranan: CANDIDATES,
+    /** Canlıda hangi commit çalışıyor — Vercel otomatik yazar */
+    dagitim: {
+      commit: process.env.VERCEL_GIT_COMMIT_SHA?.slice(0, 7) ?? null,
+      ortam: process.env.VERCEL_ENV ?? null,
+    },
   };
 }
 
